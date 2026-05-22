@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-label="Mechanical designer mastery ladder L0 to L5">
+  <defs>
+    <style>
+      .ttl  { font: 600 13px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .code { font: 600 16px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#0a0a0a; }
+      .body { font: 400 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#2a2a2a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; }
+      .box  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .axis { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+      .tick { stroke:#0a0a0a; stroke-width:1; fill:none; }
+      .grid { stroke:#e5e5e5; stroke-width:1; fill:none; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">CAREER LADDER · TIME IS TYPICAL · GATES ARE OBJECTIVE</text>
+  <line class="axis" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- baseline axis -->
+  <line class="axis" x1="60" y1="340" x2="800" y2="340"/>
+  <!-- year ticks -->
+  <line class="tick" x1="60"  y1="340" x2="60"  y2="346"/>
+  <line class="tick" x1="180" y1="340" x2="180" y2="346"/>
+  <line class="tick" x1="300" y1="340" x2="300" y2="346"/>
+  <line class="tick" x1="420" y1="340" x2="420" y2="346"/>
+  <line class="tick" x1="540" y1="340" x2="540" y2="346"/>
+  <line class="tick" x1="660" y1="340" x2="660" y2="346"/>
+  <line class="tick" x1="780" y1="340" x2="780" y2="346"/>
+  <text class="meta" x="52"  y="362">0</text>
+  <text class="meta" x="172" y="362">1 YR</text>
+  <text class="meta" x="292" y="362">2 YR</text>
+  <text class="meta" x="412" y="362">3 YR</text>
+  <text class="meta" x="532" y="362">4 YR</text>
+  <text class="meta" x="652" y="362">5 YR</text>
+  <text class="meta" x="772" y="362">6+</text>
+
+  <!-- horizontal gridlines -->
+  <line class="grid" x1="60" y1="290" x2="800" y2="290"/>
+  <line class="grid" x1="60" y1="240" x2="800" y2="240"/>
+  <line class="grid" x1="60" y1="190" x2="800" y2="190"/>
+  <line class="grid" x1="60" y1="140" x2="800" y2="140"/>
+  <line class="grid" x1="60" y1="90"  x2="800" y2="90"/>
+
+  <!-- stair steps L0..L5: rectangles climbing -->
+  <!-- L0: x 60..120, y 290..340 -->
+  <rect class="box" x="60"  y="290" width="120" height="50"/>
+  <text class="code" x="72" y="312">L0</text>
+  <text class="ttl"  x="72" y="330">CAD Apprentice</text>
+
+  <!-- L1: 180..240 -->
+  <rect class="box" x="180" y="240" width="120" height="100"/>
+  <text class="code" x="192" y="262">L1</text>
+  <text class="ttl"  x="192" y="280">Junior Designer</text>
+  <text class="body" x="192" y="298">Detail assys</text>
+  <text class="body" x="192" y="314">Apply std</text>
+  <text class="body" x="192" y="330">Self-check</text>
+
+  <!-- L2 -->
+  <rect class="box" x="300" y="190" width="120" height="150"/>
+  <text class="code" x="312" y="212">L2</text>
+  <text class="ttl"  x="312" y="230">Designer</text>
+  <text class="body" x="312" y="248">Own sub-system</text>
+  <text class="body" x="312" y="264">GD&amp;T from fn.</text>
+  <text class="body" x="312" y="280">Stack-ups</text>
+  <text class="body" x="312" y="296">First MBD</text>
+  <text class="body" x="312" y="312">Present at IFR</text>
+
+  <!-- L3 -->
+  <rect class="box" x="420" y="140" width="120" height="200"/>
+  <text class="code" x="432" y="162">L3</text>
+  <text class="ttl"  x="432" y="180">Senior Designer</text>
+  <text class="body" x="432" y="198">Own a product</text>
+  <text class="body" x="432" y="214">Lead reviews</text>
+  <text class="body" x="432" y="230">DFMEA · DoE</text>
+  <text class="body" x="432" y="246">Should-cost</text>
+  <text class="body" x="432" y="262">Mentor L1</text>
+
+  <!-- L4 -->
+  <rect class="box" x="540" y="90"  width="120" height="250"/>
+  <text class="code" x="552" y="112">L4</text>
+  <text class="ttl"  x="552" y="130">Lead Designer</text>
+  <text class="body" x="552" y="148">Architect</text>
+  <text class="body" x="552" y="164">Run the process</text>
+  <text class="body" x="552" y="180">Drive standards</text>
+  <text class="body" x="552" y="196">SBCE pilot</text>
+  <text class="body" x="552" y="212">KPI dashboards</text>
+
+  <!-- L5 -->
+  <rect class="box" x="660" y="50"  width="140" height="290" stroke-width="2"/>
+  <text class="code" x="672" y="72">L5</text>
+  <text class="ttl"  x="672" y="90">Principal</text>
+  <text class="body" x="672" y="108">3-yr roadmap</text>
+  <text class="body" x="672" y="124">Patents</text>
+  <text class="body" x="672" y="140">Standards body</text>
+  <text class="body" x="672" y="156">Successor named</text>
+  <text class="body" x="672" y="172">Industry recog.</text>
+
+  <!-- y-axis label rotated -->
+  <text class="meta" x="36" y="200" transform="rotate(-90 36 200)">SCOPE OF OWNERSHIP</text>
+</svg>

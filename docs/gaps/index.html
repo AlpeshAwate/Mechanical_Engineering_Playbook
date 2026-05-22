@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>What We Are Missing · Design Review Kit</title>
+<meta name="description" content="Lifecycle, cross-cutting, people-OS, meta and domain gaps — with a build-next priority list.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">GAP ANALYSIS</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html" class="active"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Gap Analysis</span><span class="sep">/</span><span>What We Are Missing</span></nav>
+    <article>
+      <h1 id="gap-analysis-whats-missing-from-the-kit">Gap Analysis — What&#x27;s Missing from the Kit</h1>
+<p><strong>An honest reflection on what we have vs. what a complete engineering operating system needs.</strong></p>
+<hr>
+<h2 id="what-weve-built-the-strong-centre">What we&#x27;ve built (the strong centre) <a class="anchor" href="#what-weve-built-the-strong-centre" aria-label="Link to section">#</a></h2>
+<p>A complete <strong>engineering design quality system</strong>:</p>
+<ul><li>Design Review SOP with gates, checklists, templates</li><li>GD&amp;T end-to-end process</li><li>MBD-in-Creo practice</li><li>Engineering Excellence model (8 pillars)</li><li>Tools catalogue</li><li>Mastery Reading List</li><li>6-level Mastery Roadmap with assignments</li><li>VAVE universal procedure</li></ul>
+<p><strong>This is the centre.</strong> Everything below is what surrounds the centre to make it a complete engineering operating system.</p>
+<hr>
+<h2 id="the-honest-gap-map-5-categories">The honest gap map (5 categories) <a class="anchor" href="#the-honest-gap-map-5-categories" aria-label="Link to section">#</a></h2>
+<pre><code>                  ┌─────────────────────────────────────────┐
+                  │   CATEGORY A — LIFECYCLE SCOPE          │
+                  │   (Before, after, and around design)    │
+                  └─────────────────────────────────────────┘
+                                     │
+                  ┌──────────────────┴──────────────────┐
+                  ▼                                     ▼
+        Upstream of design                    Downstream of design
+        ─ Requirements engineering            ─ V&amp;V / Test plans
+        ─ Stage-Gate / NPI framework          ─ Production launch (APQP/PPAP)
+        ─ Concept selection                   ─ Field feedback (FRACAS)
+        ─ Architecture / system design        ─ Service &amp; sustainment
+
+                  ┌─────────────────────────────────────────┐
+                  │   CATEGORY B — CROSS-CUTTING DISCIPLINES│
+                  └─────────────────────────────────────────┘
+        Risk management (broader than DFMEA)
+        Configuration management &amp; variants
+        Documentation &amp; technical publications
+        Functional safety &amp; regulatory compliance
+        Supplier / vendor management
+
+                  ┌─────────────────────────────────────────┐
+                  │   CATEGORY C — PEOPLE &amp; OPERATING SYSTEM│
+                  └─────────────────────────────────────────┘
+        Onboarding playbook (first 30/60/90 days)
+        Operating rhythm / meeting cadence
+        Communication &amp; writing skills
+        Engineering metrics &amp; live dashboards
+        Hiring &amp; interview process
+
+                  ┌─────────────────────────────────────────┐
+                  │   CATEGORY D — META                     │
+                  └─────────────────────────────────────────┘
+        Adoption strategy (how to get the team to use this)
+        Kit ownership &amp; maintenance
+        Audit &amp; compliance to our own SOP
+
+                  ┌─────────────────────────────────────────┐
+                  │   CATEGORY E — DOMAIN DEEPENING (later) │
+                  └─────────────────────────────────────────┘
+        Reliability engineering
+        Human factors / ergonomics
+        Thermal / EMC / environmental engineering
+        Packaging / transport / logistics engineering</code></pre>
+<hr>
+<h2 id="the-genuinely-high-impact-gaps-in-priority-order">The genuinely high-impact gaps (in priority order) <a class="anchor" href="#the-genuinely-high-impact-gaps-in-priority-order" aria-label="Link to section">#</a></h2>
+<p>These are the ones that, if filled, would compound everything else we&#x27;ve built.</p>
+<h3 id="1-stage-gate-npi-framework-the-umbrella-over-our-sop">🥇 1. Stage-Gate / NPI framework (the umbrella over our SOP) <a class="anchor" href="#1-stage-gate-npi-framework-the-umbrella-over-our-sop" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Our Design Review SOP is brilliant within a project. But who decides which projects start? When do they exit Concept → Development → Validation → Launch? Without an NPI framework, design teams optimise locally inside chaos globally. <strong>Industry standards:</strong> PACE, Stage-Gate (Cooper), NPDI / NPI gate models, ISO 16355.</p>
+<h3 id="2-requirements-engineering-the-input-to-design">🥇 2. Requirements Engineering (the INPUT to design) <a class="anchor" href="#2-requirements-engineering-the-input-to-design" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Our SOP assumes &quot;a brief exists.&quot; Real engineering starts from customer needs → product requirements → engineering requirements → component specs → interface control documents (ICDs). Without this discipline, GD&amp;T is built on shifting sand. <strong>Tools:</strong> Jama, DOORS, Polarion. <strong>Books:</strong> Robertson — <em>Mastering the Requirements Process</em>.</p>
+<h3 id="3-verification-validation-vv-plan-the-proof-design-works">🥇 3. Verification &amp; Validation (V&amp;V) plan — the PROOF design works <a class="anchor" href="#3-verification-validation-vv-plan-the-proof-design-works" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> We have FEA. We don&#x27;t have: DVP&amp;R (Design Verification Plan &amp; Report), qualification test plans, environmental tests, accelerated life tests, certification testing. <strong>A design without a test plan is half a design.</strong> <strong>Standards:</strong> IEEE 1012 V&amp;V, ISO 9001 §8.3.</p>
+<h3 id="4-production-launch-apqp-ppap-control-plans">🥇 4. Production Launch — APQP / PPAP / Control Plans <a class="anchor" href="#4-production-launch-apqp-ppap-control-plans" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Our SOP ends at IFC + As-Built. But getting to mass production cleanly is its own discipline: production part approval, control plans, process FMEA at depth, supplier qualification, run-at-rate, first-article through to PPAP submission. <strong>The &quot;valley of death&quot; for hardware companies.</strong> <strong>Frameworks:</strong> APQP (AIAG), PPAP, IATF 16949 for auto; AS9100/AS9145 for aero.</p>
+<h3 id="5-field-feedback-loop-fracas">🥇 5. Field Feedback Loop / FRACAS <a class="anchor" href="#5-field-feedback-loop-fracas" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Without a closed loop from field → engineering, you keep making the same mistakes for years. FRACAS (Failure Reporting, Analysis, Corrective Action System), warranty analytics, service engineering — these turn field pain into design improvement.</p>
+<h3 id="6-risk-management-as-a-discipline-broader-than-dfmea">🥈 6. Risk Management as a Discipline (broader than DFMEA) <a class="anchor" href="#6-risk-management-as-a-discipline-broader-than-dfmea" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> DFMEA is product risk. There&#x27;s also: project risk register, technical risk burn-down, supply chain risk, schedule risk, business risk. Today, our kit&#x27;s only formal risk artefact is the IFC gate. <strong>Standards:</strong> ISO 31000, INCOSE risk practices.</p>
+<h3 id="7-configuration-management-variants">🥈 7. Configuration Management &amp; Variants <a class="anchor" href="#7-configuration-management-variants" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> &quot;What&#x27;s in serial number 4127?&quot; is the question every mature engineering org answers in seconds and every immature one panics about. Variants, options, effectivity, baselines, as-built vs as-designed vs as-maintained — none of this is in our kit yet. <strong>Standards:</strong> EIA-649, ISO 10007.</p>
+<h3 id="8-functional-safety-regulatory-compliance">🥈 8. Functional Safety &amp; Regulatory Compliance <a class="anchor" href="#8-functional-safety-regulatory-compliance" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> If your products are machinery, medical, automotive, or anywhere life can be lost, you need formal safety lifecycle: hazard analysis, SIL/PL determination, safety case, technical file, CE/UL/FDA dossier. We mention these — we haven&#x27;t proceduralised them. <strong>Standards:</strong> ISO 12100, ISO 13849, IEC 61508, ISO 26262, IEC 62061, ISO 14971 (medical), CE Machinery Directive.</p>
+<h3 id="9-documentation-technical-publications">🥈 9. Documentation &amp; Technical Publications <a class="anchor" href="#9-documentation-technical-publications" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> The product doesn&#x27;t end at the drawing. Users need manuals. Service techs need procedures. Regulators need technical files. This whole discipline (S1000D for aero, DITA, structured authoring) is invisible in our kit.</p>
+<h3 id="10-supplier-vendor-management">🥈 10. Supplier / Vendor Management <a class="anchor" href="#10-supplier-vendor-management" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Procurement appears as a <em>reviewer</em> in our SOP. But supplier selection, qualification, audits, scorecards, dual-sourcing strategy, supplier development — that&#x27;s an entire engineering discipline.</p>
+<h3 id="11-onboarding-playbook-first-306090-days">🥉 11. Onboarding Playbook (first 30/60/90 days) <a class="anchor" href="#11-onboarding-playbook-first-306090-days" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> A new hire&#x27;s first 90 days set their trajectory. We have a roadmap (L0–L5) and a Self-Check checklist. We don&#x27;t have a concrete &quot;Day 1 / Week 1 / Month 1 / Quarter 1&quot; plan.</p>
+<h3 id="12-operating-rhythm-meeting-cadence">🥉 12. Operating Rhythm / Meeting Cadence <a class="anchor" href="#12-operating-rhythm-meeting-cadence" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Daily stand-ups? Weekly engineering syncs? Monthly portfolio reviews? Quarterly tech roadmap? The cadence and meeting structure that makes everything else run isn&#x27;t defined. Everything we&#x27;ve built lives or dies by whether there&#x27;s a meeting where it happens.</p>
+<h3 id="13-communication-writing-skills">🥉 13. Communication &amp; Writing Skills <a class="anchor" href="#13-communication-writing-skills" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> Senior engineers are paid largely for their ability to write specs that don&#x27;t get misinterpreted, present to executives who don&#x27;t care about FEA, and negotiate with customers without giving away the margin. Almost nothing in our kit develops this.</p>
+<h3 id="14-engineering-metrics-live-dashboards-operationalised">🥉 14. Engineering Metrics &amp; Live Dashboards (operationalised) <a class="anchor" href="#14-engineering-metrics-live-dashboards-operationalised" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> We list KPIs in the Excellence guide and in VAVE. We haven&#x27;t built a real dashboard schema, the data pipeline, or the review cadence that turns metrics into action.</p>
+<h3 id="15-hiring-interview-process">🥉 15. Hiring &amp; Interview Process <a class="anchor" href="#15-hiring-interview-process" aria-label="Link to section">#</a></h3>
+<p><strong>Why it matters:</strong> The fastest way to improve a team is to hire well and fire fast. We have promotion criteria (L0–L5 graduation tests) but no equivalent hiring rubric, interview structure, or scorecard.</p>
+<hr>
+<h2 id="category-d-meta-the-most-easily-forgotten">Category D — Meta (the most easily forgotten) <a class="anchor" href="#category-d-meta-the-most-easily-forgotten" aria-label="Link to section">#</a></h2>
+<h3 id="16-adoption-strategy">16. Adoption strategy <a class="anchor" href="#16-adoption-strategy" aria-label="Link to section">#</a></h3>
+<p><strong>The brutal truth:</strong> an unread procedure is worse than no procedure (it creates legal exposure with no benefit). We need a deliberate rollout plan: who owns it, how it&#x27;s introduced, how compliance is measured, what happens to non-compliers, how it stays alive.</p>
+<h3 id="17-kit-ownership-maintenance">17. Kit ownership &amp; maintenance <a class="anchor" href="#17-kit-ownership-maintenance" aria-label="Link to section">#</a></h3>
+<p>Who owns this folder? Who reviews it annually? Who proposes updates? Without a single owner, the kit drifts into staleness in 18 months.</p>
+<h3 id="18-internal-audit-compliance-to-our-own-sop">18. Internal audit &amp; compliance to our own SOP <a class="anchor" href="#18-internal-audit-compliance-to-our-own-sop" aria-label="Link to section">#</a></h3>
+<p>&quot;Trust but verify&quot; — quarterly audit of N released packages against the SOP, with findings reported to the Engineering Manager. We haven&#x27;t built this yet.</p>
+<hr>
+<h2 id="category-e-domain-specific-deepening-later-project-by-project">Category E — Domain-specific deepening (later, project by project) <a class="anchor" href="#category-e-domain-specific-deepening-later-project-by-project" aria-label="Link to section">#</a></h2>
+<p>These are deep enough to be their own kits — only build when you have a project demanding them:</p>
+<ul><li><strong>Reliability engineering</strong> (Weibull, accelerated life, reliability block diagrams, Highly Accelerated Life Testing)</li><li><strong>Human factors / ergonomics</strong> (anthropometrics, control reach, display readability)</li><li><strong>Thermal engineering</strong> (junction-to-ambient, derating, cooling strategy)</li><li><strong>EMC / environmental testing</strong></li><li><strong>Packaging / transport / logistics engineering</strong></li><li><strong>Test rig / fixture design</strong> (often a forgotten engineering discipline)</li><li><strong>Tribology / lubrication</strong> (for moving systems)</li><li><strong>Acoustics / NVH</strong></li></ul>
+<hr>
+<h2 id="the-honest-meta-observation">The honest meta-observation <a class="anchor" href="#the-honest-meta-observation" aria-label="Link to section">#</a></h2>
+<p>We&#x27;ve built <strong>excellent content</strong>. The real question for your team is no longer <em>&quot;what else should we write?&quot;</em> — it&#x27;s:</p>
+<ol><li><strong>Do people use it?</strong> (Adoption)</li><li><strong>Does it stay alive?</strong> (Maintenance)</li><li><strong>Does it connect to the broader product lifecycle?</strong> (Lifecycle scope — Category A)</li><li><strong>Does it survive the gaps in disciplines around it?</strong> (Cross-cutting — Category B)</li><li><strong>Does it survive the people and culture around it?</strong> (Operating system — Category C)</li></ol>
+<p>Adding more content without these is putting a roof on a house with no walls.</p>
+<hr>
+<h2 id="what-id-build-next-recommended-order">What I&#x27;d build next — recommended order <a class="anchor" href="#what-id-build-next-recommended-order" aria-label="Link to section">#</a></h2>
+<p>If I were prioritising for genuine impact rather than &quot;more content&quot;:</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Build</th><th>Why now</th></tr></thead><tbody><tr><td><strong>1</strong></td><td><strong>Adoption &amp; Rollout Plan + Kit Ownership Charter</strong></td><td>If the team doesn&#x27;t use what&#x27;s already built, everything else is wasted</td></tr><tr><td><strong>2</strong></td><td><strong>Stage-Gate / NPI Framework</strong></td><td>The umbrella the SOP sits under — biggest scope expansion for least incremental effort</td></tr><tr><td><strong>3</strong></td><td><strong>Requirements Engineering procedure (with ICD template)</strong></td><td>Locks the input to design; biggest &quot;garbage-in&quot; prevention</td></tr><tr><td><strong>4</strong></td><td><strong>V&amp;V / DVP&amp;R Process</strong></td><td>Locks the proof side; pairs naturally with the SOP</td></tr><tr><td><strong>5</strong></td><td><strong>Production Launch (APQP/PPAP) Procedure</strong></td><td>Closes the back end; pairs with as-built</td></tr><tr><td><strong>6</strong></td><td><strong>Field Feedback / FRACAS</strong></td><td>Closes the loop; turns warranty into design improvement</td></tr><tr><td><strong>7</strong></td><td><strong>Configuration Management &amp; Variants</strong></td><td>Becomes critical as soon as you have a product family</td></tr><tr><td><strong>8</strong></td><td><strong>Onboarding Playbook + Operating Rhythm</strong></td><td>Operating system — makes everything actually run</td></tr><tr><td><strong>9</strong></td><td><strong>Risk Management procedure</strong></td><td>Pairs with everything above</td></tr><tr><td><strong>10</strong></td><td><strong>Hiring &amp; Interview rubric</strong></td><td>Multiplies team quality over time</td></tr></tbody></table></div>
+<p>Anything beyond that (Category E) should be <strong>demand-driven</strong> — build it when a project demands it, not speculatively.</p>
+<hr>
+<h2 id="the-unflattering-truth-about-engineering-kits">The unflattering truth about engineering &quot;kits&quot; <a class="anchor" href="#the-unflattering-truth-about-engineering-kits" aria-label="Link to section">#</a></h2>
+<p>I&#x27;ve watched many companies build comprehensive engineering kits like this one. <strong>The successful ones share three traits the unsuccessful ones lack:</strong></p>
+<ol><li><strong>One owner.</strong> Not a committee. A single named accountable person whose job depends on this kit being current and used.</li><li><strong>A weekly forcing function.</strong> A 30-minute weekly meeting (called &quot;Engineering Standards&quot; or &quot;Design Quality&quot;) where one item from the kit is reviewed, audited, or improved. Forever.</li><li><strong>Linked to promotion.</strong> Engineers know that using the kit&#x27;s process is part of how they get promoted. Not just rewarded — <em>required</em>.</li></ol>
+<p>Without those three, even the best kit becomes a shelf-ware archive within 18 months.</p>
+<hr>
+<h2 id="recommendation">Recommendation <a class="anchor" href="#recommendation" aria-label="Link to section">#</a></h2>
+<p>Before adding more content (Categories A/B), I&#x27;d genuinely recommend:</p>
+<ol><li><strong>Spend a month</strong> rolling out what you already have to your team.</li><li><strong>Appoint the kit owner.</strong></li><li><strong>Set the weekly cadence.</strong></li><li><strong>Run your first quarterly self-audit.</strong></li></ol>
+<p><em>Then</em> — once it&#x27;s actually in the bloodstream — build the Stage-Gate framework, Requirements Engineering, V&amp;V, and Production Launch in that order over the following 6 months.</p>
+<p>The kit doesn&#x27;t fail by being incomplete. It fails by being unused.</p>
+<hr>
+<p><strong>End of gap analysis.</strong> Version 1.0 · 2026-05-21</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../vave/implementation-tracker.html"><span class="pag-label">Previous</span><span class="pag-title">Implementation Tracker</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#what-weve-built-the-strong-centre">What we&#x27;ve built (the strong centre)</a></li>
+<li class="toc-h2"><a href="#the-honest-gap-map-5-categories">The honest gap map (5 categories)</a></li>
+<li class="toc-h2"><a href="#the-genuinely-high-impact-gaps-in-priority-order">The genuinely high-impact gaps (in priority order)</a></li>
+<li class="toc-h3"><a href="#1-stage-gate-npi-framework-the-umbrella-over-our-sop">🥇 1. Stage-Gate / NPI framework (the umbrella over our SOP)</a></li>
+<li class="toc-h3"><a href="#2-requirements-engineering-the-input-to-design">🥇 2. Requirements Engineering (the INPUT to design)</a></li>
+<li class="toc-h3"><a href="#3-verification-validation-vv-plan-the-proof-design-works">🥇 3. Verification &amp; Validation (V&amp;V) plan — the PROOF design works</a></li>
+<li class="toc-h3"><a href="#4-production-launch-apqp-ppap-control-plans">🥇 4. Production Launch — APQP / PPAP / Control Plans</a></li>
+<li class="toc-h3"><a href="#5-field-feedback-loop-fracas">🥇 5. Field Feedback Loop / FRACAS</a></li>
+<li class="toc-h3"><a href="#6-risk-management-as-a-discipline-broader-than-dfmea">🥈 6. Risk Management as a Discipline (broader than DFMEA)</a></li>
+<li class="toc-h3"><a href="#7-configuration-management-variants">🥈 7. Configuration Management &amp; Variants</a></li>
+<li class="toc-h3"><a href="#8-functional-safety-regulatory-compliance">🥈 8. Functional Safety &amp; Regulatory Compliance</a></li>
+<li class="toc-h3"><a href="#9-documentation-technical-publications">🥈 9. Documentation &amp; Technical Publications</a></li>
+<li class="toc-h3"><a href="#10-supplier-vendor-management">🥈 10. Supplier / Vendor Management</a></li>
+<li class="toc-h3"><a href="#11-onboarding-playbook-first-306090-days">🥉 11. Onboarding Playbook (first 30/60/90 days)</a></li>
+<li class="toc-h3"><a href="#12-operating-rhythm-meeting-cadence">🥉 12. Operating Rhythm / Meeting Cadence</a></li>
+<li class="toc-h3"><a href="#13-communication-writing-skills">🥉 13. Communication &amp; Writing Skills</a></li>
+<li class="toc-h3"><a href="#14-engineering-metrics-live-dashboards-operationalised">🥉 14. Engineering Metrics &amp; Live Dashboards (operationalised)</a></li>
+<li class="toc-h3"><a href="#15-hiring-interview-process">🥉 15. Hiring &amp; Interview Process</a></li>
+<li class="toc-h2"><a href="#category-d-meta-the-most-easily-forgotten">Category D — Meta (the most easily forgotten)</a></li>
+<li class="toc-h3"><a href="#16-adoption-strategy">16. Adoption strategy</a></li>
+<li class="toc-h3"><a href="#17-kit-ownership-maintenance">17. Kit ownership &amp; maintenance</a></li>
+<li class="toc-h3"><a href="#18-internal-audit-compliance-to-our-own-sop">18. Internal audit &amp; compliance to our own SOP</a></li>
+<li class="toc-h2"><a href="#category-e-domain-specific-deepening-later-project-by-project">Category E — Domain-specific deepening (later, project by project)</a></li>
+<li class="toc-h2"><a href="#the-honest-meta-observation">The honest meta-observation</a></li>
+<li class="toc-h2"><a href="#what-id-build-next-recommended-order">What I&#x27;d build next — recommended order</a></li>
+<li class="toc-h2"><a href="#the-unflattering-truth-about-engineering-kits">The unflattering truth about engineering &quot;kits&quot;</a></li>
+<li class="toc-h2"><a href="#recommendation">Recommendation</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

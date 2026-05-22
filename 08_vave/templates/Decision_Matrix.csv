@@ -1,0 +1,12 @@
+Idea_ID,Idea_Short,Saving (£/unit),Saving (£/yr at vol),Tech_Feasibility (1-5),Cost_Saving_Score (1-5),Risk_Inverted (1-5),Time_to_Implement_Inverted (1-5),Customer_Impact (1-5),Weighted_Score,Decision (Accept/Defer/Reject)
+1,Eliminate nameplate boss,0.45,45000,5,2,5,5,5,4.40,Accept
+2,Powder coat → e-coat,0.30,30000,4,2,4,4,4,3.60,Accept
+3,Bare aluminium (no coat),0.85,85000,3,4,3,3,2,3.00,Defer (need test)
+5,3xM10 vs 4xM8 bolts,0.15,15000,4,1,4,5,4,3.40,Accept
+6,Bore tol H7 → H8,0.25,25000,5,2,5,5,5,4.20,Accept
+7,Cast steel vs billet,0.95,95000,3,4,3,2,4,3.20,Defer
+8,Cast Al vs billet,1.40,140000,3,5,3,2,4,3.40,Accept (priority)
+10,Ra 0.4 → Ra 0.8 where allowed,0.40,40000,5,3,5,5,5,4.40,Accept
+,,,,,,,,,,
+,,,,,,,,Weights:,1.0/0.3/0.3/0.2/0.2/0.5,
+,,,Notes,"Weighted Score = avg of (Tech×1.0 + CostSav×0.3 + Risk×0.3 + Time×0.2 + Cust×0.2) — adjust weights per workshop",,,,,,

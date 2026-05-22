@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Designer Self-Check · Design Review Kit</title>
+<meta name="description" content="Pre-IFR self-check the originator runs before handing to the Checker.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">CHECKLISTS</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html" class="active"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Checklists</span><span class="sep">/</span><span>Designer Self-Check</span></nav>
+    <article>
+      <h1 id="checklist-01-designer-self-check-pre-ifr">Checklist 01 — Designer Self-Check (pre-IFR)</h1>
+<p><strong>Package:</strong> _____________________  <strong>Rev:</strong> _____  <strong>Stage:</strong> IFR / IFA / IFC / AB <strong>Originator:</strong> _____________________  <strong>Date:</strong> _________</p>
+<blockquote><p>Complete BEFORE handing to the Checker. Tick every item or mark <strong>N/A</strong> with reason.</p></blockquote>
+<h2 id="a-3d-model-part-level">A. 3D Model — Part Level <a class="anchor" href="#a-3d-model-part-level" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Part opens with <strong>no errors / no warnings</strong> (rebuild clean).</li><li>All features fully defined (no dangling sketches, no &quot;?&quot; in tree).</li><li>Material assigned; mass/density correct.</li><li>Origin and primary planes used as design intent reference.</li><li>No suppressed or &quot;for-show-only&quot; features required for manufacture.</li><li>Feature names are meaningful (no <code>Boss-Extrude17</code>).</li><li>Custom properties populated: PartNo, Description, Material, Finish, Mass, Rev, Project.</li><li>File named per company convention <code>&lt;PartNo&gt;_&lt;Desc&gt;_&lt;Rev&gt;.sldprt</code>.</li></ul>
+<h2 id="b-3d-model-assembly-level">B. 3D Model — Assembly Level <a class="anchor" href="#b-3d-model-assembly-level" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Assembly opens without missing references.</li><li>No interferences (run Interference Detection — global, including hidden/suppressed reviewed).</li><li>No floating / over-defined components (mates fully resolved).</li><li>Mates use stable references (faces/planes, not edges/vertices where avoidable).</li><li>Sub-assemblies grouped logically; BOM-friendly structure.</li><li>Exploded view created (if drawing requires).</li><li>Configurations clean — only released configs flagged for BOM.</li><li>Fasteners use library / Toolbox parts; no orphan duplicates.</li></ul>
+<h2 id="c-2d-drawing-format-title-block">C. 2D Drawing — Format &amp; Title Block <a class="anchor" href="#c-2d-drawing-format-title-block" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Correct sheet size, template, scale.</li><li>Title block: Part No, Title, Material, Finish, Mass, Scale, Sheet x of y, Rev, Date.</li><li>Drawn / Checked / Approved fields show correct names.</li><li>Revision block updated; revision description meaningful.</li><li>Issue stamp matches release stage (IFR/IFA/IFC).</li><li>Logo, project number, client number correct.</li></ul>
+<h2 id="d-2d-drawing-views-dimensions">D. 2D Drawing — Views &amp; Dimensions <a class="anchor" href="#d-2d-drawing-views-dimensions" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Sufficient views to fully define the part (no hidden datums needed).</li><li>All views aligned and to scale; section/detail views labelled.</li><li>Dimensions reference correct datums; no duplicates; no closed chains.</li><li>Tolerances applied (general note + specific where required).</li><li>GD&amp;T per ASME Y14.5 / ISO 1101; datums defined and consistent.</li><li>Surface finish symbols where required.</li><li>Welding symbols complete (size, type, length, all-around, field) where applicable.</li><li>Thread callouts include class, depth, and drill spec.</li><li>Hole callouts include qty, size, depth, tolerance.</li><li>Notes are unambiguous; no &quot;TBD&quot; / &quot;TBC&quot; / &quot;approx&quot; on IFA or IFC.</li></ul>
+<h2 id="e-bom-metadata">E. BOM &amp; Metadata <a class="anchor" href="#e-bom-metadata" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>BOM auto-generated from model; manual edits avoided.</li><li>Every line item has Part No, Description, Qty, Material/Spec, Source (Make/Buy).</li><li>Long-lead items flagged.</li><li>Standard parts use company-approved library numbers.</li><li>Mass roll-up matches model mass within 1%.</li></ul>
+<h2 id="f-standards-compliance">F. Standards &amp; Compliance <a class="anchor" href="#f-standards-compliance" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Drafting standard: company / ASME Y14.5 / ISO 128 (delete as appropriate).</li><li>Customer-specific requirements addressed (spec ref: __________).</li><li>Applicable codes (e.g., AWS D1.1, ASME BPVC) noted on drawing.</li><li>Safety/regulatory marks (CE, UL, etc.) shown where required.</li></ul>
+<h2 id="g-manufacturability-sanity-check">G. Manufacturability Sanity Check <a class="anchor" href="#g-manufacturability-sanity-check" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Tooling access checked (drill clearance, tool reach, bend radii).</li><li>Minimum wall thickness, min hole size, min feature size respected.</li><li>Sheet-metal: K-factor, flat pattern, bend table present and reasonable.</li><li>Weldments: cut list correct, sufficient access for welding/inspection.</li><li>No features unmakeable on existing equipment without consultation.</li></ul>
+<h2 id="h-files-pdm">H. Files &amp; PDM <a class="anchor" href="#h-files-pdm" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>All files checked in to PDM; no local-only copies.</li><li>STEP / PDF exports generated at the SAME revision as source.</li><li>File list in transmittal matches folder contents 1:1.</li><li>Previous revision marked superseded.</li></ul>
+<h2 id="i-deliverables-packaged">I. Deliverables packaged <a class="anchor" href="#i-deliverables-packaged" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Transmittal completed and signed.</li><li>PDFs (full-size + 11x17 review set).</li><li>STEP/JT for downstream users.</li><li>BOM (PDF + Excel).</li><li>This self-check signed and attached.</li></ul>
+<hr>
+<p><strong>Originator signature:</strong> _____________________  <strong>Date:</strong> _________ <strong>Comments / known issues / known deferrals:</strong></p>
+<p>_____________________________________________________________________ _____________________________________________________________________</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../checklists/index.html"><span class="pag-label">Previous</span><span class="pag-title">Checklists</span></a>
+<a class="next" href="../checklists/checker.html"><span class="pag-label">Next</span><span class="pag-title">Checker Independent Review</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#a-3d-model-part-level">A. 3D Model — Part Level</a></li>
+<li class="toc-h2"><a href="#b-3d-model-assembly-level">B. 3D Model — Assembly Level</a></li>
+<li class="toc-h2"><a href="#c-2d-drawing-format-title-block">C. 2D Drawing — Format &amp; Title Block</a></li>
+<li class="toc-h2"><a href="#d-2d-drawing-views-dimensions">D. 2D Drawing — Views &amp; Dimensions</a></li>
+<li class="toc-h2"><a href="#e-bom-metadata">E. BOM &amp; Metadata</a></li>
+<li class="toc-h2"><a href="#f-standards-compliance">F. Standards &amp; Compliance</a></li>
+<li class="toc-h2"><a href="#g-manufacturability-sanity-check">G. Manufacturability Sanity Check</a></li>
+<li class="toc-h2"><a href="#h-files-pdm">H. Files &amp; PDM</a></li>
+<li class="toc-h2"><a href="#i-deliverables-packaged">I. Deliverables packaged</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>GD&amp;T End-to-End Process · Design Review Kit</title>
+<meta name="description" content="10-step practical process from functional analysis to 4-layer verification.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">GUIDES</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html" class="active"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Guides</span><span class="sep">/</span><span>GD&amp;T End-to-End Process</span></nav>
+    <article>
+      <h1 id="gdt-end-to-end-application-process">GD&amp;T — End-to-End Application Process</h1>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-label="Datum cascade from assembly to parts">
+  <defs>
+    <marker id="ah-dc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/>
+    </marker>
+    <style>
+      .ttl  { font: 600 13px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .sub  { font: 500 11px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.04em; fill:#0a0a0a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; }
+      .note { font: italic 400 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#2a2a2a; }
+      .box  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .boxStrong { fill:#0a0a0a; }
+      .boxStrongLbl { fill:#fff; }
+      .line { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+      .axis { stroke:#6b6b6b; stroke-width:1; fill:none; stroke-dasharray:2 3; }
+    </style>
+  </defs>
+
+  <!-- top label -->
+  <text class="meta" x="20" y="22">FUNCTION FLOWS DOWN · DATUMS FLOW DOWN · STACK-UP FLOWS UP</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Assembly DRF (top) -->
+  <g transform="translate(290,52)">
+    <rect class="box boxStrong" width="240" height="58" rx="0"/>
+    <text class="sub" fill="#fff" x="18" y="26">ASSEMBLY · DRF</text>
+    <text class="ttl" fill="#fff" x="18" y="46">[ A | B | C ]</text>
+  </g>
+  <text class="note" x="540" y="86">defined by</text>
+  <text class="note" x="540" y="100">customer interface</text>
+
+  <!-- Vertical stem -->
+  <line class="line" x1="410" y1="110" x2="410" y2="142"/>
+  <!-- Horizontal bus -->
+  <line class="line" x1="140" y1="142" x2="680" y2="142"/>
+  <!-- 3 drops -->
+  <line class="line" x1="140" y1="142" x2="140" y2="172" marker-end="url(#ah-dc)"/>
+  <line class="line" x1="410" y1="142" x2="410" y2="172" marker-end="url(#ah-dc)"/>
+  <line class="line" x1="680" y1="142" x2="680" y2="172" marker-end="url(#ah-dc)"/>
+
+  <!-- Part 1 -->
+  <g transform="translate(60,178)">
+    <rect class="box" width="160" height="58"/>
+    <text class="sub" x="18" y="26">PART 1 · DRF</text>
+    <text class="ttl" x="18" y="46">[ A | B | C ]</text>
+  </g>
+  <text class="meta" x="60" y="252">MOUNTS TO ASSY</text>
+  <text class="note" x="60" y="268">Back face · dowel hole · clearance hole</text>
+
+  <!-- Part 2 -->
+  <g transform="translate(330,178)">
+    <rect class="box" width="160" height="58"/>
+    <text class="sub" x="18" y="26">PART 2 · DRF</text>
+    <text class="ttl" x="18" y="46">[ A | B | C ]</text>
+  </g>
+  <text class="meta" x="330" y="252">MOUNTS TO PART 1</text>
+  <text class="note" x="330" y="268">Bearing seat · keyway · shoulder</text>
+
+  <!-- Part 3 -->
+  <g transform="translate(600,178)">
+    <rect class="box" width="160" height="58"/>
+    <text class="sub" x="18" y="26">PART 3 · DRF</text>
+    <text class="ttl" x="18" y="46">[ A | B | C ]</text>
+  </g>
+  <text class="meta" x="600" y="252">MOUNTS TO PART 2</text>
+  <text class="note" x="600" y="268">Pilot dia · face · bolt circle</text>
+
+  <!-- Drops to sub-features -->
+  <line class="axis" x1="140" y1="236" x2="140" y2="296"/>
+  <line class="axis" x1="410" y1="236" x2="410" y2="296"/>
+  <line class="axis" x1="680" y1="236" x2="680" y2="296"/>
+
+  <g transform="translate(60,302)">
+    <rect class="box" width="160" height="44" stroke-dasharray="3 3"/>
+    <text class="sub" x="18" y="22">FCF · POSITION</text>
+    <text class="meta" x="18" y="36">⌖ ⌀0.05 Ⓜ | A | B Ⓜ | C Ⓜ</text>
+  </g>
+  <g transform="translate(330,302)">
+    <rect class="box" width="160" height="44" stroke-dasharray="3 3"/>
+    <text class="sub" x="18" y="22">FCF · CYLINDRICITY</text>
+    <text class="meta" x="18" y="36">⌭ 0.008 (BEARING SEAT)</text>
+  </g>
+  <g transform="translate(600,302)">
+    <rect class="box" width="160" height="44" stroke-dasharray="3 3"/>
+    <text class="sub" x="18" y="22">FCF · PROFILE</text>
+    <text class="meta" x="18" y="36">⌒ 0.10 | A | B | C</text>
+  </g>
+
+  <!-- Up arrow on the right side: stack-up flows up -->
+  <path class="line" d="M 760 340 L 786 340 L 786 60 L 770 60" marker-end="url(#ah-dc)" stroke-dasharray="2 4"/>
+  <text class="meta" x="772" y="200" transform="rotate(90 772 200)">STACK-UP · UPWARD</text>
+</svg><figcaption class="diagram-caption">FIG. 3 · Datum cascade from assembly to part</figcaption></figure>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" role="img" aria-label="GD&amp;T symbol selection decision tree">
+  <defs>
+    <marker id="ah-gdt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/>
+    </marker>
+    <style>
+      .ttl  { font: 600 12px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .lbl  { font: 500 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .sym  { font: 600 14px 'IBM Plex Mono', ui-monospace, monospace; fill:#0a0a0a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.04em; fill:#6b6b6b; }
+      .pill { font: 500 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; }
+      .qry  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .ans  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .leaf { fill:#0a0a0a; stroke:#0a0a0a; stroke-width:1.5; }
+      .line { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">PICK GD&amp;T SYMBOLS BY FUNCTION · NOT HABIT</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Root question -->
+  <rect class="qry" x="280" y="50" width="260" height="56" rx="0"/>
+  <text class="ttl" x="294" y="76">Is the feature a SIZE feature?</text>
+  <text class="meta" x="294" y="94">hole · slot · pin · width</text>
+
+  <!-- Yes / No branches -->
+  <path class="line" d="M 360 106 L 360 140 L 200 140 L 200 168" marker-end="url(#ah-gdt)"/>
+  <text class="pill" x="280" y="134">YES</text>
+
+  <path class="line" d="M 460 106 L 460 140 L 620 140 L 620 168" marker-end="url(#ah-gdt)"/>
+  <text class="pill" x="552" y="134">NO · IT'S A SURFACE</text>
+
+  <!-- YES branch: size feature -->
+  <rect class="qry" x="80" y="174" width="240" height="56"/>
+  <text class="ttl" x="94" y="200">Is its LOCATION critical?</text>
+
+  <path class="line" d="M 150 230 L 150 268" marker-end="url(#ah-gdt)"/>
+  <text class="pill" x="110" y="252">YES</text>
+  <path class="line" d="M 260 230 L 260 268" marker-end="url(#ah-gdt)"/>
+  <text class="pill" x="270" y="252">NO</text>
+
+  <rect class="leaf" x="80" y="274" width="120" height="76"/>
+  <text class="sym" fill="#fff" x="100" y="300">⌖ Position</text>
+  <text class="meta" fill="#cfcfcf" x="100" y="318">with Ⓜ MMC if</text>
+  <text class="meta" fill="#cfcfcf" x="100" y="332">clearance fit</text>
+  <text class="meta" fill="#cfcfcf" x="100" y="346">RFS if press fit</text>
+
+  <rect class="ans" x="220" y="274" width="120" height="76"/>
+  <text class="lbl" x="234" y="298">± size tol</text>
+  <text class="meta" x="234" y="316">+ orient if</text>
+  <text class="meta" x="234" y="330">required:</text>
+  <text class="sym"  x="234" y="346">⟂ ∥ ∠</text>
+
+  <!-- NO branch: surface -->
+  <rect class="qry" x="500" y="174" width="240" height="56"/>
+  <text class="ttl" x="514" y="200">What controls it?</text>
+
+  <!-- 4 sub-branches -->
+  <path class="line" d="M 540 230 L 540 268" marker-end="url(#ah-gdt)"/>
+  <path class="line" d="M 600 230 L 600 268" marker-end="url(#ah-gdt)"/>
+  <path class="line" d="M 660 230 L 660 268" marker-end="url(#ah-gdt)"/>
+  <path class="line" d="M 720 230 L 720 268" marker-end="url(#ah-gdt)"/>
+
+  <rect class="leaf" x="480" y="274" width="84" height="92"/>
+  <text class="meta" fill="#cfcfcf" x="490" y="294">FORM</text>
+  <text class="sym" fill="#fff" x="490" y="316">⏥ ○ ⌭</text>
+  <text class="meta" fill="#cfcfcf" x="490" y="334">no datum</text>
+  <text class="meta" fill="#cfcfcf" x="490" y="350">free-standing</text>
+
+  <rect class="leaf" x="568" y="274" width="84" height="92"/>
+  <text class="meta" fill="#cfcfcf" x="578" y="294">ORIENT</text>
+  <text class="sym" fill="#fff" x="578" y="316">⟂ ∥ ∠</text>
+  <text class="meta" fill="#cfcfcf" x="578" y="334">1 datum</text>
+  <text class="meta" fill="#cfcfcf" x="578" y="350">to ref</text>
+
+  <rect class="leaf" x="656" y="274" width="84" height="92"/>
+  <text class="meta" fill="#cfcfcf" x="666" y="294">LOC SURF</text>
+  <text class="sym" fill="#fff" x="666" y="316">⌒ ⌓</text>
+  <text class="meta" fill="#cfcfcf" x="666" y="334">profile</text>
+  <text class="meta" fill="#cfcfcf" x="666" y="350">full DRF</text>
+
+  <rect class="leaf" x="744" y="274" width="56" height="92"/>
+  <text class="meta" fill="#cfcfcf" x="752" y="294">ROTATE</text>
+  <text class="sym" fill="#fff" x="752" y="316">↗ ⌰</text>
+  <text class="meta" fill="#cfcfcf" x="752" y="334">runout</text>
+  <text class="meta" fill="#cfcfcf" x="752" y="350">axis ref</text>
+
+  <!-- Bottom note -->
+  <line class="line" x1="20" y1="404" x2="800" y2="404" stroke-width="1"/>
+  <text class="ttl" x="20" y="430">RULES</text>
+  <text class="lbl" x="20" y="450">— Position uses ⌀ in the FCF for cylindrical zones (holes, pins).</text>
+  <text class="lbl" x="20" y="466">— Concentricity &amp; Symmetry are deprecated in ASME Y14.5-2018. Use Position or Profile.</text>
+</svg><figcaption class="diagram-caption">FIG. 8 · GD&T symbol decision tree</figcaption></figure>
+
+<p><strong>A practical guide for designers, checkers, and reviewers</strong> Companion to ENG-SOP-DR-001 · Reference: ASME Y14.5-2018 / ISO 1101 / ISO 5459 / ISO 2768</p>
+<hr>
+<h2 id="tldr-where-does-gdt-actually-start">TL;DR — Where does GD&amp;T actually start? <a class="anchor" href="#tldr-where-does-gdt-actually-start" aria-label="Link to section">#</a></h2>
+<p><strong>GD&amp;T starts at the ASSEMBLY level, not the part level.</strong></p>
+<p>It begins the moment you understand <strong>how the product functions</strong> and <strong>how its parts mate, locate, and move relative to each other</strong>. The component-level feature control frames are <em>the last 20% of the work</em>. The first 80% is functional analysis at the assembly.</p>
+<blockquote><p>Rule of thumb: <strong>&quot;Datums flow down from function. Tolerances flow down from stack-up.&quot;</strong> If you start drawing FCFs on a single part without knowing how it mates, you&#x27;re guessing.</p></blockquote>
+<hr>
+<h2 id="the-10-step-end-to-end-gdt-process">The 10-Step End-to-End GD&amp;T Process <a class="anchor" href="#the-10-step-end-to-end-gdt-process" aria-label="Link to section">#</a></h2>
+<pre><code>                FUNCTIONAL                    DATUM                  TOLERANCE
+                ANALYSIS         →            STRATEGY      →        ALLOCATION
+              (assembly)                    (assembly→part)         (part)
+                                                                         │
+                                                                         ▼
+                                                                    VERIFICATION</code></pre>
+<h3 id="step-1-define-the-functional-requirements-assembly-level">STEP 1 — Define the Functional Requirements (assembly level) <a class="anchor" href="#step-1-define-the-functional-requirements-assembly-level" aria-label="Link to section">#</a></h3>
+<p><strong>Who:</strong> Systems Engineer + Design Lead + Customer <strong>When:</strong> Concept / requirements freeze (before detailed design) <strong>Output:</strong> Functional Requirements Document (FRD) / Key Characteristics list</p>
+<p>Ask:</p>
+<ul><li>What does this assembly <strong>do</strong>? (rotate, seal, locate, transmit load, dissipate heat?)</li><li>What are the <strong>Key Product Characteristics (KPCs)</strong> the customer cares about?</li><li>What <strong>interfaces</strong> does it have with adjacent assemblies? (mounting bolts, mating shaft, sealing face)</li><li>What <strong>motion</strong>, <strong>clearance</strong>, or <strong>alignment</strong> must be preserved in worst-case?</li></ul>
+<p><strong>Deliverable:</strong> A list like:</p>
+<blockquote><p><em>&quot;Shaft must rotate freely within bushing with 0.05–0.15 mm radial clearance under all conditions. Mounting flange must seat flat on customer bracket within 0.1 mm. Output gear pitch line must align with input gear within 0.08 mm.&quot;</em></p></blockquote>
+<p>These statements <strong>become</strong> your geometric tolerance budget. Without them, GD&amp;T is just decoration.</p>
+<hr>
+<h3 id="step-2-identify-mating-locating-interfaces">STEP 2 — Identify Mating &amp; Locating Interfaces <a class="anchor" href="#step-2-identify-mating-locating-interfaces" aria-label="Link to section">#</a></h3>
+<p><strong>Who:</strong> Designer + Mfg Engineer <strong>When:</strong> Layout / preliminary design</p>
+<p>For each part, identify:</p>
+<ol><li><strong>Primary locating surface</strong> — what touches first when assembled? (usually the largest flat or a shoulder)</li><li><strong>Secondary locator</strong> — what stops rotation/sliding? (a pin, a shoulder, an edge)</li><li><strong>Tertiary locator</strong> — what fully constrains it? (a second pin, a bolt circle)</li><li><strong>Free surfaces</strong> — those that don&#x27;t touch anything (these get loose tolerances)</li></ol>
+<p><strong>This 3-2-1 logic IS your datum scheme.</strong> The primary surface → Datum <strong>A</strong>, secondary → <strong>B</strong>, tertiary → <strong>C</strong>. <em>Function picks them, not aesthetics.</em></p>
+<hr>
+<h3 id="step-3-build-the-tolerance-stack-up-first">STEP 3 — Build the Tolerance Stack-Up FIRST <a class="anchor" href="#step-3-build-the-tolerance-stack-up-first" aria-label="Link to section">#</a></h3>
+<p><strong>Who:</strong> Designer (with Stress / Systems review for critical stacks) <strong>When:</strong> Before assigning any FCF values <strong>Tools:</strong> 1D worst-case + RSS spreadsheet; for critical assemblies, Monte Carlo (CETOL, 3DCS, VSA, or free Python script)</p>
+<p>Process:</p>
+<ol><li>Identify the <strong>gap or alignment</strong> you must control (from Step 1&#x27;s KPC).</li><li>List every contributing dimension and tolerance from one end of the gap to the other.</li><li>Compute worst-case sum (WC) and statistical RSS.</li><li>Compare to the allowed range from Step 1.</li><li>If it doesn&#x27;t close → tighten the highest contributors, OR change the design (add a shim, a slot, an adjustment feature).</li></ol>
+<p><strong>Only now do you know what tolerance numbers belong in each FCF.</strong> Designers who skip this step end up with either over-tight (expensive) or over-loose (functional failure) GD&amp;T.</p>
+<hr>
+<h3 id="step-4-establish-the-datum-reference-frame-drf-at-the-assembly">STEP 4 — Establish the Datum Reference Frame (DRF) at the Assembly <a class="anchor" href="#step-4-establish-the-datum-reference-frame-drf-at-the-assembly" aria-label="Link to section">#</a></h3>
+<p><strong>Who:</strong> Design Lead <strong>When:</strong> Top assembly layout</p>
+<p>Build a <strong>Datum Cascade Diagram</strong> for the whole assembly:</p>
+<pre><code>Assembly DRF [A|B|C]
+   │
+   ├── Part 1 (mounts to A,B,C of assy) → its own [A|B|C] aligned to assy
+   │       └── Sub-feature uses Part 1&#x27;s [A|B|C]
+   └── Part 2 (mounts to Part 1) → its [A|B|C] derived from Part 1 mating faces</code></pre>
+<p><strong>Golden rule:</strong> A part&#x27;s datums should match the surfaces by which it is <strong>located and clamped in the assembly</strong>, not the surfaces that were convenient to model from.</p>
+<p>If you can&#x27;t draw a clean cascade, you don&#x27;t yet know how the product is built.</p>
+<hr>
+<h3 id="step-5-choose-datum-features-at-the-part-level">STEP 5 — Choose Datum Features at the Part Level <a class="anchor" href="#step-5-choose-datum-features-at-the-part-level" aria-label="Link to section">#</a></h3>
+<p><strong>Who:</strong> Designer <strong>When:</strong> During detailing</p>
+<p>For each part, pick the 3 datum features using these tests:</p>
+<div class="table-wrap"><table><thead><tr><th>Test</th><th>A good datum feature…</th></tr></thead><tbody><tr><td>Functional</td><td>…actually contacts a mating part, fixture, or seal</td></tr><tr><td>Accessible</td><td>…can be touched by inspection equipment (CMM probe, gauge)</td></tr><tr><td>Stable</td><td>…is large enough to provide a stable rest (not a knife edge)</td></tr><tr><td>Repeatable</td><td>…gives the same result every time the part is set up</td></tr><tr><td>Manufacturable</td><td>…is created early in the process, before features dependent on it</td></tr></tbody></table></div>
+<p><strong>Datum hierarchy:</strong></p>
+<ul><li><strong>Primary (A):</strong> removes 3 DOF — usually a planar face. Min 3 points of contact.</li><li><strong>Secondary (B):</strong> removes 2 DOF — usually a hole, pin, or long edge. Min 2 points.</li><li><strong>Tertiary (C):</strong> removes 1 DOF — usually a hole, slot, or short edge. Min 1 point.</li></ul>
+<p>If a part is a <strong>shaft</strong> → primary is often the axis (cylindrical datum), secondary a face, tertiary a keyway. If a part is a <strong>bracket</strong> → primary is the mounting face, secondary the dowel-pin hole, tertiary a second hole.</p>
+<hr>
+<h3 id="step-6-apply-geometric-tolerances-by-function-not-by-habit">STEP 6 — Apply Geometric Tolerances by Function (not by habit) <a class="anchor" href="#step-6-apply-geometric-tolerances-by-function-not-by-habit" aria-label="Link to section">#</a></h3>
+<p>Use this <strong>decision tree</strong> for picking the right symbol:</p>
+<pre><code>Is the feature a SIZE feature (hole, slot, pin, width)?
+├── YES → Is its LOCATION critical?
+│   ├── YES → POSITION ⌖ (with MMC if assembly clearance)
+│   └── NO  → just ± size tolerance
+│        └── Is its ORIENTATION critical?
+│             └── YES → PERPENDICULARITY / PARALLELISM / ANGULARITY
+└── NO (it&#x27;s a surface)
+    ├── Form only (no datum)?    → FLATNESS / STRAIGHTNESS / CIRCULARITY / CYLINDRICITY
+    ├── Orientation to a datum?  → PERPENDICULARITY / PARALLELISM / ANGULARITY
+    ├── Location of a surface?   → PROFILE OF A SURFACE (with datums)
+    └── Runout of a rotating sf? → CIRCULAR / TOTAL RUNOUT</code></pre>
+<p><strong>Symbol cheat sheet:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Type</th><th>Symbol</th><th>When to use</th><th>Datum needed?</th></tr></thead><tbody><tr><td><strong>Form</strong></td><td>⏤ Straightness, ⏥ Flatness, ○ Circularity, ⌭ Cylindricity</td><td>Free-standing form errors (sealing, bearing seats)</td><td>No</td></tr><tr><td><strong>Orientation</strong></td><td>⟂ Perp, ∥ Parallel, ∠ Angularity</td><td>Orientation to a reference</td><td>Yes (1)</td></tr><tr><td><strong>Location</strong></td><td>⌖ Position, ◎ Concentricity<em>, ⌯ Symmetry</em></td><td>Where a feature lives</td><td>Yes (usually 3)</td></tr><tr><td><strong>Profile</strong></td><td>⌓ Profile of line, ⌒ Profile of surface</td><td>Complex shapes, location of a face</td><td>Yes (mostly)</td></tr><tr><td><strong>Runout</strong></td><td>↗ Circular, ⌰ Total</td><td>Rotating parts</td><td>Yes (axis)</td></tr></tbody></table></div>
+<p><em>\</em>Concentricity and Symmetry were deprecated/removed in ASME Y14.5-2018. Use Position or Profile instead.*</p>
+<p><strong>Material condition modifiers:</strong></p>
+<ul><li><strong>Ⓜ MMC (Maximum Material Condition):</strong> use for <strong>clearance fits</strong> — gives a free bonus tolerance as features depart from MMC. Cheaper to inspect with a functional gauge.</li><li><strong>Ⓛ LMC (Least Material Condition):</strong> use to protect <strong>minimum wall thickness</strong> or <strong>minimum engagement</strong>.</li><li><strong>RFS (default if no modifier):</strong> use for <strong>press fits, bearings, seals, alignment</strong> — bonus tolerance not allowed.</li></ul>
+<hr>
+<h3 id="step-7-set-the-numbers-the-actual-tolerance-values">STEP 7 — Set the Numbers (the actual tolerance values) <a class="anchor" href="#step-7-set-the-numbers-the-actual-tolerance-values" aria-label="Link to section">#</a></h3>
+<p>Values come from <strong>Step 3&#x27;s stack-up</strong>, not from a textbook table. But sanity-check against process capability:</p>
+<div class="table-wrap"><table><thead><tr><th>Process</th><th>Typical achievable tolerance (mm) on a 25 mm feature</th></tr></thead><tbody><tr><td>Sand casting</td><td>±0.8</td></tr><tr><td>Investment casting</td><td>±0.25</td></tr><tr><td>Hot rolled steel</td><td>±0.5</td></tr><tr><td>Turning (rough)</td><td>±0.1</td></tr><tr><td>Turning (finish)</td><td>±0.025</td></tr><tr><td>Milling</td><td>±0.05</td></tr><tr><td>Grinding</td><td>±0.005</td></tr><tr><td>Lapping</td><td>±0.002</td></tr><tr><td>Sheet-metal bend</td><td>±0.25 (location), ±1° (angle)</td></tr><tr><td>Plastic injection moulding</td><td>±0.1 to ±0.3</td></tr></tbody></table></div>
+<p><strong>Avoid &quot;tolerance creep&quot;:</strong> don&#x27;t tighten just because you can. Every halving of a tolerance roughly <strong>doubles cost</strong>.</p>
+<hr>
+<h3 id="step-8-document-on-the-drawing-per-the-standard">STEP 8 — Document on the Drawing per the Standard <a class="anchor" href="#step-8-document-on-the-drawing-per-the-standard" aria-label="Link to section">#</a></h3>
+<p>ASME Y14.5 (or ISO 1101) rules to follow strictly:</p>
+<ol><li><strong>One general note</strong> declares the standard: <em>&quot;DIMENSIONS AND TOLERANCES PER ASME Y14.5-2018&quot;</em>.</li><li><strong>General tolerance block</strong> for unspecified dimensions (e.g., per ISO 2768-mK).</li><li><strong>Every datum letter</strong> used in an FCF must be <strong>defined</strong> somewhere on the drawing (datum feature symbol on the actual feature).</li><li><strong>Datum sequence in FCFs matters</strong> — <code>[A|B|C]</code> ≠ <code>[B|A|C]</code>.</li><li><strong>FCF format:</strong> Symbol | Tolerance zone (with shape modifier ⌀ if cylindrical) | Material modifier | Datum(s) with their modifiers.</li><li><strong>Basic dimensions</strong> (boxed numbers) define the <strong>true theoretical</strong> location/orientation; the FCF then gives the allowed variation about it.</li><li><strong>Don&#x27;t mix</strong> ± tolerances and position tolerances on the same feature without good reason.</li><li><strong>Refine, don&#x27;t conflict:</strong> a tighter form tolerance can be added INSIDE a profile or position tolerance, never larger.</li></ol>
+<hr>
+<h3 id="step-9-peer-check-the-gdt-specific-checks">STEP 9 — Peer Check (the GD&amp;T-specific checks) <a class="anchor" href="#step-9-peer-check-the-gdt-specific-checks" aria-label="Link to section">#</a></h3>
+<p>Add these to your <strong>Checker Independent Review</strong> for any drawing with GD&amp;T:</p>
+<ul class="task-list"><li>Standard cited (ASME Y14.5-xxxx or ISO 1101 + supporting standards).</li><li>Every datum letter in an FCF has a datum feature symbol on the drawing.</li><li>No reused datum letters with different meanings on the same drawing.</li><li>Datum sequence reflects how the part is actually fixtured / assembled.</li><li>No floating tolerances (every FCF references the right datums for its function).</li><li>No conflict between ± and GD&amp;T tolerances on the same feature.</li><li>Basic dimensions used for theoretical locations; toleranced dims removed.</li><li>Material modifiers (Ⓜ/Ⓛ) used intentionally and consistent with fit type.</li><li>Deprecated symbols (concentricity, symmetry) replaced with position/profile.</li><li>Tolerance values <strong>traceable</strong> to a stack-up (ask: &quot;Why this value?&quot;).</li><li>Tolerances achievable on the chosen process (Step 7 capability table).</li><li>Inspectable — Quality can measure each one with available metrology.</li><li>No &quot;TBD&quot; or implied datums.</li></ul>
+<hr>
+<h3 id="step-10-verify-the-gdt-4-layer-verification">STEP 10 — Verify the GD&amp;T (4-layer verification) <a class="anchor" href="#step-10-verify-the-gdt-4-layer-verification" aria-label="Link to section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Layer</th><th>What you do</th><th>Who</th><th>When</th></tr></thead><tbody><tr><td><strong>L1 — Design-time review</strong></td><td>Step 9 checklist; tolerance stack-up sign-off</td><td>Checker + Stress</td><td>Pre-IFR / IFR</td></tr><tr><td><strong>L2 — Functional Gauge / Soft Gauge</strong></td><td>Build virtual gauge in CAD; verify boundary conditions (MMB / VC) for MMC features</td><td>Mfg/Quality Eng</td><td>Pre-IFC</td></tr><tr><td><strong>L3 — First Article Inspection (FAI)</strong></td><td>Measure each FCF on the first physical part per AS9102 / customer FAI form; CMM program traceable back to datums in the drawing order</td><td>Quality + supplier</td><td>First part off tool</td></tr><tr><td><strong>L4 — Production verification</strong></td><td>SPC on KPCs; periodic CMM re-runs; gauge R&amp;R for any new gauges</td><td>Quality / Production</td><td>Ongoing</td></tr></tbody></table></div>
+<h4 id="l1-design-time-verification-techniques">L1 — Design-time verification techniques <a class="anchor" href="#l1-design-time-verification-techniques" aria-label="Link to section">#</a></h4>
+<ul><li><strong>Walk the datum logic out loud</strong> with another engineer: <em>&quot;If I clamp this part on A, locate against B, and stop against C — does that match how it&#x27;s installed in the assembly?&quot;</em> If not, your datums are wrong.</li><li><strong>Tolerance stack-up reconciliation:</strong> every critical KPC must close in worst-case OR have a documented statistical justification.</li><li><strong>CAD tolerance analysis tools:</strong> SolidWorks TolAnalyst, Creo EZ Tolerance Analysis, Sigmetrix CETOL, 3DCS, Siemens VSA. Run BEFORE issuing for IFC.</li><li><strong>Datum Reference Frame visualization:</strong> sketch the 3-2-1 contact points in CAD; the simulated DRF should rest on real, contactable surfaces.</li></ul>
+<h4 id="l2-pre-manufacture-verification">L2 — Pre-manufacture verification <a class="anchor" href="#l2-pre-manufacture-verification" aria-label="Link to section">#</a></h4>
+<ul><li><strong>Virtual / soft gauging</strong> in CAD: model the worst-case MMC boundary as a solid, then check that it doesn&#x27;t interfere with mating parts.</li><li><strong>Paper gauge study:</strong> can a fixed-limit gauge be designed to verify the position tolerance? If MMC was applied, the gauge pin size = MMC of hole minus position tolerance.</li><li><strong>Process FMEA:</strong> for each Cat-A GD&amp;T, what&#x27;s the failure mode if it drifts? What&#x27;s the detection method?</li></ul>
+<h4 id="l3-first-article-the-moment-of-truth">L3 — First Article (the moment of truth) <a class="anchor" href="#l3-first-article-the-moment-of-truth" aria-label="Link to section">#</a></h4>
+<ul><li>Inspection report follows the drawing <strong>balloon-by-balloon</strong>.</li><li>CMM program uses the <strong>same datum sequence and modifiers</strong> as the drawing — if drawing says <code>[A|B Ⓜ |C]</code>, the CMM must datum-align in that order with that modifier.</li><li>Discrepancies are routed back via the <strong>NCR/Deviation</strong> process from the SOP — never silently accepted.</li></ul>
+<h4 id="l4-production">L4 — Production <a class="anchor" href="#l4-production" aria-label="Link to section">#</a></h4>
+<ul><li><strong>SPC</strong> (Cp, Cpk ≥ 1.33 typically) on KPCs.</li><li><strong>Gauge R&amp;R</strong> on any new gauge; total GR&amp;R &lt; 10% of tolerance is good, 10-30% acceptable, &gt;30% redesign the measurement.</li><li><strong>Periodic CMM re-validation</strong> of supplier parts.</li></ul>
+<hr>
+<h2 id="component-level-vs-assembly-level-the-deciding-factors">Component-level vs Assembly-level — the deciding factors <a class="anchor" href="#component-level-vs-assembly-level-the-deciding-factors" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Factor</th><th>Start at ASSEMBLY level when…</th><th>Start at COMPONENT level when…</th></tr></thead><tbody><tr><td>Mating complexity</td><td>Multi-part mating, motion, sealing, alignment</td><td>Single isolated part (rare in real products)</td></tr><tr><td>KPCs defined?</td><td>Yes — known assembly-level requirements</td><td>Only if part is standalone (e.g., a bushing sold as stock)</td></tr><tr><td>Tolerance stack risk</td><td>Multiple parts contribute to a critical gap</td><td>Single part defines the feature</td></tr><tr><td>Customer interface</td><td>Bolt pattern, datum reference frame given by customer</td><td>Internal-only part with no external interface</td></tr><tr><td>New design</td><td><strong>Always assembly-down (top-down)</strong></td><td>—</td></tr><tr><td>Reverse engineering / legacy part</td><td>Hybrid — capture function from existing assembly</td><td>If truly orphan</td></tr></tbody></table></div>
+<p><strong>Bottom line:</strong> <strong>95% of the time, GD&amp;T starts at the assembly level and flows down. Component-only GD&amp;T is a special case.</strong></p>
+<hr>
+<h2 id="common-mistakes-and-how-to-avoid-them">Common Mistakes (and how to avoid them) <a class="anchor" href="#common-mistakes-and-how-to-avoid-them" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>❌ Mistake</th><th>✅ Do instead</th></tr></thead><tbody><tr><td>Picking datums by &quot;what&#x27;s biggest&quot; or &quot;what&#x27;s flat&quot;</td><td>Pick by function — what mates, locates, and clamps</td></tr><tr><td>Defining datum A as the back face that nothing touches</td><td>Define datum A as the mounting face that actually contacts the mating part</td></tr><tr><td>Tightening tolerance to &quot;be safe&quot;</td><td>Run a stack-up; allocate per cost-weighted budget</td></tr><tr><td>Using Concentricity / Symmetry</td><td>Use Position or Profile (per ASME Y14.5-2018)</td></tr><tr><td>Mixing ± and GD&amp;T on the same dimension</td><td>Choose one control method per characteristic</td></tr><tr><td>Position on a planar feature</td><td>Use Profile of a Surface</td></tr><tr><td>Forgetting Ⓜ on clearance holes</td><td>Apply Ⓜ MMC — gives free bonus tolerance</td></tr><tr><td>Using Ⓜ on press-fit / bearing seats</td><td>Stay RFS — bonus tolerance breaks the fit</td></tr><tr><td>Different datum letters meaning different things on different sheets</td><td>One letter = one datum, drawing-wide</td></tr><tr><td>Datum sequence inconsistent with assembly fixturing</td><td>Match drawing datum sequence to fixture clamp sequence</td></tr><tr><td>Inspection can&#x27;t find the datum (e.g., on a draft surface)</td><td>Add a datum target (e.g., 6 mm circular target) on a stable spot</td></tr><tr><td>Tolerance zone shape wrong (cylindrical vs square)</td><td>Use ⌀ in the FCF for cylindrical zones (always for holes/pins)</td></tr><tr><td>&quot;Implied 90°&quot; — relying on title-block angle tolerance</td><td>Use Perpendicularity or Profile explicitly for functional 90°</td></tr><tr><td>Datums on the wrong side of a parting line (castings)</td><td>Datum surfaces should be machined, not as-cast, when precision matters</td></tr><tr><td>Over-constrained: 4 datums</td><td>Max 3 datums in a DRF (3-2-1)</td></tr><tr><td>Under-constrained: only 1 datum on a location FCF</td><td>Location needs full DRF (usually all 3)</td></tr></tbody></table></div>
+<hr>
+<h2 id="worked-mini-example">Worked Mini-Example <a class="anchor" href="#worked-mini-example" aria-label="Link to section">#</a></h2>
+<p><strong>Assembly requirement (Step 1):</strong> A bracket bolts to a customer&#x27;s chassis using 4 M8 bolts; a shaft passes through a Ø20H7 bore in the bracket and must align with the chassis hole within 0.1 mm true position when assembled.</p>
+<p><strong>Mating analysis (Step 2):</strong></p>
+<ul><li>Primary contact: back face of bracket meets chassis face → <strong>Datum A</strong> = back face</li><li>Secondary contact: dowel pin in lower-left hole locates the bracket → <strong>Datum B</strong> = Ø6 dowel hole</li><li>Tertiary contact: lower-right bolt hole stops rotation → <strong>Datum C</strong> = Ø9 clearance hole</li></ul>
+<p><strong>Stack-up (Step 3):</strong> chassis hole position tol = 0.05; bracket-to-chassis location budget = 0.1; allowable bracket bore position = 0.1 - 0.05 = <strong>0.05 at MMC</strong> (with bonus available).</p>
+<p><strong>Datum strategy (Steps 4-5):</strong> Datum A = primary planar (back face), Datum B = Ø6 dowel hole at MMC, Datum C = Ø9 clearance hole at MMC.</p>
+<p><strong>FCFs (Step 6):</strong></p>
+<ul><li>Back face: ⏥ Flatness 0.05 (free-standing form for sealing)</li><li>Dowel hole Ø6 H7: ⌖ ⌀0.025 Ⓜ | A</li><li>Clearance hole Ø9: ⌖ ⌀0.1 Ⓜ | A | B Ⓜ</li><li>Bore Ø20 H7: ⌖ ⌀0.05 Ⓜ | A | B Ⓜ | C Ⓜ ← (this is the KPC)</li><li>4× M8 bolt holes: ⌖ ⌀0.3 Ⓜ | A | B Ⓜ | C Ⓜ (loose — clearance fit on bolts)</li></ul>
+<p><strong>Verify (Step 10):</strong></p>
+<ul><li>L1: stack-up shows 0.05 + 0.05 = 0.10 ≤ requirement ✅</li><li>L2: virtual gauge for Ø20 bore = MMC (20.000) − 0.05 = Ø19.95 boundary</li><li>L3: FAI measures all 5 FCFs with CMM in order A → B → C</li><li>L4: SPC on bore position (KPC), Cpk target 1.33</li></ul>
+<hr>
+<h2 id="where-this-fits-into-the-design-review-sop">Where this fits into the Design Review SOP <a class="anchor" href="#where-this-fits-into-the-design-review-sop" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>SOP Stage</th><th>GD&amp;T activity</th></tr></thead><tbody><tr><td><strong>Concept / pre-IFR</strong></td><td>Steps 1–4 (functional analysis, datum cascade, first stack-up)</td></tr><tr><td><strong>IFR</strong></td><td>Steps 5–8 reviewed; Step 9 checker check; Step 10 L1 verification</td></tr><tr><td><strong>IFA</strong></td><td>Stack-up finalized; CMM strategy agreed with Quality; soft-gauge analysis</td></tr><tr><td><strong>IFC</strong></td><td>All FCFs locked, gauge designs released if applicable</td></tr><tr><td><strong>First Article / production</strong></td><td>Step 10 L3 and L4</td></tr><tr><td><strong>As-Built</strong></td><td>Update FCFs only via ECN if NCR/deviation drove a change</td></tr></tbody></table></div>
+<hr>
+<h2 id="quick-reference-the-8-questions-to-ask-any-fcf">Quick reference — the 8 questions to ask any FCF <a class="anchor" href="#quick-reference-the-8-questions-to-ask-any-fcf" aria-label="Link to section">#</a></h2>
+<p>For every feature control frame on a drawing, the checker should be able to answer:</p>
+<ol><li><strong>Why this symbol?</strong> (form / orientation / location / profile / runout)</li><li><strong>Why these datums, in this order?</strong> (matches assembly fixturing)</li><li><strong>Why this tolerance value?</strong> (from a stack-up, not from habit)</li><li><strong>Why this material modifier?</strong> (or why none?)</li><li><strong>Is the tolerance zone shape right?</strong> (cylindrical ⌀ vs total-wide)</li><li><strong>Is it inspectable</strong> with our metrology in the right datum order?</li><li><strong>Is it manufacturable</strong> at this tolerance on the chosen process?</li><li><strong>What happens if it drifts to the limit?</strong> (still functional? FMEA covered?)</li></ol>
+<p>If any answer is &quot;I don&#x27;t know&quot; — fix the GD&amp;T before release.</p>
+<hr>
+<p><strong>End of guide.</strong> Use alongside the Designer Self-Check and Checker checklists in <code>02_checklists/</code>.</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../guides/index.html"><span class="pag-label">Previous</span><span class="pag-title">Guides</span></a>
+<a class="next" href="../guides/mbd.html"><span class="pag-label">Next</span><span class="pag-title">MBD in Creo</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#tldr-where-does-gdt-actually-start">TL;DR — Where does GD&amp;T actually start?</a></li>
+<li class="toc-h2"><a href="#the-10-step-end-to-end-gdt-process">The 10-Step End-to-End GD&amp;T Process</a></li>
+<li class="toc-h3"><a href="#step-1-define-the-functional-requirements-assembly-level">STEP 1 — Define the Functional Requirements (assembly level)</a></li>
+<li class="toc-h3"><a href="#step-2-identify-mating-locating-interfaces">STEP 2 — Identify Mating &amp; Locating Interfaces</a></li>
+<li class="toc-h3"><a href="#step-3-build-the-tolerance-stack-up-first">STEP 3 — Build the Tolerance Stack-Up FIRST</a></li>
+<li class="toc-h3"><a href="#step-4-establish-the-datum-reference-frame-drf-at-the-assembly">STEP 4 — Establish the Datum Reference Frame (DRF) at the Assembly</a></li>
+<li class="toc-h3"><a href="#step-5-choose-datum-features-at-the-part-level">STEP 5 — Choose Datum Features at the Part Level</a></li>
+<li class="toc-h3"><a href="#step-6-apply-geometric-tolerances-by-function-not-by-habit">STEP 6 — Apply Geometric Tolerances by Function (not by habit)</a></li>
+<li class="toc-h3"><a href="#step-7-set-the-numbers-the-actual-tolerance-values">STEP 7 — Set the Numbers (the actual tolerance values)</a></li>
+<li class="toc-h3"><a href="#step-8-document-on-the-drawing-per-the-standard">STEP 8 — Document on the Drawing per the Standard</a></li>
+<li class="toc-h3"><a href="#step-9-peer-check-the-gdt-specific-checks">STEP 9 — Peer Check (the GD&amp;T-specific checks)</a></li>
+<li class="toc-h3"><a href="#step-10-verify-the-gdt-4-layer-verification">STEP 10 — Verify the GD&amp;T (4-layer verification)</a></li>
+<li class="toc-h2"><a href="#component-level-vs-assembly-level-the-deciding-factors">Component-level vs Assembly-level — the deciding factors</a></li>
+<li class="toc-h2"><a href="#common-mistakes-and-how-to-avoid-them">Common Mistakes (and how to avoid them)</a></li>
+<li class="toc-h2"><a href="#worked-mini-example">Worked Mini-Example</a></li>
+<li class="toc-h2"><a href="#where-this-fits-into-the-design-review-sop">Where this fits into the Design Review SOP</a></li>
+<li class="toc-h2"><a href="#quick-reference-the-8-questions-to-ask-any-fcf">Quick reference — the 8 questions to ask any FCF</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" role="img" aria-label="Comment categories A B C and what they block">
+  <defs>
+    <style>
+      .ttl  { font: 600 14px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .code { font: 600 28px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#0a0a0a; }
+      .body { font: 400 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#2a2a2a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; }
+      .strong { font: 600 11px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#0a0a0a; }
+      .box  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .boxA { fill:#0a0a0a; }
+      .boxB { fill:#f1f1f1; stroke:#0a0a0a; stroke-width:1.5; }
+      .line { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">COMMENT CATEGORIES · WHAT THEY BLOCK · WHEN THEY CLOSE</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Three category rows -->
+  <!-- A -->
+  <rect class="boxA" x="40" y="60" width="120" height="80"/>
+  <text class="code" fill="#fff" x="78" y="108">A</text>
+  <text class="ttl"  x="180" y="86">Critical · Must Fix</text>
+  <text class="body" x="180" y="106">Safety · function · code · fit.</text>
+  <text class="body" x="180" y="122">A correctness defect that</text>
+  <text class="body" x="180" y="138">would harm the product.</text>
+
+  <rect class="box" x="540" y="60" width="240" height="80"/>
+  <text class="strong" x="554" y="84">BLOCKS</text>
+  <text class="body" x="554" y="104">IFR · IFA · IFC</text>
+  <text class="strong" x="554" y="124">MUST CLOSE</text>
+  <text class="body" x="554" y="138">Implemented + Verified before gate</text>
+
+  <!-- B -->
+  <rect class="boxB" x="40" y="160" width="120" height="80"/>
+  <text class="code" x="78" y="208">B</text>
+  <text class="ttl"  x="180" y="186">Significant · Should Fix</text>
+  <text class="body" x="180" y="206">Manufacturability · cost · standards.</text>
+  <text class="body" x="180" y="222">Real impact but the product</text>
+  <text class="body" x="180" y="238">would still function.</text>
+
+  <rect class="box" x="540" y="160" width="240" height="80"/>
+  <text class="strong" x="554" y="184">BLOCKS</text>
+  <text class="body" x="554" y="204">IFC (must close or defer w/ rationale)</text>
+  <text class="strong" x="554" y="224">CLOSE BY</text>
+  <text class="body" x="554" y="238">IFA at the latest</text>
+
+  <!-- C -->
+  <rect class="box" x="40" y="260" width="120" height="60"/>
+  <text class="code" x="78" y="304">C</text>
+  <text class="ttl"  x="180" y="282">Minor · Nice-to-Have</text>
+  <text class="body" x="180" y="302">Cosmetic · preference · style.</text>
+
+  <rect class="box" x="540" y="260" width="240" height="60"/>
+  <text class="strong" x="554" y="284">BLOCKS</text>
+  <text class="body" x="554" y="304">Nothing · may be deferred indefinitely</text>
+</svg>

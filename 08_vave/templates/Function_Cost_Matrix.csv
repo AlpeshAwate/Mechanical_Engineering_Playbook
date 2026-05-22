@@ -1,0 +1,10 @@
+Part_or_Feature,Function (Verb-Noun),Function_Class (Basic/Secondary/Aesthetic/Unwanted),Current_Cost,% of Total Cost,Customer_Value_Score (1-5),Cost_Value_Mismatch (Y/N),VAVE_Priority (H/M/L),Notes
+Bracket body,Support load,Basic,2.50,32%,5,N,L,Justified
+Bracket body,Locate shaft,Basic,included,—,5,N,L,
+Powder coat,Resist corrosion,Secondary,1.20,15%,4,N,M,Check alt finishes
+Powder coat,Provide aesthetic colour,Aesthetic,included,—,2,Y,H,Customer doesn't see — eliminate?
+4x M8 bolts,Fasten to chassis,Secondary,0.80,10%,3,N,M,Could combine with weld?
+Boss feature for nameplate,Mount nameplate,Aesthetic,0.45,6%,1,Y,H,Nameplate moved to box — eliminate
+Tight tolerance bore (H6),Locate shaft precisely,Basic,1.60,20%,5,N,L,Justified by KPC
+Surface finish Ra 0.4,Provide sealing surface,Secondary,1.45,17%,4,Y,M,Ra 0.8 may suffice
+,,,,100%,,,,

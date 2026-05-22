@@ -1,0 +1,4 @@
+ID,Date_Logged,Reviewer,Discipline,Drawing_Model_No,Sheet_Zone,Category(A/B/C),Description,Reference(Std/Spec/Section),Proposed_Action,Disposition(Accept/Reject/Defer/Duplicate),Disposition_Rationale,Owner,Due_Date,Status(Open/Implemented/Verified/Closed/Deferred),Implementation_Notes,Verified_By,Verified_Date
+1,2026-05-21,J. Doe,Mfg,DWG-1001,Sht 1 / B3,A,"Internal corner radius R0.5 not achievable with 6mm end-mill; need R3 min.",Mfg Capability MC-04,Increase corner radius to R3,Accept,Agreed in mtg,Originator,2026-05-25,Open,,,
+2,2026-05-21,A. Khan,Quality,DWG-1001,Sht 2 / D5,B,"Position tol 0.1 wrt datum A only - need datums A|B|C for repeatability",ASME Y14.5-2018,Add datum B and C and update FCF,Accept,,Originator,2026-05-26,Open,,,
+3,2026-05-21,M. Singh,Procurement,BOM Line 14,—,C,"Vendor PN obsolete - suggest equivalent ABC-123-X",AVL 2026Q2,Update BOM line 14,Accept,,Originator,2026-05-25,Open,,,

@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>MBD in Creo · Design Review Kit</title>
+<meta name="description" content="Model-Based Definition best practice for Creo, plus a hybrid rollout plan.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">GUIDES</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html" class="active"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Guides</span><span class="sep">/</span><span>MBD in Creo</span></nav>
+    <article>
+      <h1 id="model-based-definition-mbd-in-creo-best-practice-guide">Model-Based Definition (MBD) in Creo — Best-Practice Guide</h1>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" role="img" aria-label="MBD adoption stages 1 to 3">
+  <defs>
+    <style>
+      .ttl   { font: 600 14px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .code  { font: 600 13px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#0a0a0a; }
+      .body  { font: 400 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#2a2a2a; }
+      .meta  { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; }
+      .barBg { fill:#fff; stroke:#0a0a0a; stroke-width:1.25; }
+      .barFill { fill:#0a0a0a; }
+      .barLite { fill:#e5e5e5; stroke:#0a0a0a; stroke-width:1; }
+      .line  { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">MBD ADOPTION · WHERE THE AUTHORITATIVE PMI LIVES</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Column headers -->
+  <text class="meta" x="220" y="58">3D MODEL (PMI)</text>
+  <text class="meta" x="560" y="58">2D DRAWING</text>
+
+  <!-- Stage 1 -->
+  <text class="code" x="20" y="88">STAGE 1</text>
+  <text class="ttl"  x="20" y="106">Drawing master</text>
+  <text class="body" x="20" y="124">3D for visualisation only</text>
+
+  <rect class="barLite" x="200" y="80" width="220" height="46"/>
+  <text class="meta" x="210" y="108">SUPPORTING</text>
+
+  <rect class="barFill" x="500" y="80" width="280" height="46"/>
+  <text class="meta" fill="#fff" x="510" y="108">LEGAL AUTHORITY</text>
+
+  <!-- Stage 2 -->
+  <text class="code" x="20" y="170">STAGE 2</text>
+  <text class="ttl"  x="20" y="188">Hybrid (recommended)</text>
+  <text class="body" x="20" y="206">Model authoritative; drawing</text>
+  <text class="body" x="20" y="220">carries "for reference" note</text>
+
+  <rect class="barFill" x="200" y="162" width="380" height="46"/>
+  <text class="meta" fill="#fff" x="210" y="190">LEGAL AUTHORITY · FULL SEMANTIC PMI</text>
+
+  <rect class="barLite" x="600" y="162" width="180" height="46"/>
+  <text class="meta" x="610" y="190">FOR REFERENCE</text>
+
+  <!-- Stage 3 -->
+  <text class="code" x="20" y="252">STAGE 3</text>
+  <text class="ttl"  x="20" y="270">Drawingless</text>
+  <text class="body" x="20" y="288">STEP AP242 + 3D PDF only</text>
+
+  <rect class="barFill" x="200" y="244" width="580" height="46"/>
+  <text class="meta" fill="#fff" x="210" y="272">LEGAL AUTHORITY · ALL PMI · ALL CONTROL</text>
+
+  <!-- Bottom note -->
+  <text class="meta" x="20" y="320">MOST TEAMS REACH STAGE 2 IN 12–24 MONTHS AND STAY THERE WITH HIGH ROI</text>
+</svg><figcaption class="diagram-caption">FIG. 4 · MBD adoption stages</figcaption></figure>
+
+<p><strong>Companion to ENG-SOP-DR-001 and the GD&amp;T End-to-End Process guide</strong> <strong>Standards:</strong> ASME Y14.41-2019 (Digital Product Definition Data Practices) · ISO 16792 · ASME Y14.5-2018</p>
+<hr>
+<h2 id="tldr">TL;DR <a class="anchor" href="#tldr" aria-label="Link to section">#</a></h2>
+<p><strong>MBD = the 3D model is the master.</strong> All Product Manufacturing Information (PMI) — dimensions, GD&amp;T, notes, surface finishes, materials, BOM data — lives inside the 3D model, not on a 2D sheet.</p>
+<p>In Creo this is done with the <strong>MBD module</strong> (formerly &quot;Creo Parametric MBD Extension&quot;) using <strong>3D Annotations</strong>, <strong>Annotation Features</strong>, <strong>Combined States</strong>, and <strong>Semantic PMI</strong>.</p>
+<p><strong>The right level of MBD adoption is rarely &quot;100% drawingless on day one.&quot;</strong> Most successful teams run a <strong>hybrid model</strong>: full PMI in the 3D model + a much simpler 2D drawing for human reference. Move the legal authority to the 3D model first, simplify the drawing second.</p>
+<hr>
+<h2 id="1-what-mbd-actually-delivers-and-what-it-doesnt">1. What MBD actually delivers (and what it doesn&#x27;t) <a class="anchor" href="#1-what-mbd-actually-delivers-and-what-it-doesnt" aria-label="Link to section">#</a></h2>
+<h3 id="benefits-when-done-right">Benefits — when done right <a class="anchor" href="#benefits-when-done-right" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Single source of truth.</strong> No drift between model geometry and the dimensions on a sheet.</li><li><strong>Downstream automation:</strong> CMM (PC-DMIS, Calypso), CAM (Mastercam, NX CAM), additive, robotic inspection, and supplier portals can <strong>read</strong> semantic PMI directly.</li><li><strong>Fewer drawing errors:</strong> ~40-60% of drawing change traffic disappears once dims are model-derived.</li><li><strong>Faster reviews:</strong> reviewers walk the 3D, not 18 sheets.</li><li><strong>Better for complex geometry:</strong> surfaces, organic shapes, weldments — much clearer in 3D.</li><li><strong>Better supplier interface:</strong> STEP AP242 / 3D PDF carries PMI to anyone, no Creo licence required.</li></ul>
+<h3 id="limitations-what-mbd-does-not-fix">Limitations / what MBD does NOT fix <a class="anchor" href="#limitations-what-mbd-does-not-fix" aria-label="Link to section">#</a></h3>
+<ul><li>A bad GD&amp;T scheme is still bad in 3D. <strong>MBD amplifies GD&amp;T discipline — it doesn&#x27;t replace it.</strong></li><li>Shop floors without large monitors / tablets still need a printable view.</li><li>Some customer contracts and certification regimes still require a signed 2D drawing.</li><li>Legacy ERP, PLM, and supplier systems may not consume STEP AP242 yet.</li><li>Older Creo versions (&lt;Creo 4) have weaker semantic PMI — verify your release.</li></ul>
+<hr>
+<h2 id="2-creos-mbd-toolset-what-to-actually-use">2. Creo&#x27;s MBD toolset — what to actually use <a class="anchor" href="#2-creos-mbd-toolset-what-to-actually-use" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Creo capability</th><th>What it&#x27;s for</th><th>When to use</th></tr></thead><tbody><tr><td><strong>Annotation Feature</strong></td><td>Group related PMI (a dim + tol + datum + note) into one editable feature in the model tree</td><td>Always — the foundation of clean MBD</td></tr><tr><td><strong>Annotation Plane / Orientation</strong></td><td>Plane on which an annotation lives and the view direction it faces</td><td>One per logical viewing direction; reuse aggressively</td></tr><tr><td><strong>3D Annotations (Dimension, GTOL, Datum, Surface Finish, Note)</strong></td><td>The actual PMI symbols</td><td>Apply per the GD&amp;T process</td></tr><tr><td><strong>Semantic Reference (vs cosmetic)</strong></td><td>Links the PMI to the actual face/edge/axis (machine-readable)</td><td><strong>Always semantic</strong> — never cosmetic-only for released MBD</td></tr><tr><td><strong>Combined State</strong></td><td>Saved view: orientation + simplified rep + cross-section + visible annotations + explode</td><td>One per FCF or per logical inspection view</td></tr><tr><td><strong>Annotation Feature in Assemblies</strong></td><td>PMI that lives in the assembly (not the part)</td><td>Assembly-level GD&amp;T, fastener torque, build sequence notes</td></tr><tr><td><strong>Driven / Driving Dimensions</strong></td><td>Distinguish auto-derived from manually placed</td><td>Use driven for stack-up snapshots; driving for design intent</td></tr><tr><td><strong>Note Placeholders / Parameters</strong></td><td>Inject part number, rev, material, mass from model parameters into notes</td><td>Title-block-equivalent info in the 3D</td></tr><tr><td><strong>Mass Properties on PMI</strong></td><td>Show mass / CoG as model annotation</td><td>When PMI delivery requires it</td></tr><tr><td><strong>3D PDF Publish</strong> (Creo View / Adobe)</td><td>Lightweight, royalty-free PMI-carrying file for shop / supplier / customer</td><td>Standard distribution format</td></tr><tr><td><strong>STEP AP242 export</strong></td><td>Open-standard PMI carrier — machine-readable</td><td>For CMM, CAM, and supplier kits</td></tr><tr><td><strong>JT export with PMI</strong></td><td>Lightweight for visualization &amp; some downstream tools</td><td>When customer/supplier standard is JT</td></tr></tbody></table></div>
+<blockquote><p><strong>Avoid:</strong> Cosmetic-only annotations (text floating without a semantic reference). They look fine to a human but are invisible to a CMM/CAM consumer — so you lose the whole point of MBD.</p></blockquote>
+<hr>
+<h2 id="3-creo-mbd-setup-do-this-once-per-project">3. Creo MBD setup — do this once, per project <a class="anchor" href="#3-creo-mbd-setup-do-this-once-per-project" aria-label="Link to section">#</a></h2>
+<h3 id="31-configuration-configpro-configdtl">3.1 Configuration (config.pro / config.dtl) <a class="anchor" href="#31-configuration-configpro-configdtl" aria-label="Link to section">#</a></h3>
+<p>Set these so every designer produces consistent MBD:</p>
+<div class="table-wrap"><table><thead><tr><th>Option</th><th>Recommended value</th><th>Why</th></tr></thead><tbody><tr><td><code>mbd_default</code></td><td><code>yes</code></td><td>New parts/assemblies start in MBD mode</td></tr><tr><td><code>default_annotation_orientation</code></td><td><code>as_oriented</code></td><td>Annotations stay readable in saved views</td></tr><tr><td><code>tol_mode</code></td><td><code>nominal</code> (and use GTOLs)</td><td>Forces explicit GD&amp;T rather than implicit ±</td></tr><tr><td><code>tolerance_standard</code></td><td><code>ansi</code> or <code>iso</code></td><td>Match your drafting standard</td></tr><tr><td><code>gtol_datums</code></td><td><code>std_asme</code></td><td>ASME Y14.5 datum behavior</td></tr><tr><td><code>model_grid_spacing</code></td><td>per company std</td><td>Consistent annotation grid</td></tr><tr><td><code>iso_ordinate_delta_format</code></td><td><code>yes</code> (if ISO)</td><td>ISO-conformant ordinate dims</td></tr><tr><td><code>display_annotations</code></td><td><code>yes</code></td><td>Annotations visible by default</td></tr><tr><td><code>set_active_annotation_feat_first</code></td><td><code>yes</code></td><td>New PMI goes into the active annotation feature</td></tr><tr><td><code>export_3dpdf_template</code></td><td>path to company template</td><td>Branded PDF output</td></tr></tbody></table></div>
+<h3 id="32-start-parts-assembly-templates">3.2 Start parts / assembly templates <a class="anchor" href="#32-start-parts-assembly-templates" aria-label="Link to section">#</a></h3>
+<ul><li>Build a <strong>company MBD start part</strong> with:<ul><li>Default datum planes named (FRONT/TOP/RIGHT, or DTM_A/B/C if you map to ASME datums).</li><li>Default annotation planes (one per cardinal view + an isometric for general notes).</li><li>Empty &quot;General Notes&quot;, &quot;Title Block&quot;, &quot;Datum Definitions&quot; annotation features.</li><li>Required model parameters (PART_NO, DESCRIPTION, MATERIAL, FINISH, MASS, REV, PROJECT, STANDARD).</li><li>A note that auto-reads those parameters → acts as the digital title block.</li><li>Default mass properties units, accuracy, and tolerance class.</li></ul></li></ul>
+<h3 id="33-naming-conventions-critical-for-traceability">3.3 Naming conventions (critical for traceability) <a class="anchor" href="#33-naming-conventions-critical-for-traceability" aria-label="Link to section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Convention</th><th>Example</th></tr></thead><tbody><tr><td>Annotation Feature</td><td><code>AF_&lt;purpose&gt;</code></td><td><code>AF_DATUM_A</code>, <code>AF_BORE_POSITION</code>, <code>AF_GEN_NOTES</code></td></tr><tr><td>Datum Feature</td><td><code>&lt;LETTER&gt;</code> (single letter only)</td><td><code>A</code>, <code>B</code>, <code>C</code> (not <code>DTM5</code>)</td></tr><tr><td>Annotation Plane</td><td><code>AP_&lt;view&gt;</code></td><td><code>AP_FRONT</code>, <code>AP_ISO</code>, <code>AP_SECTION_A</code></td></tr><tr><td>Combined State</td><td><code>CS_&lt;purpose&gt;</code></td><td><code>CS_GEN_VIEW</code>, <code>CS_BORE_INSPECTION</code>, <code>CS_FAI_VIEW</code></td></tr></tbody></table></div>
+<hr>
+<h2 id="4-end-to-end-mbd-workflow-in-creo-mirrors-the-gdt-process">4. End-to-end MBD workflow in Creo (mirrors the GD&amp;T process) <a class="anchor" href="#4-end-to-end-mbd-workflow-in-creo-mirrors-the-gdt-process" aria-label="Link to section">#</a></h2>
+<p>This is the <strong>practical sequence</strong> a designer follows for every MBD-released part.</p>
+<h3 id="step-1-set-up-the-part-for-mbd">Step 1 — Set up the part for MBD <a class="anchor" href="#step-1-set-up-the-part-for-mbd" aria-label="Link to section">#</a></h3>
+<ol><li>Use the company MBD start part.</li><li>Populate model parameters (PART_NO, REV, MATERIAL, FINISH).</li><li>Confirm units, tolerance class, mass accuracy.</li></ol>
+<h3 id="step-2-build-geometry-with-named-functional-datums">Step 2 — Build geometry with named, functional datums <a class="anchor" href="#step-2-build-geometry-with-named-functional-datums" aria-label="Link to section">#</a></h3>
+<ol><li>Rename default datum planes to match your assembly DRF (Datum A, B, C) <strong>only</strong> if those planes are the actual functional datums. Otherwise leave them and create new datum features on real geometry.</li><li>Use <strong>Datum Feature symbols</strong> placed on the actual face/axis — not on default planes — for any functional datum.</li><li>Create features in the order they will be machined (helps both manufacturing and FAI).</li></ol>
+<h3 id="step-3-create-annotation-planes-by-logical-view">Step 3 — Create Annotation Planes by logical view <a class="anchor" href="#step-3-create-annotation-planes-by-logical-view" aria-label="Link to section">#</a></h3>
+<ul><li>One per cardinal direction (Front, Top, Right, Iso).</li><li>Extra planes for section/detail views (e.g., <code>AP_SEC_A_A</code>).</li><li>All PMI for a given direction lives on that plane.</li><li><strong>Avoid:</strong> placing PMI on default planes — they may rotate or hide unexpectedly in viewers.</li></ul>
+<h3 id="step-4-group-pmi-into-annotation-features">Step 4 — Group PMI into Annotation Features <a class="anchor" href="#step-4-group-pmi-into-annotation-features" aria-label="Link to section">#</a></h3>
+<ul><li>One Annotation Feature per logical group:<ul><li><code>AF_DATUM_A</code>, <code>AF_DATUM_B</code>, <code>AF_DATUM_C</code> — datum definitions</li><li><code>AF_BORE_PRINCIPAL</code> — the KPC bore: ⌀ dim + position tol + form refinement</li><li><code>AF_MOUNTING_PATTERN</code> — 4 bolt holes + their pattern position</li><li><code>AF_GEN_NOTES</code>, <code>AF_TITLE_BLOCK</code></li></ul></li><li>Why: when you edit / revise, you can suppress/show whole groups, and the model tree tells the reviewer <strong>what the PMI is for</strong>.</li></ul>
+<h3 id="step-5-apply-semantic-pmi-in-the-gdt-process-order">Step 5 — Apply Semantic PMI (in the GD&amp;T process order) <a class="anchor" href="#step-5-apply-semantic-pmi-in-the-gdt-process-order" aria-label="Link to section">#</a></h3>
+<p>Per the GD&amp;T guide, after the assembly-level functional analysis &amp; stack-up:</p>
+<ol><li>Place <strong>Datum Features</strong> first (semantic — pick the actual surface/axis).</li><li>Place <strong>basic dimensions</strong> for theoretical locations.</li><li>Place <strong>GTOLs (Feature Control Frames)</strong> — Creo&#x27;s GTOL dialog enforces:<ul><li>Symbol selection</li><li>Tolerance value</li><li>Material modifier (Ⓜ / Ⓛ)</li><li>Datum references in correct order with their modifiers</li></ul></li><li>Place <strong>size dimensions</strong> with ± where needed (limits, fits).</li><li>Place <strong>surface finish, notes, weld symbols, thread callouts</strong>.</li><li><strong>Verify each PMI is SEMANTIC</strong>, not cosmetic:<ul><li>In Creo, semantic references show coloured highlights on the referenced geometry.</li><li>Use <strong>Tools → Investigate → Annotation References</strong> to audit.</li></ul></li></ol>
+<h3 id="step-6-create-combined-states-the-drawing-views-of-mbd">Step 6 — Create Combined States (the &quot;drawing views&quot; of MBD) <a class="anchor" href="#step-6-create-combined-states-the-drawing-views-of-mbd" aria-label="Link to section">#</a></h3>
+<p>Combined State = saved orientation + visibility of annotations + simplified rep + cross-section + explode + layer state.</p>
+<p>Recommended minimum set:</p>
+<div class="table-wrap"><table><thead><tr><th>Combined State</th><th>Shows</th></tr></thead><tbody><tr><td><code>CS_DEFAULT</code></td><td>Iso view, title block + general notes only</td></tr><tr><td><code>CS_DATUMS</code></td><td>All datum features visible, others suppressed</td></tr><tr><td><code>CS_FRONT_PMI</code></td><td>Front orientation, PMI on FRONT annotation plane only</td></tr><tr><td><code>CS_TOP_PMI</code></td><td>Top orientation, PMI on TOP plane</td></tr><tr><td><code>CS_RIGHT_PMI</code></td><td>Right orientation, PMI on RIGHT plane</td></tr><tr><td><code>CS_KPC_&lt;feature&gt;</code></td><td>Per KPC: zoom + cross-section + only that FCF visible</td></tr><tr><td><code>CS_FAI_VIEW</code></td><td>Inspector&#x27;s view — all measurable PMI + balloons</td></tr></tbody></table></div>
+<p>Combined States are what a <strong>3D PDF viewer / customer / inspector</strong> clicks through. They replace drawing sheets.</p>
+<h3 id="step-7-validate-the-mbd-model">Step 7 — Validate the MBD model <a class="anchor" href="#step-7-validate-the-mbd-model" aria-label="Link to section">#</a></h3>
+<p>Run Creo&#x27;s built-in checks <strong>before</strong> publishing:</p>
+<ul><li><strong>Tools → Annotation → Annotation Feature Verification</strong>: confirms every annotation has a valid semantic reference.</li><li><strong>Tools → Investigate → Geometry Check</strong>: no bad geometry.</li><li><strong>Analysis → Mass Properties</strong>: matches expectation; updates parameter.</li><li><strong>Tools → Auditor / ModelCHECK</strong> (if licensed): enforce company MBD rules automatically (datum naming, missing PMI, cosmetic-only annotations, parameter completeness).</li></ul>
+<h3 id="step-8-publish-the-deliverables">Step 8 — Publish the deliverables <a class="anchor" href="#step-8-publish-the-deliverables" aria-label="Link to section">#</a></h3>
+<p>For each release, generate from the SAME revision:</p>
+<ol><li><strong>Native Creo .prt / .asm</strong> (PDM master).</li><li><strong>STEP AP242</strong> with PMI — machine-readable, the new gold standard for supplier exchange.</li><li><strong>3D PDF</strong> (PRC or U3D) — universally viewable, carries Combined States as bookmarks.</li><li><strong>JT with PMI</strong> — if customer/supplier requires it.</li><li><strong>(Hybrid only)</strong> a minimal 2D drawing referencing the 3D model as authority (see §6).</li></ol>
+<h3 id="step-9-tie-into-the-design-review-sop">Step 9 — Tie into the Design Review SOP <a class="anchor" href="#step-9-tie-into-the-design-review-sop" aria-label="Link to section">#</a></h3>
+<ul><li>IFR: PMI roughed in, datums and KPCs locked, Combined States created.</li><li>IFA: PMI complete, customer reviews 3D PDF.</li><li>IFC: All PMI semantic-verified by ModelCHECK / annotation audit, signed, locked in PDM.</li><li>As-Built: Update Annotation Features per redlines &amp; ECNs.</li></ul>
+<hr>
+<h2 id="5-where-to-put-pmi-part-vs-assembly">5. Where to put PMI — part vs assembly <a class="anchor" href="#5-where-to-put-pmi-part-vs-assembly" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>PMI item</th><th>Lives in the PART</th><th>Lives in the ASSEMBLY</th></tr></thead><tbody><tr><td>Feature sizes (holes, slots, fillets)</td><td>✅</td><td>—</td></tr><tr><td>Form tolerances (flatness, cylindricity)</td><td>✅</td><td>—</td></tr><tr><td>Component datums (A, B, C of the part)</td><td>✅</td><td>—</td></tr><tr><td>Surface finish</td><td>✅</td><td>—</td></tr><tr><td>Material, finish, coating notes</td><td>✅</td><td>—</td></tr><tr><td>Inter-part position / orientation (e.g., shaft to bushing concentricity in operation)</td><td>—</td><td>✅</td></tr><tr><td>Bolt torques, sequence</td><td>—</td><td>✅</td></tr><tr><td>Assembly-level KPCs (gap, alignment, parallelism between sub-assemblies)</td><td>—</td><td>✅</td></tr><tr><td>Build / assembly notes</td><td>—</td><td>✅</td></tr><tr><td>Customer interface datums (assembly DRF)</td><td>—</td><td>✅</td></tr></tbody></table></div>
+<blockquote><p>Assembly-level PMI uses <strong>Creo Assembly Annotations</strong>, often with <strong>Note Component</strong> and <strong>Annotation Feature in Assembly</strong>.</p></blockquote>
+<hr>
+<h2 id="6-hybrid-mbd-the-realistic-transition-path">6. Hybrid MBD — the realistic transition path <a class="anchor" href="#6-hybrid-mbd-the-realistic-transition-path" aria-label="Link to section">#</a></h2>
+<p>Few organisations go drawingless overnight. Use this 3-stage roadmap:</p>
+<h3 id="stage-1-drawing-master-3d-supporting-today-most-teams">Stage 1 — &quot;Drawing master + 3D supporting&quot; (today, most teams) <a class="anchor" href="#stage-1-drawing-master-3d-supporting-today-most-teams" aria-label="Link to section">#</a></h3>
+<ul><li>Drawing is legal authority.</li><li>3D has visualisation, maybe basic 3D PDF for review.</li></ul>
+<h3 id="stage-2-mbd-master-simplified-drawing-the-sweet-spot">Stage 2 — &quot;MBD master + Simplified drawing&quot; (the sweet spot) <a class="anchor" href="#stage-2-mbd-master-simplified-drawing-the-sweet-spot" aria-label="Link to section">#</a></h3>
+<ul><li><strong>3D model with full PMI is the legal authority</strong> (title block in the model + Combined States).</li><li>Drawing sheet exists but is minimal: title block, key views, table of contents pointing to Combined States, notes that don&#x27;t fit in 3D. Marked <strong>&quot;FOR REFERENCE ONLY — SEE 3D MODEL FOR AUTHORITATIVE PMI&quot;</strong> per ASME Y14.41.</li><li>All FCFs, sizes, datums on the 3D — drawing does not duplicate them.</li><li>This is what 90% of MBD-adopting teams do for the first 2–3 years.</li></ul>
+<h3 id="stage-3-drawingless-full-mbd">Stage 3 — &quot;Drawingless&quot; (full MBD) <a class="anchor" href="#stage-3-drawingless-full-mbd" aria-label="Link to section">#</a></h3>
+<ul><li>No 2D sheet released. STEP AP242 + 3D PDF only.</li><li>Title block, revision history, ECN list — all model annotations.</li><li>Requires customer contractual buy-in, downstream tool readiness, and shop-floor 3D viewers.</li></ul>
+<p><strong>Pick a target stage</strong> for your team and put it on the roadmap. Don&#x27;t be ashamed to stay at Stage 2 — it captures most of the benefit with low risk.</p>
+<hr>
+<h2 id="7-creo-specific-best-practices-the-what-to-do">7. Creo-specific best practices (the &quot;what to do&quot;) <a class="anchor" href="#7-creo-specific-best-practices-the-what-to-do" aria-label="Link to section">#</a></h2>
+<h3 id="modelling">Modelling <a class="anchor" href="#modelling" aria-label="Link to section">#</a></h3>
+<ul><li>Build features in <strong>machining order</strong> when feasible — datum-defining features first, then features that depend on them. This makes the model self-documenting.</li><li>Name every feature you would call out in PMI (e.g., <code>Bore_Principal_Ø20H7</code>).</li><li>Use <strong>Skeleton models</strong> in assemblies to carry the assembly DRF and interface PMI into all parts.</li><li>Use <strong>Family Tables / Configurations</strong>: each instance must inherit MBD correctly — verify before release.</li></ul>
+<h3 id="pmi-placement">PMI placement <a class="anchor" href="#pmi-placement" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Always semantic</strong> — pick the actual referenced geometry, never a stray edge.</li><li>One annotation plane per logical view direction; <strong>never</strong> one plane with everything on it.</li><li>Group related PMI into one Annotation Feature.</li><li>Use <strong>Note Placeholders</strong> that read model parameters — never type &quot;Rev 2&quot; as static text.</li><li>Put <strong>datum feature symbols on the feature itself</strong>, not on an extension line where possible.</li></ul>
+<h3 id="combined-states">Combined States <a class="anchor" href="#combined-states" aria-label="Link to section">#</a></h3>
+<ul><li>Make Combined States <strong>reviewer-friendly</strong>: short, focused, one job each.</li><li>Always include a <code>CS_DEFAULT</code> startup state — the viewer should land somewhere readable.</li><li>Use <strong>layer states</strong> inside Combined States to hide construction geometry / sketches.</li></ul>
+<h3 id="publishing">Publishing <a class="anchor" href="#publishing" aria-label="Link to section">#</a></h3>
+<ul><li>Publish STEP AP242 and 3D PDF in the SAME release transmittal as the .prt.</li><li>Test the 3D PDF in Adobe Reader (not just Creo View) — that&#x27;s what the customer will use.</li><li>For STEP AP242, validate the export with a free viewer (CADIQ, Theorem, or your CMM software) — confirm PMI is semantic and readable.</li></ul>
+<h3 id="assemblies">Assemblies <a class="anchor" href="#assemblies" aria-label="Link to section">#</a></h3>
+<ul><li>Place assembly PMI on <strong>assembly-level annotation planes</strong>.</li><li>Use <strong>Component Display</strong> + <strong>Simplified Reps</strong> to keep MBD assemblies light.</li><li>Mass-properties, CoG, envelope annotations belong on the assembly, not in the parts.</li></ul>
+<hr>
+<h2 id="8-what-to-avoid-the-what-not-to-do">8. What to avoid (the &quot;what NOT to do&quot;) <a class="anchor" href="#8-what-to-avoid-the-what-not-to-do" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>❌ Don&#x27;t</th><th>✅ Do instead</th></tr></thead><tbody><tr><td>Place PMI as cosmetic-only text &quot;to make the screenshot look right&quot;</td><td>Always semantic, references the real geometry</td></tr><tr><td>Dump every dimension you&#x27;d put on a drawing into one annotation plane</td><td>Group by view, by feature, by function into Annotation Features + planes</td></tr><tr><td>Put datum letters on default datum planes</td><td>Place datum feature symbols on the actual functional surface</td></tr><tr><td>Use Concentricity / Symmetry GTOLs</td><td>Per Y14.5-2018, use Position or Profile</td></tr><tr><td>Hard-type the revision into a note</td><td>Use a parameter-driven note (<code>&amp;REV</code>)</td></tr><tr><td>Skip Combined States (&quot;the user can rotate it themselves&quot;)</td><td>Combined States ARE your drawing views; reviewers shouldn&#x27;t have to hunt</td></tr><tr><td>Release a Creo .prt and a STEP without PMI</td><td>STEP AP242 with semantic PMI; verify after export</td></tr><tr><td>Use the 2D drawing as the legal authority while also putting full PMI in the 3D (duplication risk)</td><td>Pick ONE authority (the model) and minimise the drawing</td></tr><tr><td>Use cosmetic GTOLs (no semantic reference)</td><td>Always semantic GTOL — CMM software won&#x27;t see cosmetic ones</td></tr><tr><td>Forget to update Combined States after a geometry change</td><td>Audit Combined States as part of the IFA → IFC checklist</td></tr><tr><td>Apply MBD without a clean GD&amp;T strategy upstream</td><td>Run the full 10-step GD&amp;T process FIRST; MBD is the delivery, not the design</td></tr><tr><td>Release MBD without ModelCHECK / Annotation verification</td><td>Make verification a hard gate before IFC</td></tr><tr><td>Different designers using different annotation planes / naming</td><td>Lock down config.pro + start parts + ModelCHECK rules</td></tr></tbody></table></div>
+<hr>
+<h2 id="9-how-to-verify-an-mbd-release-4-layer-model-creo-flavoured">9. How to verify an MBD release (4-layer model, Creo-flavoured) <a class="anchor" href="#9-how-to-verify-an-mbd-release-4-layer-model-creo-flavoured" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Layer</th><th>Activity</th><th>Creo tool / artefact</th></tr></thead><tbody><tr><td><strong>L1 Designer self-check</strong></td><td>Every annotation is semantic; every Combined State opens correctly; ModelCHECK passes; mass properties match expectation</td><td>Annotation Feature Verification · ModelCHECK · Mass Props</td></tr><tr><td><strong>L2 Independent Checker</strong></td><td>Walk every Combined State in Creo; cross-check PMI against the GD&amp;T stack-up; verify Datum cascade matches assembly</td><td>Combined State playback · Annotation Investigate</td></tr><tr><td><strong>L3 Pre-release MBD audit</strong></td><td>Open the exported STEP AP242 in a neutral viewer and confirm PMI is readable + correct + semantic. Open the 3D PDF in Adobe — Combined States must work, parameters must populate</td><td>Creo View · CADIQ · Adobe Reader · Supplier CMM software</td></tr><tr><td><strong>L4 Downstream consumption test</strong></td><td>CMM team imports STEP AP242 and auto-extracts measurement plan; CAM team imports and auto-extracts tolerances; supplier confirms 3D PDF opens with PMI</td><td>PC-DMIS / Calypso / NX CAM / Mastercam · Supplier portal</td></tr></tbody></table></div>
+<p>Add this <strong>MBD-specific checklist</strong> to your IFC release gate (next section).</p>
+<hr>
+<h2 id="10-ifc-gate-additional-checks-for-mbd-releases">10. IFC Gate — additional checks for MBD releases <a class="anchor" href="#10-ifc-gate-additional-checks-for-mbd-releases" aria-label="Link to section">#</a></h2>
+<p>Add these to the existing IFC gate checklist when the release is MBD:</p>
+<ul class="task-list"><li>All Annotation Features named per convention; none orphaned.</li><li>All datum feature symbols are semantic and reference functional geometry.</li><li>All GTOLs are semantic (verified via Annotation Feature Verification).</li><li>No deprecated symbols (Concentricity, Symmetry per Y14.5-2018).</li><li>No cosmetic-only PMI in any released annotation feature.</li><li>Combined States: <code>CS_DEFAULT</code> opens cleanly, every required CS exists and is up to date.</li><li>Model parameters (PART_NO, REV, MATERIAL, MASS, etc.) populated; title-block note reads them.</li><li>Mass properties calculated, matches BOM roll-up within 1%.</li><li>STEP AP242 exported, verified in neutral viewer — PMI present and readable.</li><li>3D PDF exported, opens in Adobe Reader, Combined States navigable, parameters populated.</li><li>ModelCHECK report attached, no critical errors.</li><li>If hybrid release: drawing carries the &quot;FOR REFERENCE — 3D MODEL IS AUTHORITY&quot; note per ASME Y14.41.</li><li>Downstream consumer (CMM / CAM / supplier) sign-off that the MBD package is consumable.</li></ul>
+<hr>
+<h2 id="11-rolling-mbd-into-your-existing-design-review-sop">11. Rolling MBD into your existing Design Review SOP <a class="anchor" href="#11-rolling-mbd-into-your-existing-design-review-sop" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>SOP Stage</th><th>MBD activity</th></tr></thead><tbody><tr><td>Concept</td><td>Decide MBD target stage (1/2/3) for this project. Confirm customer accepts MBD deliverables.</td></tr><tr><td>Pre-IFR</td><td>Set up MBD start parts, datum cascade in skeleton, annotation planes.</td></tr><tr><td>IFR</td><td>PMI roughed in; reviewers use Combined States in Creo View / 3D PDF; comments logged against Annotation Features (use the comment-log &quot;Drawing/Model #&quot; field for the AF name).</td></tr><tr><td>IFA</td><td>Customer review via 3D PDF; PMI complete and semantic; ModelCHECK clean.</td></tr><tr><td>IFC</td><td>All §10 gate criteria met. Released package = .prt/.asm + STEP AP242 + 3D PDF (+ minimal drawing if hybrid).</td></tr><tr><td>As-Built</td><td>Update Annotation Features per redlines / ECNs; re-publish all three formats; new revision in title-block parameter.</td></tr></tbody></table></div>
+<hr>
+<h2 id="12-tools-formats-and-consumers-quick-reference">12. Tools, formats, and consumers — quick reference <a class="anchor" href="#12-tools-formats-and-consumers-quick-reference" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Format</th><th>Carries PMI?</th><th>Consumer</th><th>Notes</th></tr></thead><tbody><tr><td>Creo .prt / .asm</td><td>✅ Native</td><td>Creo users</td><td>Master in PDM</td></tr><tr><td>STEP AP242</td><td>✅ Semantic</td><td>CMM, CAM, suppliers, neutral viewers</td><td>Modern gold standard (vs AP203/214 — no PMI)</td></tr><tr><td>3D PDF (PRC)</td><td>✅ Visual + some semantic</td><td>Customers, shop, vendors</td><td>Free Adobe Reader; great for hybrid review</td></tr><tr><td>JT (with PMI)</td><td>✅</td><td>Some automotive / aero supply chains</td><td>Customer-dependent</td></tr><tr><td>IGES</td><td>❌</td><td>Legacy only</td><td>Avoid for MBD</td></tr><tr><td>STEP AP203 / AP214</td><td>❌ (geometry only)</td><td>Legacy CAM/CAE</td><td>Use only for geometry exchange, not PMI</td></tr><tr><td>2D PDF from drawing</td><td>❌ (drawing)</td><td>Shop floor, archive</td><td>Hybrid use only</td></tr></tbody></table></div>
+<hr>
+<h2 id="13-common-rollout-traps-and-how-to-avoid-them">13. Common rollout traps (and how to avoid them) <a class="anchor" href="#13-common-rollout-traps-and-how-to-avoid-them" aria-label="Link to section">#</a></h2>
+<ol><li><strong>&quot;We&#x27;ll just put GD&amp;T in 3D and we&#x27;re done.&quot;</strong> — No. MBD success requires the upstream GD&amp;T discipline. Run the 10-step GD&amp;T process first. MBD is delivery, not design.</li><li><strong>No company MBD start part</strong> — every designer invents their own annotation plane scheme; chaos. Build a start part on day 1.</li><li><strong>No ModelCHECK / audit rules</strong> — semantic vs cosmetic PMI gets mixed; downstream consumers see holes. Make verification automated and a gate.</li><li><strong>Skipping Combined States</strong> — reviewers can&#x27;t navigate. Treat Combined States as your drawing sheets.</li><li><strong>No supplier readiness check</strong> — you release a 3D PDF and the supplier still asks for a PDF drawing. Survey your top suppliers BEFORE going Stage 2.</li><li><strong>Trying Stage 3 too soon</strong> — go to Stage 2 first; live with it for 6-12 months; metrics will tell you when (and if) to go drawingless.</li><li><strong>No training</strong> — designers need a half-day on Creo MBD; checkers need a half-day on Combined State review and semantic verification; reviewers need to learn 3D PDF navigation.</li></ol>
+<hr>
+<h2 id="14-suggested-rollout-plan-90-days">14. Suggested rollout plan (90 days) <a class="anchor" href="#14-suggested-rollout-plan-90-days" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Week</th><th>Activity</th><th>Owner</th></tr></thead><tbody><tr><td>1</td><td>Decide target stage (1/2/3). Survey suppliers + customers.</td><td>Eng. Manager</td></tr><tr><td>2</td><td>Build company MBD start part + annotation plane standard + naming convention</td><td>CAD Admin</td></tr><tr><td>3</td><td>Configure config.pro / ModelCHECK rules</td><td>CAD Admin</td></tr><tr><td>4</td><td>Pilot: pick 1 part + 1 assembly. Apply full MBD.</td><td>Lead designer</td></tr><tr><td>5</td><td>Designer training (half-day)</td><td>CAD Admin + Lead</td></tr><tr><td>6</td><td>Checker training + verification process</td><td>Design Quality</td></tr><tr><td>7</td><td>Pilot release with STEP AP242 + 3D PDF</td><td>Lead designer + Doc Control</td></tr><tr><td>8</td><td>Supplier and CMM consumption test on pilot</td><td>Procurement + Quality</td></tr><tr><td>9-10</td><td>Capture lessons; refine start part, ModelCHECK rules, Combined State standard</td><td>CAD Admin</td></tr><tr><td>11</td><td>Add MBD gate items to IFC checklist</td><td>Design Quality</td></tr><tr><td>12</td><td>Roll to all new projects at chosen stage</td><td>Eng. Manager</td></tr></tbody></table></div>
+<hr>
+<h2 id="15-kpis-to-track-mbd-adoption">15. KPIs to track MBD adoption <a class="anchor" href="#15-kpis-to-track-mbd-adoption" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>KPI</th><th>Target</th></tr></thead><tbody><tr><td>% new releases with semantic PMI in 3D</td><td>Stage 2: 100% of MBD-flagged projects</td></tr><tr><td>Average # of drawing sheets per package</td><td>Trend down (Stage 2 should halve it)</td></tr><tr><td>% FCFs that are semantic (vs cosmetic)</td><td>100% (hard rule)</td></tr><tr><td>ModelCHECK pass rate at IFC</td><td>≥ 95%</td></tr><tr><td>Supplier RFI count on MBD packages</td><td>Trend down vs drawing-only baseline</td></tr><tr><td>CMM programming time per part</td><td>Trend down as STEP AP242 ingestion improves</td></tr><tr><td>Time from IFA → IFC for MBD vs drawing</td><td>Should trend down after 6 months</td></tr></tbody></table></div>
+<hr>
+<h2 id="16-references">16. References <a class="anchor" href="#16-references" aria-label="Link to section">#</a></h2>
+<ul><li><strong>ASME Y14.41-2019</strong> — Digital Product Definition Data Practices (the MBD standard)</li><li><strong>ISO 16792</strong> — Technical product documentation — Digital product definition data practices</li><li><strong>ASME Y14.5-2018</strong> — Dimensioning and Tolerancing (the GD&amp;T standard MBD delivers)</li><li><strong>ISO 10303-242 (STEP AP242)</strong> — Managed model-based 3D engineering</li><li><strong>PTC Creo MBD documentation</strong> — Creo Help → Detailed Drawing → 3D Annotations / Combined States</li><li>Companion: <code>06_guides/GDT_End_to_End_Process.md</code> (in this kit)</li><li>Companion: <code>01_procedure/Design_Review_Procedure.md</code> (in this kit)</li></ul>
+<hr>
+<p><strong>End of guide.</strong> Use alongside the GD&amp;T process and the IFC release gate. MBD is the delivery mechanism; the design quality still comes from the upstream functional/datum/stack-up discipline.</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../guides/gdt-process.html"><span class="pag-label">Previous</span><span class="pag-title">GD&amp;T End-to-End Process</span></a>
+<a class="next" href="../guides/excellence.html"><span class="pag-label">Next</span><span class="pag-title">Engineering Excellence</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#tldr">TL;DR</a></li>
+<li class="toc-h2"><a href="#1-what-mbd-actually-delivers-and-what-it-doesnt">1. What MBD actually delivers (and what it doesn&#x27;t)</a></li>
+<li class="toc-h3"><a href="#benefits-when-done-right">Benefits — when done right</a></li>
+<li class="toc-h3"><a href="#limitations-what-mbd-does-not-fix">Limitations / what MBD does NOT fix</a></li>
+<li class="toc-h2"><a href="#2-creos-mbd-toolset-what-to-actually-use">2. Creo&#x27;s MBD toolset — what to actually use</a></li>
+<li class="toc-h2"><a href="#3-creo-mbd-setup-do-this-once-per-project">3. Creo MBD setup — do this once, per project</a></li>
+<li class="toc-h3"><a href="#31-configuration-configpro-configdtl">3.1 Configuration (config.pro / config.dtl)</a></li>
+<li class="toc-h3"><a href="#32-start-parts-assembly-templates">3.2 Start parts / assembly templates</a></li>
+<li class="toc-h3"><a href="#33-naming-conventions-critical-for-traceability">3.3 Naming conventions (critical for traceability)</a></li>
+<li class="toc-h2"><a href="#4-end-to-end-mbd-workflow-in-creo-mirrors-the-gdt-process">4. End-to-end MBD workflow in Creo (mirrors the GD&amp;T process)</a></li>
+<li class="toc-h3"><a href="#step-1-set-up-the-part-for-mbd">Step 1 — Set up the part for MBD</a></li>
+<li class="toc-h3"><a href="#step-2-build-geometry-with-named-functional-datums">Step 2 — Build geometry with named, functional datums</a></li>
+<li class="toc-h3"><a href="#step-3-create-annotation-planes-by-logical-view">Step 3 — Create Annotation Planes by logical view</a></li>
+<li class="toc-h3"><a href="#step-4-group-pmi-into-annotation-features">Step 4 — Group PMI into Annotation Features</a></li>
+<li class="toc-h3"><a href="#step-5-apply-semantic-pmi-in-the-gdt-process-order">Step 5 — Apply Semantic PMI (in the GD&amp;T process order)</a></li>
+<li class="toc-h3"><a href="#step-6-create-combined-states-the-drawing-views-of-mbd">Step 6 — Create Combined States (the &quot;drawing views&quot; of MBD)</a></li>
+<li class="toc-h3"><a href="#step-7-validate-the-mbd-model">Step 7 — Validate the MBD model</a></li>
+<li class="toc-h3"><a href="#step-8-publish-the-deliverables">Step 8 — Publish the deliverables</a></li>
+<li class="toc-h3"><a href="#step-9-tie-into-the-design-review-sop">Step 9 — Tie into the Design Review SOP</a></li>
+<li class="toc-h2"><a href="#5-where-to-put-pmi-part-vs-assembly">5. Where to put PMI — part vs assembly</a></li>
+<li class="toc-h2"><a href="#6-hybrid-mbd-the-realistic-transition-path">6. Hybrid MBD — the realistic transition path</a></li>
+<li class="toc-h3"><a href="#stage-1-drawing-master-3d-supporting-today-most-teams">Stage 1 — &quot;Drawing master + 3D supporting&quot; (today, most teams)</a></li>
+<li class="toc-h3"><a href="#stage-2-mbd-master-simplified-drawing-the-sweet-spot">Stage 2 — &quot;MBD master + Simplified drawing&quot; (the sweet spot)</a></li>
+<li class="toc-h3"><a href="#stage-3-drawingless-full-mbd">Stage 3 — &quot;Drawingless&quot; (full MBD)</a></li>
+<li class="toc-h2"><a href="#7-creo-specific-best-practices-the-what-to-do">7. Creo-specific best practices (the &quot;what to do&quot;)</a></li>
+<li class="toc-h3"><a href="#modelling">Modelling</a></li>
+<li class="toc-h3"><a href="#pmi-placement">PMI placement</a></li>
+<li class="toc-h3"><a href="#combined-states">Combined States</a></li>
+<li class="toc-h3"><a href="#publishing">Publishing</a></li>
+<li class="toc-h3"><a href="#assemblies">Assemblies</a></li>
+<li class="toc-h2"><a href="#8-what-to-avoid-the-what-not-to-do">8. What to avoid (the &quot;what NOT to do&quot;)</a></li>
+<li class="toc-h2"><a href="#9-how-to-verify-an-mbd-release-4-layer-model-creo-flavoured">9. How to verify an MBD release (4-layer model, Creo-flavoured)</a></li>
+<li class="toc-h2"><a href="#10-ifc-gate-additional-checks-for-mbd-releases">10. IFC Gate — additional checks for MBD releases</a></li>
+<li class="toc-h2"><a href="#11-rolling-mbd-into-your-existing-design-review-sop">11. Rolling MBD into your existing Design Review SOP</a></li>
+<li class="toc-h2"><a href="#12-tools-formats-and-consumers-quick-reference">12. Tools, formats, and consumers — quick reference</a></li>
+<li class="toc-h2"><a href="#13-common-rollout-traps-and-how-to-avoid-them">13. Common rollout traps (and how to avoid them)</a></li>
+<li class="toc-h2"><a href="#14-suggested-rollout-plan-90-days">14. Suggested rollout plan (90 days)</a></li>
+<li class="toc-h2"><a href="#15-kpis-to-track-mbd-adoption">15. KPIs to track MBD adoption</a></li>
+<li class="toc-h2"><a href="#16-references">16. References</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

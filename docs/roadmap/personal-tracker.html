@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Personal Tracker · Design Review Kit</title>
+<meta name="description" content="Your private record of assignments, books, tools, lessons.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">ROADMAP</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html" class="active"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Roadmap</span><span class="sep">/</span><span>Personal Tracker</span></nav>
+    <article>
+      <h1 id="personal-progress-tracker">Personal Progress Tracker</h1>
+<p><strong>Your private record. Update weekly. Honest scoring.</strong></p>
+<p><strong>Name:</strong> _______________  <strong>Started:</strong> _______________  <strong>Current Level:</strong> L_____</p>
+<hr>
+<h2 id="current-focus-3-things-no-more">Current focus (3 things, no more) <a class="anchor" href="#current-focus-3-things-no-more" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Goal</th><th>By when</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td></td><td></td><td>☐</td></tr><tr><td>2</td><td></td><td></td><td>☐</td></tr><tr><td>3</td><td></td><td></td><td>☐</td></tr></tbody></table></div>
+<hr>
+<h2 id="assignments-completed">Assignments completed <a class="anchor" href="#assignments-completed" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Code</th><th>Title</th><th>Started</th><th>Completed</th><th>Checker</th><th>Cat-A</th><th>Cat-B</th><th>Cat-C</th><th>Portfolio entry?</th><th>Notes</th></tr></thead><tbody><tr><td>A0.1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A0.2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A0.3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A0.4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A1.1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A1.2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A1.3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A1.4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A2.1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A2.2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A2.3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A2.4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>A2.5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr><tr><td>E3.1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>☐</td><td></td></tr></tbody></table></div>
+<p><em>Add rows as you complete more.</em></p>
+<hr>
+<h2 id="books-ive-read-with-takeaways">Books I&#x27;ve read (with takeaways) <a class="anchor" href="#books-ive-read-with-takeaways" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Book</th><th>Author</th><th>Read on</th><th>Top 3 takeaways</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="standards-i-own-can-cite">Standards I own / can cite <a class="anchor" href="#standards-i-own-can-cite" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Standard</th><th>Edition</th><th>Read?</th><th>Last referenced</th></tr></thead><tbody><tr><td>ASME Y14.5</td><td>2018</td><td>☐</td><td></td></tr><tr><td>ASME Y14.41</td><td>2019</td><td>☐</td><td></td></tr><tr><td>ASME Y14.100</td><td></td><td>☐</td><td></td></tr><tr><td>ISO 286</td><td></td><td>☐</td><td></td></tr><tr><td>ISO 2768</td><td></td><td>☐</td><td></td></tr><tr><td>AWS A2.4</td><td></td><td>☐</td><td></td></tr><tr><td>ASME B1.1</td><td></td><td>☐</td><td></td></tr><tr><td>Other:</td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="tools-i-can-use-independently">Tools I can use independently <a class="anchor" href="#tools-i-can-use-independently" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Level</th><th>Last used</th><th>Project where I used it</th></tr></thead><tbody><tr><td>Creo Parametric (parts)</td><td>Beginner / Intermediate / Advanced</td><td></td><td></td></tr><tr><td>Creo Parametric (assemblies)</td><td></td><td></td><td></td></tr><tr><td>Creo Parametric (drawings)</td><td></td><td></td><td></td></tr><tr><td>Creo MBD</td><td></td><td></td><td></td></tr><tr><td>Creo Simulate</td><td></td><td></td><td></td></tr><tr><td>Windchill PDM</td><td></td><td></td><td></td></tr><tr><td>ModelCHECK</td><td></td><td></td><td></td></tr><tr><td>Sheet-metal CAD</td><td></td><td></td><td></td></tr><tr><td>Weldments</td><td></td><td></td><td></td></tr><tr><td>Bluebeam Revu</td><td></td><td></td><td></td></tr><tr><td>Mathcad</td><td></td><td></td><td></td></tr><tr><td>Excel (stack-up + RSS)</td><td></td><td></td><td></td></tr><tr><td>Tolerance sim (CETOL/3DCS)</td><td></td><td></td><td></td></tr><tr><td>Python (engineering scripts)</td><td></td><td></td><td></td></tr><tr><td>Minitab / JMP</td><td></td><td></td><td></td></tr><tr><td>aPriori</td><td></td><td></td><td></td></tr><tr><td>Granta Selector</td><td></td><td></td><td></td></tr><tr><td>Ansys / advanced FEA</td><td></td><td></td><td></td></tr><tr><td>Other:</td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="reviews-ive-done-as-checker">Reviews I&#x27;ve done as Checker <a class="anchor" href="#reviews-ive-done-as-checker" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Date</th><th>Package</th><th>Designer</th><th>My Cat-A</th><th>My Cat-B</th><th>My Cat-C</th><th>Outcome</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="people-ive-mentored">People I&#x27;ve mentored <a class="anchor" href="#people-ive-mentored" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>From level</th><th>To level</th><th>Started</th><th>Cadence</th><th>Outcomes</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="publications-talks-patents">Publications / talks / patents <a class="anchor" href="#publications-talks-patents" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Date</th><th>Type</th><th>Title</th><th>Venue</th><th>Link</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="lessons-learned-the-most-important-section">Lessons learned (the most important section) <a class="anchor" href="#lessons-learned-the-most-important-section" aria-label="Link to section">#</a></h2>
+<blockquote><p>Capture one lesson per finished assignment. Re-read this section monthly.</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>Date</th><th>Lesson</th><th>From which assignment</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="quarterly-self-review">Quarterly self-review <a class="anchor" href="#quarterly-self-review" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Quarter</th><th>Level start</th><th>Level end</th><th>Biggest win</th><th>Biggest gap</th><th>Next quarter focus</th></tr></thead><tbody><tr><td>Q1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Q2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Q3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Q4</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<hr>
+<h2 id="annual-milestones">Annual milestones <a class="anchor" href="#annual-milestones" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Year</th><th>Target level</th><th>Achieved?</th><th>Resume updated?</th><th>Portfolio updated?</th><th>New patents / papers?</th></tr></thead><tbody><tr><td></td><td></td><td>☐</td><td>☐</td><td>☐</td><td></td></tr></tbody></table></div>
+<hr>
+<p><strong>Discipline note:</strong> the only way this tracker works is if you update it. Set a recurring 15-minute Friday slot. Long-term consistency beats short-term intensity.</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../roadmap/resume-template.html"><span class="pag-label">Previous</span><span class="pag-title">Resume Templates</span></a>
+<a class="next" href="../roadmap/team-board.html"><span class="pag-label">Next</span><span class="pag-title">Team Progression Board</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#current-focus-3-things-no-more">Current focus (3 things, no more)</a></li>
+<li class="toc-h2"><a href="#assignments-completed">Assignments completed</a></li>
+<li class="toc-h2"><a href="#books-ive-read-with-takeaways">Books I&#x27;ve read (with takeaways)</a></li>
+<li class="toc-h2"><a href="#standards-i-own-can-cite">Standards I own / can cite</a></li>
+<li class="toc-h2"><a href="#tools-i-can-use-independently">Tools I can use independently</a></li>
+<li class="toc-h2"><a href="#reviews-ive-done-as-checker">Reviews I&#x27;ve done as Checker</a></li>
+<li class="toc-h2"><a href="#people-ive-mentored">People I&#x27;ve mentored</a></li>
+<li class="toc-h2"><a href="#publications-talks-patents">Publications / talks / patents</a></li>
+<li class="toc-h2"><a href="#lessons-learned-the-most-important-section">Lessons learned (the most important section)</a></li>
+<li class="toc-h2"><a href="#quarterly-self-review">Quarterly self-review</a></li>
+<li class="toc-h2"><a href="#annual-milestones">Annual milestones</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

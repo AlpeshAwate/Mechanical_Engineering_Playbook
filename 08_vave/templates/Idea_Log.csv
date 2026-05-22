@@ -1,0 +1,12 @@
+Idea_ID,Date,Originator,Target_Function,Idea_Description,Technique_Used (SCAMPER/TRIZ/Substitute/Eliminate/etc),Estimated_Saving (£/unit or %),Initial_Feasibility (1-5),Initial_Risk (1-5),Status (New/Shortlisted/Killed/Combined),Notes
+1,2026-05-21,J.Doe,Provide nameplate boss,Eliminate boss; move nameplate to packaging box,Eliminate,0.45,5,1,Shortlisted,Customer agrees
+2,2026-05-21,A.Khan,Apply powder coat,Replace powder coat with electrocoat (e-coat),Substitute,0.30,4,2,Shortlisted,Procurement to quote
+3,2026-05-21,M.Singh,Apply powder coat,Use bare passivated aluminium,Substitute material,0.85,3,3,Shortlisted,Need corrosion test
+4,2026-05-21,J.Doe,Resist corrosion,Change material from cast aluminium to 304SS,Substitute material,-0.20,4,2,Killed,Net cost up — kill
+5,2026-05-21,S.Lee,Fasten to chassis,Replace 4× M8 bolts with 3× M10 bolts,Reduce count,0.15,4,2,Shortlisted,Re-check joint strength
+6,2026-05-21,R.Patel,Locate shaft,Change bore from Ø20H7 to Ø20H8,Tolerance relax,0.25,5,1,Shortlisted,Stack-up still closes
+7,2026-05-21,K.Wong,Bracket body,Cast in steel instead of machined billet,Process substitute,0.95,3,3,Shortlisted,Tooling NRE £15k
+8,2026-05-21,J.Doe,Bracket body,Cast in aluminium instead of machined billet,Process substitute,1.40,3,3,Shortlisted,Best ROI candidate
+9,2026-05-21,A.Khan,Provide dowel hole,Eliminate dowel; rely on bolt-pattern alignment,Eliminate,0.10,2,4,Killed,Position tolerance fails
+10,2026-05-21,M.Singh,Surface finish Ra 0.4,Relax to Ra 0.8 where not sealing,Tolerance relax,0.40,5,1,Shortlisted,Update drawing
+,,,,,,,,,,

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>MBD Release Check · Design Review Kit</title>
+<meta name="description" content="Additional gate for MBD releases — semantic PMI, Combined States, exports.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">CHECKLISTS</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html" class="active"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Checklists</span><span class="sep">/</span><span>MBD Release Check</span></nav>
+    <article>
+      <h1 id="checklist-06-mbd-model-based-definition-release-check">Checklist 06 — MBD (Model-Based Definition) Release Check</h1>
+<p><strong>Use this in addition to the standard IFC gate whenever the release is MBD (3D model is the authority).</strong></p>
+<p><strong>Model / Package:</strong> ____________  <strong>Rev:</strong> _____  <strong>Stage:</strong> ☐ IFR ☐ IFA ☐ IFC ☐ AB <strong>MBD Target Stage:</strong> ☐ 1 (drawing master) ☐ 2 (hybrid — model master + ref drawing) ☐ 3 (drawingless) <strong>Reviewer:</strong> ____________  <strong>Date:</strong> _________</p>
+<hr>
+<h2 id="a-setup-template-compliance">A. Setup &amp; template compliance <a class="anchor" href="#a-setup-template-compliance" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Built from company MBD start part / assembly template.</li><li>config.pro / ModelCHECK rules applied; report attached.</li><li>Units, tolerance class, mass accuracy correct per project.</li><li>Drawing standard cited as model parameter (<code>STANDARD</code> = ASME Y14.5-2018 or ISO 1101).</li></ul>
+<h2 id="b-model-parameters-the-digital-title-block">B. Model parameters (the &quot;digital title block&quot;) <a class="anchor" href="#b-model-parameters-the-digital-title-block" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>PART_NO populated and matches PDM.</li><li>DESCRIPTION, MATERIAL, FINISH, MASS, REV, PROJECT populated.</li><li>Title-block note in the model reads parameters via placeholders (not static text).</li><li>Mass calculated and matches BOM roll-up within 1%.</li></ul>
+<h2 id="c-datums">C. Datums <a class="anchor" href="#c-datums" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Datum feature symbols placed on functional geometry (not default planes).</li><li>Datum letters single-letter, sequential (A/B/C), match GD&amp;T scheme.</li><li>Datum cascade from assembly DRF documented (skeleton or assembly PMI).</li></ul>
+<h2 id="d-pmi-semantic-not-cosmetic">D. PMI — semantic, not cosmetic <a class="anchor" href="#d-pmi-semantic-not-cosmetic" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li><strong>Every</strong> dimension, GTOL, datum, surface finish has a semantic reference.</li><li>Verified via Tools → Annotation Feature Verification — no errors.</li><li>No cosmetic-only text masquerading as PMI.</li><li>No deprecated symbols (Concentricity, Symmetry per Y14.5-2018).</li><li>Material modifiers (Ⓜ / Ⓛ) applied per GD&amp;T process; consistent with fit type.</li><li>Basic dimensions (boxed) used for theoretical locations referenced by FCFs.</li></ul>
+<h2 id="e-annotation-features-planes">E. Annotation features &amp; planes <a class="anchor" href="#e-annotation-features-planes" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Annotation Features named per convention (<code>AF_&lt;purpose&gt;</code>).</li><li>No orphan annotations outside any Annotation Feature.</li><li>Annotation Planes per logical view direction (<code>AP_FRONT</code>, <code>AP_TOP</code>, etc.).</li><li>No PMI placed on default planes unless those planes ARE the functional datums.</li></ul>
+<h2 id="f-combined-states-the-drawing-views-of-mbd">F. Combined States (the &quot;drawing views&quot; of MBD) <a class="anchor" href="#f-combined-states-the-drawing-views-of-mbd" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li><code>CS_DEFAULT</code> opens to a clean, readable iso view with title-block + general notes.</li><li>One Combined State per logical view (<code>CS_FRONT_PMI</code>, <code>CS_TOP_PMI</code>, etc.).</li><li>One Combined State per Key Product Characteristic (KPC).</li><li><code>CS_FAI_VIEW</code> exists for inspector use.</li><li>All Combined States open cleanly, show intended PMI only, and are current.</li></ul>
+<h2 id="g-modelcheck-automated-audit">G. ModelCHECK / automated audit <a class="anchor" href="#g-modelcheck-automated-audit" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>ModelCHECK run; report attached.</li><li>Zero critical errors; warnings reviewed and accepted.</li><li>Naming / feature / annotation rules all pass.</li></ul>
+<h2 id="h-exports-published-in-this-release">H. Exports — published in this release <a class="anchor" href="#h-exports-published-in-this-release" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li><strong>STEP AP242</strong> exported with PMI; verified in neutral viewer (CADIQ / Creo View / supplier CMM).</li><li><strong>3D PDF</strong> exported; opens in Adobe Reader; Combined States navigable; parameters populate.</li><li><strong>JT with PMI</strong> (if required by customer/supplier).</li><li>(Hybrid Stage 2 only) Minimal 2D drawing carries the ASME Y14.41 note: <em>&quot;FOR REFERENCE ONLY — SEE 3D MODEL FOR AUTHORITATIVE PMI&quot;</em>.</li><li>All exports generated from the SAME revision as the .prt/.asm.</li></ul>
+<h2 id="i-downstream-consumability">I. Downstream consumability <a class="anchor" href="#i-downstream-consumability" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>CMM team has confirmed the STEP AP242 imports with usable semantic PMI.</li><li>CAM team has confirmed tolerances are readable for tool-path generation.</li><li>At least one supplier has confirmed the 3D PDF is usable on their floor.</li><li>Inspection plan / FAI form drafted from Combined States or auto-extracted from PMI.</li></ul>
+<h2 id="j-assembly-level-pmi-if-assembly-release">J. Assembly-level PMI (if assembly release) <a class="anchor" href="#j-assembly-level-pmi-if-assembly-release" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Assembly KPCs (gap, alignment, sealing) carry assembly-level GTOLs.</li><li>Build sequence, torque, adhesive notes captured as assembly annotations.</li><li>Mass / CoG / envelope annotations present.</li><li>Skeleton (if used) carries interface datums and propagates to children.</li></ul>
+<h2 id="k-configuration-management">K. Configuration management <a class="anchor" href="#k-configuration-management" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Revision parameter incremented; title-block note shows new rev.</li><li>Revision history note / table updated in the model.</li><li>Family table / configurations: every instance verified for correct PMI inheritance.</li><li>Previous revision marked SUPERSEDED in PDM.</li></ul>
+<h2 id="l-reviewer-sign-off">L. Reviewer sign-off <a class="anchor" href="#l-reviewer-sign-off" aria-label="Link to section">#</a></h2>
+<p><strong>Cosmetic-only PMI found:</strong> ___ (must be 0 for IFC) <strong>ModelCHECK critical errors:</strong> ___ (must be 0 for IFC) <strong>Combined States failing to open:</strong> ___ (must be 0 for IFC)</p>
+<p><strong>Recommendation:</strong> ☐ Accept for IFC release ☐ Accept with comments (Cat C only) ☐ Rework required — return to designer</p>
+<p><strong>Reviewer signature:</strong> _____________________  <strong>Date:</strong> _________ <strong>Engineering Manager (IFC gate):</strong> _____________________  <strong>Date:</strong> _________</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../checklists/gdt-specific.html"><span class="pag-label">Previous</span><span class="pag-title">GD&amp;T Specific Check</span></a>
+<a class="next" href="../checklists/raci.html"><span class="pag-label">Next</span><span class="pag-title">RACI Matrix</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#a-setup-template-compliance">A. Setup &amp; template compliance</a></li>
+<li class="toc-h2"><a href="#b-model-parameters-the-digital-title-block">B. Model parameters (the &quot;digital title block&quot;)</a></li>
+<li class="toc-h2"><a href="#c-datums">C. Datums</a></li>
+<li class="toc-h2"><a href="#d-pmi-semantic-not-cosmetic">D. PMI — semantic, not cosmetic</a></li>
+<li class="toc-h2"><a href="#e-annotation-features-planes">E. Annotation features &amp; planes</a></li>
+<li class="toc-h2"><a href="#f-combined-states-the-drawing-views-of-mbd">F. Combined States (the &quot;drawing views&quot; of MBD)</a></li>
+<li class="toc-h2"><a href="#g-modelcheck-automated-audit">G. ModelCHECK / automated audit</a></li>
+<li class="toc-h2"><a href="#h-exports-published-in-this-release">H. Exports — published in this release</a></li>
+<li class="toc-h2"><a href="#i-downstream-consumability">I. Downstream consumability</a></li>
+<li class="toc-h2"><a href="#j-assembly-level-pmi-if-assembly-release">J. Assembly-level PMI (if assembly release)</a></li>
+<li class="toc-h2"><a href="#k-configuration-management">K. Configuration management</a></li>
+<li class="toc-h2"><a href="#l-reviewer-sign-off">L. Reviewer sign-off</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

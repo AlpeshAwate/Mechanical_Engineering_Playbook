@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1700" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/>
+    </marker>
+    <linearGradient id="fn" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#fcd34d"/></linearGradient>
+    <linearGradient id="ds" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#93c5fd"/></linearGradient>
+    <linearGradient id="ta" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bbf7d0"/><stop offset="1" stop-color="#86efac"/></linearGradient>
+    <linearGradient id="vf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9d5ff"/><stop offset="1" stop-color="#d8b4fe"/></linearGradient>
+    <style>
+      .t  { font-size:22px; font-weight:700; fill:#0f172a; }
+      .h  { font-size:17px; font-weight:700; fill:#0f172a; }
+      .s  { font-size:13px; fill:#0f172a; }
+      .r  { font-size:11px; font-style:italic; fill:#334155; }
+      .b  { fill:#fff; stroke:#475569; stroke-width:1.5; rx:6; }
+      .a  { stroke:#1f2937; stroke-width:1.5; fill:none; marker-end:url(#ar); }
+      .d  { fill:#fee2e2; stroke:#b91c1c; stroke-width:1.5; }
+      .leg { font-size:12px; fill:#0f172a; }
+    </style>
+  </defs>
+
+  <text x="700" y="34" text-anchor="middle" class="t">GD&amp;T End-to-End Process — Assembly → Component → Verification</text>
+  <text x="700" y="55" text-anchor="middle" class="leg">Function defines datums · Stack-up defines tolerance values · Verification proves it</text>
+
+  <!-- Legend -->
+  <g transform="translate(40,72)">
+    <rect width="18" height="14" fill="url(#fn)" stroke="#475569"/><text x="24" y="12" class="leg">Functional analysis (assembly)</text>
+    <rect x="220" width="18" height="14" fill="url(#ds)" stroke="#475569"/><text x="244" y="12" class="leg">Datum strategy</text>
+    <rect x="380" width="18" height="14" fill="url(#ta)" stroke="#475569"/><text x="404" y="12" class="leg">Tolerance allocation</text>
+    <rect x="540" width="18" height="14" fill="url(#vf)" stroke="#475569"/><text x="564" y="12" class="leg">Verification</text>
+    <rect x="680" width="18" height="14" class="d"/><text x="704" y="12" class="leg">Decision / gate</text>
+  </g>
+
+  <!-- =========== PHASE 1 — FUNCTIONAL ANALYSIS =========== -->
+  <rect x="20" y="105" width="1360" height="260" rx="10" fill="url(#fn)" opacity="0.35" stroke="#a16207"/>
+  <text x="40" y="130" class="h">PHASE 1 · Functional Analysis (assembly level — start here)</text>
+
+  <g>
+    <rect x="40" y="150" width="240" height="100" class="b"/>
+    <text x="160" y="175" text-anchor="middle" class="s" font-weight="700">1. Define Functional Reqs</text>
+    <text x="160" y="195" text-anchor="middle" class="s">What the assembly DOES</text>
+    <text x="160" y="212" text-anchor="middle" class="s">Identify KPCs &amp; interfaces</text>
+    <text x="160" y="232" text-anchor="middle" class="r">Systems + Design Lead</text>
+
+    <rect x="310" y="150" width="240" height="100" class="b"/>
+    <text x="430" y="175" text-anchor="middle" class="s" font-weight="700">2. Mating &amp; Locating</text>
+    <text x="430" y="195" text-anchor="middle" class="s">3-2-1 contact analysis</text>
+    <text x="430" y="212" text-anchor="middle" class="s">Primary/Secondary/Tertiary</text>
+    <text x="430" y="232" text-anchor="middle" class="r">Designer + Mfg</text>
+
+    <rect x="580" y="150" width="240" height="100" class="b"/>
+    <text x="700" y="175" text-anchor="middle" class="s" font-weight="700">3. Tolerance Stack-Up</text>
+    <text x="700" y="195" text-anchor="middle" class="s">WC + RSS (or Monte Carlo)</text>
+    <text x="700" y="212" text-anchor="middle" class="s">Per KPC, before any FCF</text>
+    <text x="700" y="232" text-anchor="middle" class="r">Designer + Stress</text>
+
+    <polygon points="860,150 1100,150 1100,250 860,250 840,200" class="d"/>
+    <text x="980" y="185" text-anchor="middle" class="s" font-weight="700">Does the stack close?</text>
+    <text x="980" y="205" text-anchor="middle" class="s">Within KPC budget?</text>
+    <text x="980" y="230" text-anchor="middle" class="r">Design Lead</text>
+
+    <rect x="1130" y="150" width="230" height="100" class="b"/>
+    <text x="1245" y="175" text-anchor="middle" class="s" font-weight="700">4. Datum Cascade</text>
+    <text x="1245" y="195" text-anchor="middle" class="s">Assembly DRF → Part DRFs</text>
+    <text x="1245" y="212" text-anchor="middle" class="s">Sketch the cascade diagram</text>
+    <text x="1245" y="232" text-anchor="middle" class="r">Design Lead</text>
+
+    <line class="a" x1="280" y1="200" x2="310" y2="200"/>
+    <line class="a" x1="550" y1="200" x2="580" y2="200"/>
+    <line class="a" x1="820" y1="200" x2="840" y2="200"/>
+    <line class="a" x1="1100" y1="200" x2="1130" y2="200"/>
+
+    <!-- Re-design loop if stack doesn't close -->
+    <path class="a" d="M 980 250 Q 980 300 500 300 Q 160 300 160 250"/>
+    <text x="600" y="320" text-anchor="middle" class="s" fill="#b91c1c">No → tighten contributors OR change design (shim/adjust/feature)</text>
+
+    <line class="a" x1="1245" y1="250" x2="1245" y2="400"/>
+    <text x="1260" y="345" class="s" fill="#15803d">Yes → flow down to parts</text>
+  </g>
+
+  <!-- =========== PHASE 2 — DATUM STRATEGY (PART) =========== -->
+  <rect x="20" y="400" width="1360" height="220" rx="10" fill="url(#ds)" opacity="0.35" stroke="#1d4ed8"/>
+  <text x="40" y="425" class="h">PHASE 2 · Datum Strategy at the Component Level</text>
+
+  <g>
+    <rect x="40" y="445" width="260" height="140" class="b"/>
+    <text x="170" y="470" text-anchor="middle" class="s" font-weight="700">5. Pick Datum Features</text>
+    <text x="170" y="490" text-anchor="middle" class="s">Apply the 5 tests:</text>
+    <text x="170" y="507" text-anchor="middle" class="s">Functional · Accessible</text>
+    <text x="170" y="522" text-anchor="middle" class="s">Stable · Repeatable</text>
+    <text x="170" y="537" text-anchor="middle" class="s">Manufacturable</text>
+    <text x="170" y="565" text-anchor="middle" class="r">Match assembly fixturing</text>
+
+    <rect x="330" y="445" width="260" height="140" class="b"/>
+    <text x="460" y="470" text-anchor="middle" class="s" font-weight="700">Datum Hierarchy</text>
+    <text x="460" y="492" text-anchor="middle" class="s">A: primary planar (3 pts)</text>
+    <text x="460" y="510" text-anchor="middle" class="s">B: secondary (hole/pin, 2 pts)</text>
+    <text x="460" y="528" text-anchor="middle" class="s">C: tertiary (1 pt)</text>
+    <text x="460" y="552" text-anchor="middle" class="s">Total DOF removed = 6</text>
+    <text x="460" y="572" text-anchor="middle" class="r">3-2-1 principle</text>
+
+    <rect x="620" y="445" width="260" height="140" class="b"/>
+    <text x="750" y="470" text-anchor="middle" class="s" font-weight="700">Datum Targets?</text>
+    <text x="750" y="492" text-anchor="middle" class="s">Needed if surface is:</text>
+    <text x="750" y="510" text-anchor="middle" class="s">— as-cast / as-forged</text>
+    <text x="750" y="528" text-anchor="middle" class="s">— curved / non-flat</text>
+    <text x="750" y="546" text-anchor="middle" class="s">— too large/unstable</text>
+    <text x="750" y="572" text-anchor="middle" class="r">Define points/lines/areas</text>
+
+    <rect x="910" y="445" width="450" height="140" class="b"/>
+    <text x="1135" y="470" text-anchor="middle" class="s" font-weight="700">Datum cascade sanity check</text>
+    <text x="1135" y="492" text-anchor="middle" class="s">"If I clamp on A, locate against B, stop against C —</text>
+    <text x="1135" y="510" text-anchor="middle" class="s">does that match how the part is installed in the assembly?"</text>
+    <text x="1135" y="538" text-anchor="middle" class="s">If NO → revisit Steps 2 &amp; 5</text>
+    <text x="1135" y="565" text-anchor="middle" class="r">Designer + Quality</text>
+
+    <line class="a" x1="300" y1="515" x2="330" y2="515"/>
+    <line class="a" x1="590" y1="515" x2="620" y2="515"/>
+    <line class="a" x1="880" y1="515" x2="910" y2="515"/>
+
+    <line class="a" x1="700" y1="585" x2="700" y2="650"/>
+  </g>
+
+  <!-- =========== PHASE 3 — TOLERANCE ALLOCATION =========== -->
+  <rect x="20" y="655" width="1360" height="290" rx="10" fill="url(#ta)" opacity="0.35" stroke="#15803d"/>
+  <text x="40" y="680" class="h">PHASE 3 · Tolerance Allocation &amp; FCF Application (component)</text>
+
+  <g>
+    <rect x="40" y="700" width="300" height="140" class="b"/>
+    <text x="190" y="725" text-anchor="middle" class="s" font-weight="700">6. Choose the Symbol</text>
+    <text x="190" y="745" text-anchor="middle" class="s">Use the decision tree:</text>
+    <text x="190" y="763" text-anchor="middle" class="s">Form (no datum) · Orientation (1)</text>
+    <text x="190" y="781" text-anchor="middle" class="s">Location/Profile (full DRF)</text>
+    <text x="190" y="799" text-anchor="middle" class="s">Runout (axis datum)</text>
+    <text x="190" y="822" text-anchor="middle" class="r">Function decides, not habit</text>
+
+    <rect x="370" y="700" width="300" height="140" class="b"/>
+    <text x="520" y="725" text-anchor="middle" class="s" font-weight="700">Material Modifier?</text>
+    <text x="520" y="747" text-anchor="middle" class="s">Ⓜ MMC → clearance fits (bonus tol)</text>
+    <text x="520" y="765" text-anchor="middle" class="s">Ⓛ LMC → min wall / engagement</text>
+    <text x="520" y="783" text-anchor="middle" class="s">RFS (default) → press fit, bearing,</text>
+    <text x="520" y="800" text-anchor="middle" class="s">seal, alignment, runout</text>
+    <text x="520" y="822" text-anchor="middle" class="r">Match modifier to fit type</text>
+
+    <rect x="700" y="700" width="300" height="140" class="b"/>
+    <text x="850" y="725" text-anchor="middle" class="s" font-weight="700">7. Set the Numbers</text>
+    <text x="850" y="747" text-anchor="middle" class="s">Pull values FROM the stack-up</text>
+    <text x="850" y="765" text-anchor="middle" class="s">Sanity-check vs process capability</text>
+    <text x="850" y="783" text-anchor="middle" class="s">Halving tolerance ≈ 2× cost</text>
+    <text x="850" y="800" text-anchor="middle" class="s">Avoid "tolerance creep"</text>
+    <text x="850" y="822" text-anchor="middle" class="r">Designer + Mfg + Quality</text>
+
+    <rect x="1030" y="700" width="330" height="140" class="b"/>
+    <text x="1195" y="725" text-anchor="middle" class="s" font-weight="700">8. Document per Standard</text>
+    <text x="1195" y="747" text-anchor="middle" class="s">Cite ASME Y14.5 / ISO 1101 in notes</text>
+    <text x="1195" y="765" text-anchor="middle" class="s">Datum feature symbols on real features</text>
+    <text x="1195" y="783" text-anchor="middle" class="s">Basic dims (boxed) for true location</text>
+    <text x="1195" y="800" text-anchor="middle" class="s">⌀ in FCF for cylindrical zone</text>
+    <text x="1195" y="822" text-anchor="middle" class="r">Drafting standard compliance</text>
+
+    <line class="a" x1="340" y1="770" x2="370" y2="770"/>
+    <line class="a" x1="670" y1="770" x2="700" y2="770"/>
+    <line class="a" x1="1000" y1="770" x2="1030" y2="770"/>
+
+    <line class="a" x1="700" y1="900" x2="700" y2="975"/>
+  </g>
+
+  <!-- =========== PHASE 4 — VERIFICATION =========== -->
+  <rect x="20" y="980" width="1360" height="540" rx="10" fill="url(#vf)" opacity="0.35" stroke="#7e22ce"/>
+  <text x="40" y="1005" class="h">PHASE 4 · Verification (4 layers — design through production)</text>
+
+  <g>
+    <!-- L1 -->
+    <rect x="40" y="1025" width="640" height="220" class="b"/>
+    <text x="360" y="1050" text-anchor="middle" class="s" font-weight="700">L1 · Design-time Verification (pre-IFR / IFR)</text>
+    <text x="60"  y="1075" class="s">• Step 9 checker GD&amp;T checklist (every FCF answers 8 questions)</text>
+    <text x="60"  y="1095" class="s">• Tolerance stack-up reconciled with KPCs and signed off</text>
+    <text x="60"  y="1115" class="s">• Datum logic walked out loud with peer ("clamp/locate/stop")</text>
+    <text x="60"  y="1135" class="s">• CAD tolerance analysis: TolAnalyst / CETOL / 3DCS / VSA</text>
+    <text x="60"  y="1155" class="s">• Datum Reference Frame visualization in CAD</text>
+    <text x="60"  y="1175" class="s">• No deprecated symbols (concentricity / symmetry)</text>
+    <text x="60"  y="1195" class="s">• No conflicts (± vs GD&amp;T, datum letter reuse, missing modifiers)</text>
+    <text x="60"  y="1220" class="r">Owner: Checker + Stress Eng · Gate: IFR</text>
+
+    <!-- L2 -->
+    <rect x="710" y="1025" width="650" height="220" class="b"/>
+    <text x="1035" y="1050" text-anchor="middle" class="s" font-weight="700">L2 · Pre-manufacture Verification (IFA → IFC)</text>
+    <text x="730"  y="1075" class="s">• Virtual / soft gauging in CAD — build MMC boundary solid</text>
+    <text x="730"  y="1095" class="s">• Confirm boundary does not interfere with mating parts</text>
+    <text x="730"  y="1115" class="s">• Paper gauge study (fixed-limit gauges for Ⓜ features)</text>
+    <text x="730"  y="1135" class="s">• Process FMEA on each Cat-A FCF — failure mode &amp; detection</text>
+    <text x="730"  y="1155" class="s">• CMM inspection program drafted, datum order matches drawing</text>
+    <text x="730"  y="1175" class="s">• Quality &amp; Mfg confirm measurability with available metrology</text>
+    <text x="730"  y="1195" class="s">• Gauge designs released (if applicable)</text>
+    <text x="730"  y="1220" class="r">Owner: Mfg + Quality Eng · Gate: IFC</text>
+
+    <!-- L3 -->
+    <rect x="40" y="1265" width="640" height="220" class="b"/>
+    <text x="360" y="1290" text-anchor="middle" class="s" font-weight="700">L3 · First Article Inspection (first physical part)</text>
+    <text x="60"  y="1315" class="s">• FAI form (AS9102 or customer) — balloon-by-balloon</text>
+    <text x="60"  y="1335" class="s">• CMM aligned in drawing datum order, with declared modifiers</text>
+    <text x="60"  y="1355" class="s">• Each FCF reported with actual vs allowed (incl. bonus tolerance)</text>
+    <text x="60"  y="1375" class="s">• Non-conformances routed via NCR / Deviation procedure</text>
+    <text x="60"  y="1395" class="s">• No silent acceptance — every NC has engineering disposition</text>
+    <text x="60"  y="1415" class="s">• FAI signed by Quality &amp; Engineering before production release</text>
+    <text x="60"  y="1440" class="r">Owner: Quality + Supplier · Gate: First-off approval</text>
+
+    <!-- L4 -->
+    <rect x="710" y="1265" width="650" height="220" class="b"/>
+    <text x="1035" y="1290" text-anchor="middle" class="s" font-weight="700">L4 · Production Verification (ongoing)</text>
+    <text x="730"  y="1315" class="s">• SPC on KPCs — Cp / Cpk targets (typ. ≥ 1.33)</text>
+    <text x="730"  y="1335" class="s">• Gauge R&amp;R on every new gauge (target &lt;10%, accept &lt;30%)</text>
+    <text x="730"  y="1355" class="s">• Periodic CMM re-validation of supplier batches</text>
+    <text x="730"  y="1375" class="s">• Trend monitoring → preventive action before drift</text>
+    <text x="730"  y="1395" class="s">• Drift in field redlines feeds back to GD&amp;T revision (via ECN)</text>
+    <text x="730"  y="1415" class="s">• Lessons captured into next-program tolerance budget</text>
+    <text x="730"  y="1440" class="r">Owner: Quality / Production · Continuous</text>
+
+    <!-- closing arrow -->
+    <line class="a" x1="680" y1="1135" x2="710" y2="1135"/>
+    <line class="a" x1="360" y1="1245" x2="360" y2="1265"/>
+    <line class="a" x1="1035" y1="1245" x2="1035" y2="1265"/>
+    <line class="a" x1="680" y1="1375" x2="710" y2="1375"/>
+  </g>
+
+  <!-- Footer note -->
+  <rect x="20" y="1540" width="1360" height="140" rx="10" fill="#fef3c7" stroke="#a16207"/>
+  <text x="40" y="1565" class="h" fill="#7c2d12">Where GD&amp;T starts — the deciding factor</text>
+  <text x="40" y="1590" class="s">• START AT ASSEMBLY LEVEL when: new design · multiple mating parts · sealing/motion/alignment KPCs · customer-defined DRF</text>
+  <text x="40" y="1610" class="s">• START AT PART LEVEL only when: truly standalone part (stock item) · reverse-engineering an orphan part · no assembly context</text>
+  <text x="40" y="1635" class="s">• 95% of mechanical design is top-down: Function → Assembly DRF → Part DRF → FCF values → Verification</text>
+  <text x="40" y="1660" class="s" font-weight="700" fill="#7c2d12">Datums flow down from FUNCTION.  Tolerances flow down from STACK-UP.  Verification proves both.</text>
+</svg>

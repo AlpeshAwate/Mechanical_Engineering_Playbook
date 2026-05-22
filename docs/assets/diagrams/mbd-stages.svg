@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" role="img" aria-label="MBD adoption stages 1 to 3">
+  <defs>
+    <style>
+      .ttl   { font: 600 14px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .code  { font: 600 13px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#0a0a0a; }
+      .body  { font: 400 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#2a2a2a; }
+      .meta  { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; }
+      .barBg { fill:#fff; stroke:#0a0a0a; stroke-width:1.25; }
+      .barFill { fill:#0a0a0a; }
+      .barLite { fill:#e5e5e5; stroke:#0a0a0a; stroke-width:1; }
+      .line  { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">MBD ADOPTION · WHERE THE AUTHORITATIVE PMI LIVES</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Column headers -->
+  <text class="meta" x="220" y="58">3D MODEL (PMI)</text>
+  <text class="meta" x="560" y="58">2D DRAWING</text>
+
+  <!-- Stage 1 -->
+  <text class="code" x="20" y="88">STAGE 1</text>
+  <text class="ttl"  x="20" y="106">Drawing master</text>
+  <text class="body" x="20" y="124">3D for visualisation only</text>
+
+  <rect class="barLite" x="200" y="80" width="220" height="46"/>
+  <text class="meta" x="210" y="108">SUPPORTING</text>
+
+  <rect class="barFill" x="500" y="80" width="280" height="46"/>
+  <text class="meta" fill="#fff" x="510" y="108">LEGAL AUTHORITY</text>
+
+  <!-- Stage 2 -->
+  <text class="code" x="20" y="170">STAGE 2</text>
+  <text class="ttl"  x="20" y="188">Hybrid (recommended)</text>
+  <text class="body" x="20" y="206">Model authoritative; drawing</text>
+  <text class="body" x="20" y="220">carries "for reference" note</text>
+
+  <rect class="barFill" x="200" y="162" width="380" height="46"/>
+  <text class="meta" fill="#fff" x="210" y="190">LEGAL AUTHORITY · FULL SEMANTIC PMI</text>
+
+  <rect class="barLite" x="600" y="162" width="180" height="46"/>
+  <text class="meta" x="610" y="190">FOR REFERENCE</text>
+
+  <!-- Stage 3 -->
+  <text class="code" x="20" y="252">STAGE 3</text>
+  <text class="ttl"  x="20" y="270">Drawingless</text>
+  <text class="body" x="20" y="288">STEP AP242 + 3D PDF only</text>
+
+  <rect class="barFill" x="200" y="244" width="580" height="46"/>
+  <text class="meta" fill="#fff" x="210" y="272">LEGAL AUTHORITY · ALL PMI · ALL CONTROL</text>
+
+  <!-- Bottom note -->
+  <text class="meta" x="20" y="320">MOST TEAMS REACH STAGE 2 IN 12–24 MONTHS AND STAY THERE WITH HIGH ROI</text>
+</svg>

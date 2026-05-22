@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Useful Tools · Design Review Kit</title>
+<meta name="description" content="23-category curated 2026 toolbox — CAD, PDM, FEA, GD&amp;T, AI, more.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">GUIDES</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html" class="active"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Guides</span><span class="sep">/</span><span>Useful Tools</span></nav>
+    <article>
+      <h1 id="useful-tools-for-mechanical-engineers-a-curated-2026-toolbox">Useful Tools for Mechanical Engineers — A Curated 2026 Toolbox</h1>
+<p><strong>Companion to the Design Review SOP, GD&amp;T, MBD, and Engineering Excellence guides</strong></p>
+<p>A practical, opinionated list of tools that pay back for mechanical engineering teams — organised by <strong>what job you&#x27;re trying to get done</strong>, not by vendor.</p>
+<p><strong>Legend</strong></p>
+<ul><li>💲 Free / open source · 💲💲 Per-seat, modest · 💲💲💲 Enterprise</li><li>⚙️ Designer · 🔍 Checker/Reviewer · 🧪 Analyst · 🏭 Mfg/Quality · 📋 Lead/PM · 🔐 Admin</li><li>★ Must-have · ✚ Strong add · ◯ Niche/specialist</li></ul>
+<hr>
+<h2 id="1-cad-the-core-3d-modeller">1. CAD — the core 3D modeller <a class="anchor" href="#1-cad-the-core-3d-modeller" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Best for</th><th>Notes</th><th>Cost</th><th>Tier</th></tr></thead><tbody><tr><td><strong>PTC Creo</strong></td><td>Complex products, MBD, weldments</td><td>Your current standard. Strong MBD, family tables, simulation integration</td><td>💲💲💲</td><td>★</td></tr><tr><td><strong>SolidWorks</strong></td><td>Most general mech-product work</td><td>Huge ecosystem; PDM Professional is mature</td><td>💲💲💲</td><td>★</td></tr><tr><td><strong>Siemens NX</strong></td><td>Aerospace, automotive, large assemblies</td><td>Best-in-class for huge assemblies and integrated CAM/CAE</td><td>💲💲💲</td><td>★</td></tr><tr><td><strong>Autodesk Inventor</strong></td><td>SMB mechanical, machine design</td><td>Strong with Vault PDM; iLogic automation</td><td>💲💲</td><td>★</td></tr><tr><td><strong>Onshape</strong></td><td>Distributed teams, cloud-native</td><td>Real-time multi-user, native version control, browser-based</td><td>💲💲</td><td>✚</td></tr><tr><td><strong>Fusion 360</strong></td><td>Startup/SMB, hybrid CAD/CAM</td><td>Generative + CAM + simulation in one; weak for very large assemblies</td><td>💲💲</td><td>✚</td></tr><tr><td><strong>FreeCAD</strong></td><td>Open-source, education, light work</td><td>Improving fast; parametric; limited for production work</td><td>💲</td><td>◯</td></tr><tr><td><strong>SolidEdge</strong></td><td>Sheet-metal, synchronous tech</td><td>Strong synchronous modelling</td><td>💲💲</td><td>◯</td></tr></tbody></table></div>
+<blockquote><p><strong>Don&#x27;t switch CAD systems without a 12-month plan.</strong> Switching costs are huge (libraries, training, legacy data). Instead, add complementary tools around your core CAD.</p></blockquote>
+<hr>
+<h2 id="2-cad-add-ins-productivity-boosters-for-creo-specifically">2. CAD Add-ins &amp; Productivity Boosters (for Creo specifically) <a class="anchor" href="#2-cad-add-ins-productivity-boosters-for-creo-specifically" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>ModelCHECK</strong> (PTC)</td><td>Automated rule-checking on every save/check-in — naming, parameters, PMI completeness</td><td>★</td></tr><tr><td><strong>Creo Simulate</strong></td><td>Embedded FEA inside Creo — designers run their own first-pass analysis</td><td>★</td></tr><tr><td><strong>Creo MBD Extension</strong></td><td>Required for full semantic PMI workflow</td><td>★</td></tr><tr><td><strong>Creo Tolerance Analysis (TAX)</strong></td><td>1D stack-up inside Creo</td><td>✚</td></tr><tr><td><strong>Creo Layout</strong></td><td>2D conceptual layout before 3D detailing — saves rework</td><td>✚</td></tr><tr><td><strong>Creo Generative Design</strong></td><td>Topology / lattice optimisation</td><td>✚</td></tr><tr><td><strong>Creo Render Studio / KeyShot for Creo</strong></td><td>Photoreal renders for proposals/marketing</td><td>✚</td></tr><tr><td><strong>Creo Schematics</strong></td><td>P&amp;ID, electrical schematics linked to 3D routing</td><td>◯</td></tr><tr><td><strong>Creo Mechanism / Mechanism Dynamics</strong></td><td>Kinematics and dynamics simulation</td><td>✚</td></tr><tr><td><strong>Toffee, Cadeera, Synera</strong></td><td>AI / parametric automation layered on Creo</td><td>✚ (emerging)</td></tr><tr><td><strong>JLink / Creo Web API / Python via OTK</strong></td><td>Custom automation scripts</td><td>★ (for CAD admin)</td></tr></tbody></table></div>
+<hr>
+<h2 id="3-pdm-plm-version-control-the-single-source-of-truth">3. PDM / PLM — version control &amp; the single source of truth <a class="anchor" href="#3-pdm-plm-version-control-the-single-source-of-truth" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Best for</th><th>Notes</th><th>Tier</th></tr></thead><tbody><tr><td><strong>PTC Windchill</strong></td><td>Enterprise PLM, native with Creo</td><td>Heavy but powerful; full lifecycle</td><td>★ (if you&#x27;re on Creo at scale)</td></tr><tr><td><strong>SolidWorks PDM Professional</strong></td><td>SW shops</td><td>Mature, well-priced</td><td>★</td></tr><tr><td><strong>Autodesk Vault</strong></td><td>Inventor / AutoCAD shops</td><td>Solid PDM, lighter than full PLM</td><td>★</td></tr><tr><td><strong>Siemens Teamcenter</strong></td><td>NX shops, large enterprises</td><td>Industry standard in aero/auto</td><td>★</td></tr><tr><td><strong>Aras Innovator</strong></td><td>Flexible, modern PLM</td><td>Open-platform model, fast-growing</td><td>✚</td></tr><tr><td><strong>Upchain / Autodesk Fusion Manage</strong></td><td>Cloud PLM for SMB</td><td>Lower TCO</td><td>✚</td></tr><tr><td><strong>Duro, OpenBOM</strong></td><td>Cloud BOM + PLM-lite</td><td>Great for hardware startups</td><td>✚</td></tr><tr><td><strong>Onshape (built-in)</strong></td><td>If you use Onshape</td><td>PDM is native, no add-on needed</td><td>★</td></tr></tbody></table></div>
+<blockquote><p><strong>Pick PDM that matches your CAD.</strong> Then mature into PLM only when you have multi-disciplinary product data (mech + electrical + firmware + software).</p></blockquote>
+<hr>
+<h2 id="4-fea-cae-simulation">4. FEA / CAE — simulation <a class="anchor" href="#4-fea-cae-simulation" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Best for</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Ansys Mechanical / Workbench</strong></td><td>Industry standard structural FEA</td><td>★</td></tr><tr><td><strong>Ansys Discovery</strong></td><td>Designer-level real-time simulation</td><td>✚</td></tr><tr><td><strong>Abaqus</strong></td><td>Non-linear, contact, impact, composites</td><td>★ for advanced</td></tr><tr><td><strong>MSC Nastran / Marc</strong></td><td>Aerospace, large-model linear/non-linear</td><td>✚</td></tr><tr><td><strong>Hexagon MSC Apex</strong></td><td>Modern pre-processing</td><td>✚</td></tr><tr><td><strong>Altair OptiStruct / HyperWorks</strong></td><td>Topology, optimisation, vibrations</td><td>★</td></tr><tr><td><strong>COMSOL Multiphysics</strong></td><td>Coupled multi-physics (EM, thermal, fluid, structural)</td><td>✚</td></tr><tr><td><strong>SimScale</strong></td><td>Cloud FEA/CFD, browser-based</td><td>✚</td></tr><tr><td><strong>Creo Simulate / Mechanica</strong></td><td>Embedded in Creo for designer FEA</td><td>★</td></tr><tr><td><strong>CalculiX, Code_Aster</strong></td><td>Open-source FEA</td><td>◯</td></tr></tbody></table></div>
+<h3 id="cfd">CFD <a class="anchor" href="#cfd" aria-label="Link to section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Best for</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Ansys Fluent / CFX</strong></td><td>Industry standard CFD</td><td>★</td></tr><tr><td><strong>Siemens Star-CCM+</strong></td><td>Excellent for complex flows</td><td>★</td></tr><tr><td><strong>OpenFOAM</strong></td><td>Free, scriptable, scalable</td><td>✚</td></tr><tr><td><strong>SimScale (CFD)</strong></td><td>Cloud-based</td><td>✚</td></tr><tr><td><strong>Autodesk CFD</strong></td><td>Designer-friendly</td><td>◯</td></tr></tbody></table></div>
+<h3 id="specialist">Specialist <a class="anchor" href="#specialist" aria-label="Link to section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Domain</th></tr></thead><tbody><tr><td><strong>LS-DYNA / Abaqus Explicit / Radioss</strong></td><td>Impact, crash, drop test</td></tr><tr><td><strong>MotionSolve / Adams</strong></td><td>Multi-body dynamics</td></tr><tr><td><strong>Romax, KISSsoft, MASTA</strong></td><td>Gearbox / drivetrain design</td></tr><tr><td><strong>ANSA, HyperMesh, Spaceclaim</strong></td><td>Pre-processing &amp; geometry cleanup</td></tr><tr><td><strong>EnSight, ParaView</strong></td><td>Post-processing &amp; visualisation</td></tr></tbody></table></div>
+<hr>
+<h2 id="5-tolerance-analysis-gdt-tools">5. Tolerance Analysis &amp; GD&amp;T tools <a class="anchor" href="#5-tolerance-analysis-gdt-tools" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Sigmetrix CETOL 6σ</strong></td><td>3D Monte Carlo tolerance simulation</td><td>★ (for serious GD&amp;T)</td></tr><tr><td><strong>3DCS (Dimensional Control Systems)</strong></td><td>3D variation analysis</td><td>★</td></tr><tr><td><strong>Siemens VSA (Variation Analysis)</strong></td><td>3D tolerance simulation in NX</td><td>★</td></tr><tr><td><strong>Sigmetrix GD&amp;T Advisor</strong></td><td>Real-time GD&amp;T checking in CAD</td><td>✚</td></tr><tr><td><strong>PTC EZ Tolerance Analysis / TAX</strong></td><td>1D stack-up in Creo</td><td>✚</td></tr><tr><td><strong>TolAnalyst</strong> (SolidWorks)</td><td>1D stack-up in SW</td><td>✚</td></tr><tr><td><strong>Excel + RSS template</strong></td><td>First step, free</td><td>★ (start here)</td></tr></tbody></table></div>
+<hr>
+<h2 id="6-cam-manufacturing">6. CAM / Manufacturing <a class="anchor" href="#6-cam-manufacturing" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Best for</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Mastercam</strong></td><td>General machining, industry-standard</td><td>★</td></tr><tr><td><strong>Siemens NX CAM</strong></td><td>Aerospace, mill-turn, 5-axis</td><td>★</td></tr><tr><td><strong>Fusion 360 CAM</strong></td><td>SMB, hobbyist-to-pro, integrated</td><td>✚</td></tr><tr><td><strong>PowerMill (Autodesk)</strong></td><td>Complex 5-axis surfaces</td><td>✚</td></tr><tr><td><strong>Esprit</strong></td><td>Mill-turn, Swiss-type</td><td>✚</td></tr><tr><td><strong>Creo NC / Manufacturing</strong></td><td>Native CAM in Creo</td><td>✚</td></tr><tr><td><strong>HSMWorks</strong></td><td>SW-integrated CAM</td><td>✚</td></tr><tr><td><strong>Vericut</strong></td><td>Toolpath verification &amp; machine simulation</td><td>★ (for production)</td></tr><tr><td><strong>Eureka</strong></td><td>Multi-axis simulation/verification</td><td>✚</td></tr></tbody></table></div>
+<h3 id="sheet-metal-fab">Sheet metal / fab <a class="anchor" href="#sheet-metal-fab" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Radan, Lantek, ToPs</strong> — nesting &amp; sheet-metal CAM</li><li><strong>AutoForm, PAM-STAMP</strong> — sheet-metal forming simulation</li><li><strong>Bystronic BySoft, Trumpf TruTops</strong> — machine-specific CAM</li></ul>
+<h3 id="additive-3d-print">Additive / 3D print <a class="anchor" href="#additive-3d-print" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Materialise Magics</strong> — industry-standard build prep</li><li><strong>nTopology</strong> — lattice / generative for additive</li><li><strong>Netfabb</strong> (Autodesk) — repair &amp; build prep</li><li><strong>PrusaSlicer, Cura, Bambu Studio</strong> — FDM slicing</li><li><strong>EOS Print, GE Print</strong> — metal additive</li><li><strong>Ansys Additive Print/Suite</strong> — simulate prints before printing</li></ul>
+<hr>
+<h2 id="7-inspection-metrology-quality">7. Inspection / Metrology / Quality <a class="anchor" href="#7-inspection-metrology-quality" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>PC-DMIS</strong> (Hexagon)</td><td>CMM programming, reads STEP AP242 PMI</td><td>★</td></tr><tr><td><strong>Calypso</strong> (Zeiss)</td><td>CMM, excellent PMI ingestion</td><td>★</td></tr><tr><td><strong>Polyworks</strong> (InnovMetric)</td><td>Point-cloud + CMM + portable arms</td><td>★</td></tr><tr><td><strong>GOM Inspect / Zeiss Inspect</strong></td><td>Structured-light / 3D scan inspection</td><td>★</td></tr><tr><td><strong>Verisurf</strong></td><td>CAD-based metrology, MBD-friendly</td><td>✚</td></tr><tr><td><strong>CADIQ</strong></td><td>MBD/PMI validation across formats (Creo↔STEP↔NX)</td><td>★ for MBD shops</td></tr><tr><td><strong>Discus / High QA</strong></td><td>Drawing balloon &amp; FAI automation</td><td>✚</td></tr><tr><td><strong>Net-Inspect</strong></td><td>FAI / AS9102 / supplier quality network</td><td>★ for aero</td></tr><tr><td><strong>InspectionXpert / High QA</strong></td><td>Auto-extract dims from PDF/MBD for FAI</td><td>★</td></tr><tr><td><strong>Minitab / JMP</strong></td><td>SPC, DoE, gauge R&amp;R, statistical analysis</td><td>★</td></tr><tr><td><strong>Q-DAS / Hexagon Q-DAS</strong></td><td>Industrial SPC at scale</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="8-drawing-review-markup-collaboration">8. Drawing review, markup &amp; collaboration <a class="anchor" href="#8-drawing-review-markup-collaboration" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Bluebeam Revu</strong></td><td>The standard for PDF/drawing markup, sessions, measurements</td><td>★</td></tr><tr><td><strong>Adobe Acrobat Pro</strong></td><td>PDF + 3D PDF review</td><td>★</td></tr><tr><td><strong>Creo View</strong></td><td>Lightweight CAD viewer with PMI</td><td>★</td></tr><tr><td><strong>JT2Go</strong> (Siemens)</td><td>Free JT viewer with PMI</td><td>✚</td></tr><tr><td><strong>eDrawings</strong></td><td>SW/Creo/Inventor viewer for non-CAD users</td><td>★</td></tr><tr><td><strong>Glasstron / SharePoint / Confluence pages</strong></td><td>Review-meeting hubs</td><td>★</td></tr><tr><td><strong>Miro / Mural</strong></td><td>Visual collaboration for concept reviews</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="9-project-management-raci-gates">9. Project management, RACI, gates <a class="anchor" href="#9-project-management-raci-gates" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Best for</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Jira / Jira Product Discovery</strong></td><td>Issue tracking, gates as workflows</td><td>★</td></tr><tr><td><strong>Azure DevOps</strong></td><td>If your org is Microsoft-heavy</td><td>★</td></tr><tr><td><strong>MS Project / Smartsheet</strong></td><td>Classic Gantt for hardware projects</td><td>★</td></tr><tr><td><strong>Asana / Monday / ClickUp</strong></td><td>Lighter-weight teams</td><td>✚</td></tr><tr><td><strong>Notion / Confluence</strong></td><td>Knowledge base + procedures + project pages</td><td>★</td></tr><tr><td><strong>Linear</strong></td><td>Modern, fast, opinionated</td><td>✚</td></tr><tr><td><strong>Airtable</strong></td><td>Flexible registers (BOM, comment logs, risk)</td><td>✚</td></tr></tbody></table></div>
+<h3 id="risk-requirements">Risk, requirements <a class="anchor" href="#risk-requirements" aria-label="Link to section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>IBM DOORS / DOORS Next</strong></td><td>Aerospace/defense requirements management</td><td>★ (regulated industries)</td></tr><tr><td><strong>Polarion</strong> (Siemens)</td><td>Requirements + ALM</td><td>✚</td></tr><tr><td><strong>Jama Connect</strong></td><td>Modern requirements + traceability</td><td>✚</td></tr><tr><td><strong>Codebeamer</strong></td><td>Med-device / automotive</td><td>✚</td></tr><tr><td><strong>Reqview</strong></td><td>Lightweight requirements</td><td>◯</td></tr></tbody></table></div>
+<hr>
+<h2 id="10-materials-components-should-cost">10. Materials, components &amp; should-cost <a class="anchor" href="#10-materials-components-should-cost" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Granta Selector / Ansys Granta MI</strong></td><td>Material selection, sustainability data</td><td>★ (top-tier)</td></tr><tr><td><strong>Matmatch</strong></td><td>Free material search across vendors</td><td>★</td></tr><tr><td><strong>Total Materia</strong></td><td>Comprehensive material database</td><td>✚</td></tr><tr><td><strong>MatWeb</strong></td><td>Free, quick material properties</td><td>★</td></tr><tr><td><strong>aPriori</strong></td><td>Should-cost modelling at design time</td><td>★</td></tr><tr><td><strong>Siemens Teamcenter Product Cost</strong></td><td>Integrated should-cost in PLM</td><td>✚</td></tr><tr><td><strong>DFMA software</strong> (Boothroyd-Dewhurst)</td><td>DFA scoring + cost estimation</td><td>★</td></tr><tr><td><strong>Makersite, Ecochain, Sphera</strong></td><td>LCA / embedded carbon at design time</td><td>★ (sustainability)</td></tr><tr><td><strong>Octopart / Findchips / SiliconExpert</strong></td><td>Electronic component sourcing</td><td>✚ (for mechatronic)</td></tr><tr><td><strong>McMaster-Carr, Misumi, Würth</strong></td><td>Fastener/standard-part catalogues with CAD models</td><td>★</td></tr><tr><td><strong>TraceParts, GrabCAD, 3D ContentCentral, PartCommunity</strong></td><td>Free vendor CAD model libraries</td><td>★</td></tr><tr><td><strong>CADENAS PARTsolutions</strong></td><td>Enterprise standard part library</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="11-electrical-mechatronic-integration">11. Electrical / Mechatronic integration <a class="anchor" href="#11-electrical-mechatronic-integration" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>EPLAN Electric P8 / Pro Panel</strong></td><td>Electrical schematics + 3D panel design</td><td>★ (machine builders)</td></tr><tr><td><strong>Zuken E3.series</strong></td><td>Electrical/wiring with MCAD integration</td><td>✚</td></tr><tr><td><strong>Altium Designer</strong></td><td>PCB; integrates with mech via STEP</td><td>★</td></tr><tr><td><strong>KiCad</strong></td><td>Open-source PCB</td><td>✚</td></tr><tr><td><strong>Solidworks Electrical / Inventor Cable &amp; Harness</strong></td><td>MCAD-native wiring</td><td>✚</td></tr><tr><td><strong>Capital (Siemens)</strong></td><td>Harness design at automotive scale</td><td>◯</td></tr></tbody></table></div>
+<hr>
+<h2 id="12-ar-vr-visualisation">12. AR / VR / Visualisation <a class="anchor" href="#12-ar-vr-visualisation" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Creo View / Creo View MCAD</strong></td><td>Lightweight 3D review</td><td>★</td></tr><tr><td><strong>Unity / Unreal Engine</strong></td><td>Custom interactive visualisations</td><td>✚</td></tr><tr><td><strong>NVIDIA Omniverse</strong></td><td>Real-time collaborative 3D, USD-based</td><td>✚ (emerging)</td></tr><tr><td><strong>Microsoft HoloLens 2 + Dynamics 365 Guides</strong></td><td>AR design review, training, service</td><td>✚</td></tr><tr><td><strong>Meta Quest 3 + ShapesXR / Gravity Sketch / Resolve</strong></td><td>Immersive design review</td><td>✚</td></tr><tr><td><strong>Varjo XR-4</strong></td><td>High-fidelity industrial XR</td><td>◯</td></tr><tr><td><strong>KeyShot, V-Ray, Lumion</strong></td><td>Photoreal rendering</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="13-ai-ml-in-mechanical-engineering-2026-reality">13. AI / ML in mechanical engineering (2026 reality) <a class="anchor" href="#13-ai-ml-in-mechanical-engineering-2026-reality" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>GitHub Copilot / Cursor</strong></td><td>Code assistant for engineering scripts (Python, MATLAB, VBA, JLink)</td><td>★</td></tr><tr><td><strong>ChatGPT / Claude / Gemini (enterprise)</strong></td><td>Drafting specs, reviewing standards, summarising docs</td><td>★</td></tr><tr><td><strong>Arena.ai</strong> (this platform)</td><td>Multi-model agent workflows for engineering tasks</td><td>✚</td></tr><tr><td><strong>Cadeera, Toffee, Synera</strong></td><td>AI-assisted parametric and generative design</td><td>✚</td></tr><tr><td><strong>PTC Onshape AI Advisor</strong></td><td>In-CAD AI assistant</td><td>✚ (Onshape-specific)</td></tr><tr><td><strong>Neural Concept Shape</strong></td><td>ML surrogates for CFD/FEA (10–100× speedup)</td><td>✚</td></tr><tr><td><strong>Monolith AI</strong></td><td>ML on test data — predict missing tests</td><td>✚</td></tr><tr><td><strong>Augmentus, PaintJet</strong></td><td>Vision-AI robotics for inspection/painting</td><td>◯</td></tr><tr><td><strong>Spaceclaim + AI cleanup, Synopsys Simpleware</strong></td><td>AI geometry cleanup for FEA</td><td>✚</td></tr><tr><td><strong>Hugging Face + Python</strong></td><td>Build your own engineering ML models</td><td>✚</td></tr></tbody></table></div>
+<h3 id="engineering-specific-llm-use-cases-that-work-today">Engineering-specific LLM use cases that work today <a class="anchor" href="#engineering-specific-llm-use-cases-that-work-today" aria-label="Link to section">#</a></h3>
+<ul><li>Drafting design rationale, specs, reports, ECN justifications</li><li>Reviewing PDFs of standards (ASME, ISO) — Q&amp;A against them</li><li>Generating CAM/CAD automation scripts</li><li>Pre-screening drawings for obvious GD&amp;T errors (with vision models — emerging)</li><li>Extracting structured data from supplier datasheets</li><li>Translating requirements between disciplines</li></ul>
+<hr>
+<h2 id="14-data-scripting-calculation-tools-the-engineers-swiss-army-knife">14. Data, scripting &amp; calculation tools (the engineer&#x27;s &quot;Swiss army knife&quot;) <a class="anchor" href="#14-data-scripting-calculation-tools-the-engineers-swiss-army-knife" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Python + Jupyter + NumPy/SciPy/Pandas/Matplotlib</strong></td><td>Calculations, data analysis, automation. The single highest-ROI skill.</td><td>★★</td></tr><tr><td><strong>MATLAB / Simulink</strong></td><td>Control, signal, system modelling</td><td>★</td></tr><tr><td><strong>Octave / Scilab</strong></td><td>Free MATLAB alternatives</td><td>◯</td></tr><tr><td><strong>Mathcad Prime</strong></td><td>Living engineering calculations (units, plots, narrative)</td><td>★</td></tr><tr><td><strong>Maple, Mathematica</strong></td><td>Symbolic + advanced</td><td>✚</td></tr><tr><td><strong>Excel + VBA + Power Query</strong></td><td>Still indispensable — don&#x27;t apologise for it</td><td>★</td></tr><tr><td><strong>LibreOffice Calc</strong></td><td>Free</td><td>✚</td></tr><tr><td><strong>PowerBI / Tableau / Looker</strong></td><td>Engineering dashboards — KPIs, comment trends, ECN rates</td><td>★</td></tr><tr><td><strong>R + RStudio</strong></td><td>Statistics, DoE, gauge R&amp;R</td><td>✚</td></tr><tr><td><strong>EngineeringToolBox.com</strong></td><td>Quick formulas/properties — free reference</td><td>★</td></tr><tr><td><strong>CalQlata, CESCalc, MITCalc</strong></td><td>Pre-packaged mechanical calculators</td><td>✚</td></tr><tr><td><strong>Engineering Unit Converter / Convertize</strong></td><td>Daily-use</td><td>★</td></tr><tr><td><strong>WolframAlpha</strong></td><td>Quick symbolic/numerical answers</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="15-sketching-ideation-whiteboarding">15. Sketching, ideation &amp; whiteboarding <a class="anchor" href="#15-sketching-ideation-whiteboarding" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Concepts / Procreate (iPad)</strong></td><td>Pressure-sensitive concept sketching</td><td>✚</td></tr><tr><td><strong>Shapr3D (iPad)</strong></td><td>Tablet-native conceptual CAD</td><td>✚</td></tr><tr><td><strong>Gravity Sketch (VR)</strong></td><td>3D sketching in VR</td><td>✚</td></tr><tr><td><strong>Miro / Mural / FigJam</strong></td><td>Online whiteboards for layouts and reviews</td><td>★</td></tr><tr><td><strong>Excalidraw / draw.io / Lucidchart</strong></td><td>Process flows, schematics, system diagrams</td><td>★</td></tr><tr><td><strong>Figma + FigJam</strong></td><td>Surprisingly useful for engineering diagrams</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="16-documentation-knowledge-wiki">16. Documentation, knowledge &amp; wiki <a class="anchor" href="#16-documentation-knowledge-wiki" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Confluence (Atlassian)</strong></td><td>Team wiki, integrates with Jira</td><td>★</td></tr><tr><td><strong>Notion</strong></td><td>Modern, flexible knowledge base + DB</td><td>★</td></tr><tr><td><strong>SharePoint / OneNote</strong></td><td>If you&#x27;re Microsoft-shop</td><td>✚</td></tr><tr><td><strong>Obsidian / Logseq</strong></td><td>Personal/team markdown knowledge graph</td><td>✚</td></tr><tr><td><strong>GitBook / MkDocs / Docusaurus</strong></td><td>Versioned, search-friendly docs</td><td>✚</td></tr><tr><td><strong>Mermaid / PlantUML</strong></td><td>Diagrams as code (in any wiki)</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="17-file-conversion-viewing-translation">17. File conversion, viewing &amp; translation <a class="anchor" href="#17-file-conversion-viewing-translation" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>CADIQ</strong></td><td>PMI validation across CAD formats (the gold standard)</td><td>★</td></tr><tr><td><strong>Theorem Solutions</strong></td><td>Best-in-class CAD translation (Creo↔NX↔Catia)</td><td>✚</td></tr><tr><td><strong>Datakit Cross-Manager</strong></td><td>Mid-market translator</td><td>✚</td></tr><tr><td><strong>Open CASCADE / OCCT</strong></td><td>Open-source CAD kernel for custom tooling</td><td>◯</td></tr><tr><td><strong>STEP/IGES viewers</strong> (eDrawings, CrossManager)</td><td>Quick viewing for non-CAD users</td><td>★</td></tr></tbody></table></div>
+<hr>
+<h2 id="18-reverse-engineering-scanning">18. Reverse engineering &amp; scanning <a class="anchor" href="#18-reverse-engineering-scanning" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Geomagic Design X</strong></td><td>Industry-standard scan-to-CAD</td><td>★</td></tr><tr><td><strong>Polyworks Modeler</strong></td><td>Scan-based modelling + inspection</td><td>✚</td></tr><tr><td><strong>MeshLab / CloudCompare</strong></td><td>Free point-cloud processing</td><td>✚</td></tr><tr><td><strong>Quicksurface</strong></td><td>Affordable Design-X alternative</td><td>✚</td></tr><tr><td><strong>Artec Studio / EinScan, Shining3D</strong></td><td>Scanner-specific software</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="19-safety-reliability-fmea">19. Safety, reliability, FMEA <a class="anchor" href="#19-safety-reliability-fmea" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>APIS IQ-RM</strong></td><td>FMEA / FTA standard in automotive</td><td>★</td></tr><tr><td><strong>Plato e1ns / SCIO</strong></td><td>FMEA + risk</td><td>✚</td></tr><tr><td><strong>Relyence / ReliaSoft</strong></td><td>Reliability, FMEA, FTA, Weibull</td><td>★</td></tr><tr><td><strong>Isograph Reliability Workbench</strong></td><td>RAM analysis</td><td>✚</td></tr><tr><td><strong>Cetaris / Aladon</strong></td><td>RCM, maintenance reliability</td><td>◯</td></tr><tr><td><strong>medini analyze</strong> (Ansys)</td><td>Functional safety (ISO 26262, IEC 61508)</td><td>✚ (regulated industries)</td></tr></tbody></table></div>
+<hr>
+<h2 id="20-standards-access-references">20. Standards access &amp; references <a class="anchor" href="#20-standards-access-references" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>ASME, ISO, ASTM, AWS portals</strong></td><td>Standards procurement</td><td>★</td></tr><tr><td><strong>TechStreet / IHS Markit / SAI Global</strong></td><td>Multi-publisher standards subscriptions</td><td>✚</td></tr><tr><td><strong>Compliance Online / ComplianceMap</strong></td><td>Regulatory tracking</td><td>✚</td></tr><tr><td><strong>NIST WebBook</strong></td><td>Material/thermo properties</td><td>★ (free)</td></tr><tr><td><strong>Engineers Edge, Roark&#x27;s Formulas (book)</strong></td><td>Quick reference</td><td>★</td></tr><tr><td><strong>Machinery&#x27;s Handbook (Industrial Press)</strong></td><td>Bench reference for any toolroom</td><td>★</td></tr></tbody></table></div>
+<hr>
+<h2 id="21-productivity-meta-tools-dont-underestimate">21. Productivity &amp; meta-tools (don&#x27;t underestimate) <a class="anchor" href="#21-productivity-meta-tools-dont-underestimate" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th><th>Tier</th></tr></thead><tbody><tr><td><strong>Loom / Vidyard</strong></td><td>Async video walkthroughs (3D walkthrough → 2-min Loom)</td><td>★</td></tr><tr><td><strong>Snagit / ShareX / Greenshot</strong></td><td>Screen capture with annotation</td><td>★</td></tr><tr><td><strong>OBS Studio</strong></td><td>Screen recording for training</td><td>✚</td></tr><tr><td><strong>OneTab / Toby</strong></td><td>Tab management when researching</td><td>✚</td></tr><tr><td><strong>TextExpander / aText / Espanso</strong></td><td>Boilerplate insertion (ECN templates etc.)</td><td>✚</td></tr><tr><td><strong>AutoHotkey / Keyboard Maestro</strong></td><td>Macros and shortcuts</td><td>✚</td></tr><tr><td><strong>PowerToys (Windows)</strong></td><td>FancyZones for multi-monitor CAD setups</td><td>✚</td></tr><tr><td><strong>Krisp / NVIDIA Broadcast</strong></td><td>Better calls during global design reviews</td><td>✚</td></tr></tbody></table></div>
+<hr>
+<h2 id="22-hardware-that-helps-the-often-forgotten-part">22. Hardware that helps (the often-forgotten part) <a class="anchor" href="#22-hardware-that-helps-the-often-forgotten-part" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Why</th></tr></thead><tbody><tr><td><strong>High-DPI ultrawide monitors (34&quot;+ or dual 27&quot;)</strong></td><td>CAD productivity step-change</td></tr><tr><td><strong>3Dconnexion SpaceMouse Enterprise / Pro</strong></td><td>Saves hours per week for any CAD user. The single best HW upgrade for designers.</td></tr><tr><td><strong>Wacom Intuos / Cintiq, iPad + Apple Pencil</strong></td><td>Markup, sketching, redlining</td></tr><tr><td><strong>NVIDIA RTX A-series / Quadro GPUs</strong></td><td>Real-time rendering, GPU FEA, visualisation</td></tr><tr><td><strong>Workstations with 32GB+ RAM, NVMe SSD</strong></td><td>Stops &quot;CAD is slow&quot; complaints</td></tr><tr><td><strong>Calipers (digital + dial), micrometers, surface plates</strong></td><td>Even MBD shops need physical metrology training</td></tr><tr><td><strong>3D printer (FDM + resin)</strong></td><td>Concept verification in hours, not weeks</td></tr><tr><td><strong>Portable scanner</strong> (Shining3D, EinScan, Revopoint)</td><td>Reverse engineering and as-built capture</td></tr><tr><td><strong>HoloLens 2 / Quest 3</strong></td><td>For AR/VR design review pilots</td></tr></tbody></table></div>
+<hr>
+<h2 id="23-specialist-domain-tools-pick-if-relevant">23. Specialist domain tools (pick if relevant) <a class="anchor" href="#23-specialist-domain-tools-pick-if-relevant" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Domain</th><th>Tools</th></tr></thead><tbody><tr><td><strong>Piping / Process</strong></td><td>AVEVA E3D, Smart 3D, AutoCAD Plant 3D, CAESAR II (stress)</td></tr><tr><td><strong>Structural / Civil</strong></td><td>STAAD.Pro, SAP2000, Robot, Tekla</td></tr><tr><td><strong>HVAC</strong></td><td>Trace 3D Plus, Carrier HAP, Revit MEP</td></tr><tr><td><strong>Pumps/Fluid systems</strong></td><td>AFT Fathom/Impulse, Pipe-Flo</td></tr><tr><td><strong>Gearboxes / Drivetrain</strong></td><td>Romax, KISSsoft, MASTA</td></tr><tr><td><strong>Plastics moulding</strong></td><td>Moldflow (Autodesk), Moldex3D</td></tr><tr><td><strong>Sheet-metal forming</strong></td><td>AutoForm, PAM-STAMP</td></tr><tr><td><strong>Cooling / thermal</strong></td><td>Flotherm, Icepak, 6SigmaET (electronics)</td></tr><tr><td><strong>Acoustics / NVH</strong></td><td>Actran, VA One, LMS Virtual.Lab</td></tr><tr><td><strong>Battery / EV thermal</strong></td><td>Star-CCM+, Battery Design Studio</td></tr><tr><td><strong>Optomechanical</strong></td><td>Zemax OpticStudio + CAD integration</td></tr><tr><td><strong>Robotics simulation</strong></td><td>RoboDK, Visual Components, RobotStudio</td></tr></tbody></table></div>
+<hr>
+<h2 id="how-to-choose-what-to-add-the-5-question-filter">How to choose what to add — the 5-question filter <a class="anchor" href="#how-to-choose-what-to-add-the-5-question-filter" aria-label="Link to section">#</a></h2>
+<p>For any candidate tool, answer:</p>
+<ol><li><strong>What job is it doing today</strong> in your workflow that&#x27;s slow / error-prone / undocumented?</li><li><strong>Who uses it</strong> — and how many seats do you need realistically (most teams over-buy)?</li><li><strong>What does it integrate with</strong> — your CAD, your PDM, your ERP? An island tool is a dead tool.</li><li><strong>What&#x27;s the total cost</strong> — licences + training + admin + integration + data migration?</li><li><strong>What will you stop doing</strong> when this tool is in place? (If nothing — you&#x27;re adding work.)</li></ol>
+<hr>
+<h2 id="suggested-starter-additions-if-youre-already-on-creo-windchill">Suggested &quot;starter additions&quot; if you&#x27;re already on Creo + Windchill <a class="anchor" href="#suggested-starter-additions-if-youre-already-on-creo-windchill" aria-label="Link to section">#</a></h2>
+<p>If you&#x27;re already using Creo + Windchill at the maturity level this kit assumes, the <strong>highest-ROI tools</strong> to add next are typically:</p>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Why this one</th></tr></thead><tbody><tr><td><strong>Bluebeam Revu</strong></td><td>Universal markup tool for review meetings — pays for itself in weeks</td></tr><tr><td><strong>3Dconnexion SpaceMouse</strong> for every CAD user</td><td>Best per-dollar productivity HW investment ever</td></tr><tr><td><strong>Sigmetrix CETOL</strong> or <strong>3DCS</strong></td><td>Move from 1D stack-up to real 3D tolerance simulation</td></tr><tr><td><strong>CADIQ</strong></td><td>Validate MBD/PMI between Creo, STEP, NX, supplier viewers</td></tr><tr><td><strong>aPriori</strong> (or DFMA Concurrent Costing)</td><td>Should-cost at design time — changes the conversation</td></tr><tr><td><strong>Granta Selector</strong></td><td>Material selection with sustainability data baked in</td></tr><tr><td><strong>InspectionXpert / High QA</strong></td><td>Auto-balloon MBD/PDF and generate FAI forms — huge time-saver for Quality</td></tr><tr><td><strong>Confluence + Jira</strong> (or Notion)</td><td>Knowledge base + gated workflow — the operating system around your SOP</td></tr><tr><td><strong>Python skill across the team</strong></td><td>The compounding multiplier — automation, data, ML. Train 2–3 people deep.</td></tr><tr><td><strong>A small &quot;platform team&quot;</strong></td><td>One CAD admin + one automation engineer can multiply 50 designers&#x27; output</td></tr></tbody></table></div>
+<hr>
+<h2 id="what-to-be-cautious-about">What to be cautious about <a class="anchor" href="#what-to-be-cautious-about" aria-label="Link to section">#</a></h2>
+<ul><li><strong>&quot;AI everywhere&quot; hype</strong> — pilot, measure, then deploy. Most AI claims in 2025–2026 are still maturing.</li><li><strong>Cloud-only CAD</strong> — great until your internet goes down or you have export-control / IP concerns.</li><li><strong>Free trials → enterprise lock-in</strong> — read the data export terms before you commit.</li><li><strong>Tool sprawl</strong> — every new tool is also a new attack surface, training burden, and license to renew. The best toolboxes are intentionally small.</li><li><strong>&quot;This tool will fix our process&quot;</strong> — no tool fixes a broken process. Get the SOP, GD&amp;T, MBD right first (which this kit does). Then add tools.</li></ul>
+<hr>
+<h2 id="references-where-to-keep-learning">References &amp; where to keep learning <a class="anchor" href="#references-where-to-keep-learning" aria-label="Link to section">#</a></h2>
+<ul><li><strong>Engineering.com, GrabCAD blog, 3D Printing Industry, Develop3D</strong> — industry news</li><li><strong>EngineerZone, PTC Community, SolidWorks Forum, Eng-Tips</strong> — Q&amp;A communities</li><li><strong>r/AskEngineers, r/MechanicalEngineering, r/CAD</strong> — peer wisdom</li><li><strong>ASME, IMechE, SME, SAE</strong> — professional bodies (papers, standards, conferences)</li><li><strong>YouTube channels</strong> — Practical Engineering, Real Engineering, This Old Tony, NYC CNC, Marco Reps (for instrumentation)</li><li>Vendor user groups (PTC LiveWorx, SolidWorks World, Siemens Realize Live, NX Connection) — networking + roadmap previews</li></ul>
+<hr>
+<p><strong>End of guide.</strong></p>
+<p>Maintained alongside: <code>Design_Review_Procedure.md</code>, <code>GDT_End_to_End_Process.md</code>, <code>MBD_in_Creo_Best_Practice.md</code>, <code>Engineering_Excellence_Beyond_Basics.md</code>.</p>
+<p>Version 1.0 · Reviewed: 2026-05-21</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../guides/maturity-assessment.html"><span class="pag-label">Previous</span><span class="pag-title">Maturity Self-Assessment</span></a>
+<a class="next" href="../guides/reading-list.html"><span class="pag-label">Next</span><span class="pag-title">Mastery Reading List</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#1-cad-the-core-3d-modeller">1. CAD — the core 3D modeller</a></li>
+<li class="toc-h2"><a href="#2-cad-add-ins-productivity-boosters-for-creo-specifically">2. CAD Add-ins &amp; Productivity Boosters (for Creo specifically)</a></li>
+<li class="toc-h2"><a href="#3-pdm-plm-version-control-the-single-source-of-truth">3. PDM / PLM — version control &amp; the single source of truth</a></li>
+<li class="toc-h2"><a href="#4-fea-cae-simulation">4. FEA / CAE — simulation</a></li>
+<li class="toc-h3"><a href="#cfd">CFD</a></li>
+<li class="toc-h3"><a href="#specialist">Specialist</a></li>
+<li class="toc-h2"><a href="#5-tolerance-analysis-gdt-tools">5. Tolerance Analysis &amp; GD&amp;T tools</a></li>
+<li class="toc-h2"><a href="#6-cam-manufacturing">6. CAM / Manufacturing</a></li>
+<li class="toc-h3"><a href="#sheet-metal-fab">Sheet metal / fab</a></li>
+<li class="toc-h3"><a href="#additive-3d-print">Additive / 3D print</a></li>
+<li class="toc-h2"><a href="#7-inspection-metrology-quality">7. Inspection / Metrology / Quality</a></li>
+<li class="toc-h2"><a href="#8-drawing-review-markup-collaboration">8. Drawing review, markup &amp; collaboration</a></li>
+<li class="toc-h2"><a href="#9-project-management-raci-gates">9. Project management, RACI, gates</a></li>
+<li class="toc-h3"><a href="#risk-requirements">Risk, requirements</a></li>
+<li class="toc-h2"><a href="#10-materials-components-should-cost">10. Materials, components &amp; should-cost</a></li>
+<li class="toc-h2"><a href="#11-electrical-mechatronic-integration">11. Electrical / Mechatronic integration</a></li>
+<li class="toc-h2"><a href="#12-ar-vr-visualisation">12. AR / VR / Visualisation</a></li>
+<li class="toc-h2"><a href="#13-ai-ml-in-mechanical-engineering-2026-reality">13. AI / ML in mechanical engineering (2026 reality)</a></li>
+<li class="toc-h3"><a href="#engineering-specific-llm-use-cases-that-work-today">Engineering-specific LLM use cases that work today</a></li>
+<li class="toc-h2"><a href="#14-data-scripting-calculation-tools-the-engineers-swiss-army-knife">14. Data, scripting &amp; calculation tools (the engineer&#x27;s &quot;Swiss army knife&quot;)</a></li>
+<li class="toc-h2"><a href="#15-sketching-ideation-whiteboarding">15. Sketching, ideation &amp; whiteboarding</a></li>
+<li class="toc-h2"><a href="#16-documentation-knowledge-wiki">16. Documentation, knowledge &amp; wiki</a></li>
+<li class="toc-h2"><a href="#17-file-conversion-viewing-translation">17. File conversion, viewing &amp; translation</a></li>
+<li class="toc-h2"><a href="#18-reverse-engineering-scanning">18. Reverse engineering &amp; scanning</a></li>
+<li class="toc-h2"><a href="#19-safety-reliability-fmea">19. Safety, reliability, FMEA</a></li>
+<li class="toc-h2"><a href="#20-standards-access-references">20. Standards access &amp; references</a></li>
+<li class="toc-h2"><a href="#21-productivity-meta-tools-dont-underestimate">21. Productivity &amp; meta-tools (don&#x27;t underestimate)</a></li>
+<li class="toc-h2"><a href="#22-hardware-that-helps-the-often-forgotten-part">22. Hardware that helps (the often-forgotten part)</a></li>
+<li class="toc-h2"><a href="#23-specialist-domain-tools-pick-if-relevant">23. Specialist domain tools (pick if relevant)</a></li>
+<li class="toc-h2"><a href="#how-to-choose-what-to-add-the-5-question-filter">How to choose what to add — the 5-question filter</a></li>
+<li class="toc-h2"><a href="#suggested-starter-additions-if-youre-already-on-creo-windchill">Suggested &quot;starter additions&quot; if you&#x27;re already on Creo + Windchill</a></li>
+<li class="toc-h2"><a href="#what-to-be-cautious-about">What to be cautious about</a></li>
+<li class="toc-h2"><a href="#references-where-to-keep-learning">References &amp; where to keep learning</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

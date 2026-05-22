@@ -1,0 +1,17 @@
+Part_or_Process,Category (Material/Labour/Overhead/Tooling/Logistics/Other),Quantity_per_unit,Unit_Cost,Cost_per_Unit,% of Total,Source (PO/aPriori/DFMA/Quote),Notes
+Aluminium 6082 billet 150x100x40,Material,1,4.20,4.20,28%,Supplier PO,Premium for stocked size
+CNC machining (3-axis),Labour+Mch,1,3.80,3.80,25%,Shop rate × 12 min,
+Powder coat,Process,1,1.20,1.20,8%,Coating PO,
+Inspection (FAI portion),Labour,1,0.45,0.45,3%,Quality rate × 3 min,
+M8 bolts,Material,4,0.12,0.48,3%,Catalogue,
+Dowel pin Ø6,Material,1,0.18,0.18,1%,Catalogue,
+Nameplate,Material,1,0.35,0.35,2%,Supplier PO,
+Packaging,Logistics,1,0.55,0.55,4%,Per-unit allocation,
+Overhead (15%),Overhead,1,1.50,1.50,10%,Standard rate,
+Freight inbound,Logistics,1,0.20,0.20,1%,Allocation,
+Scrap allowance (3%),Other,1,0.36,0.36,2%,3% × material,
+Warranty allocation,Other,1,0.18,0.18,1%,12-mo warranty rate,
+Other,Other,1,1.55,1.55,12%,Misc,
+,,,,15.00,100%,,
+,,,Target after VAVE,12.75,15% reduction,,
+,,,Required saving per unit,2.25,,,

@@ -1,0 +1,61 @@
+# Build and deploy the Design Review Kit site to GitHub Pages.
+#
+# How to enable:
+#   1. Push this repo to GitHub.
+#   2. In the repo: Settings → Pages.
+#   3. Under "Build and deployment", set Source to "GitHub Actions".
+#   4. Push to main; this workflow will build with Python and publish.
+#
+# Alternative without Actions:
+#   Set Pages source to "Deploy from a branch" → main / /docs.
+#   The committed docs/ folder is already a valid static site.
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build site
+        run: python build.py
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

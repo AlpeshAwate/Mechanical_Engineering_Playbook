@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>L1 · Assignments · Design Review Kit</title>
+<meta name="description" content="Shaft+bearing, sheet-metal, welded frame, DFM redesign.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">ROADMAP</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html" class="active"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Roadmap</span><span class="sep">/</span><span>L1 · Assignments</span></nav>
+    <article>
+      <h1 id="level-1-junior-designer-assignment-briefs">Level 1 — Junior Designer — Assignment Briefs</h1>
+<blockquote><p>Every L1 assignment runs through the <strong>full 7-step Design Review loop</strong> with a real checker.</p></blockquote>
+<hr>
+<h2 id="a11-pulley-shaft-bearing-sub-assembly">A1.1 — Pulley + Shaft + Bearing Sub-assembly <a class="anchor" href="#a11-pulley-shaft-bearing-sub-assembly" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 20–30 hours <strong>Difficulty:</strong> ★★★☆☆</p>
+<h3 id="brief">Brief <a class="anchor" href="#brief" aria-label="Link to section">#</a></h3>
+<p>Design a shaft sub-assembly subjected to:</p>
+<ul><li>Radial load <strong>5 kN</strong> on the pulley</li><li>Rotation <strong>1500 rpm</strong></li><li>Service life <strong>10,000 hours</strong></li><li>Shaft material: AISI 4140 (or your stocked equivalent)</li><li>Two ball bearings supporting the shaft</li><li>V-belt pulley (SPA section, PCD 200 mm) mounted with a key</li></ul>
+<h3 id="learning-goals">Learning goals <a class="anchor" href="#learning-goals" aria-label="Link to section">#</a></h3>
+<ul><li>Shaft sizing per Shigley Ch. 7 (bending + torsion + fatigue)</li><li>Bearing selection from SKF/NSK catalogue (L10 life)</li><li>Fits: shaft-bearing (k6), housing-bearing (H7), key (P9/h9)</li><li>Surface finish callouts per function (Ra 0.8 under bearings, Ra 3.2 elsewhere)</li><li>Mathcad calculation sheet (living document, units-checked)</li></ul>
+<h3 id="required-reading">Required reading <a class="anchor" href="#required-reading" aria-label="Link to section">#</a></h3>
+<ul><li>Shigley Ch. 7 (Shafts)</li><li>Shigley Ch. 11 (Bearings) + SKF General Catalogue</li><li>Machinery&#x27;s Handbook — Keys section</li><li>ISO 286 (Limits and Fits)</li></ul>
+<h3 id="deliverables">Deliverables <a class="anchor" href="#deliverables" aria-label="Link to section">#</a></h3>
+<ul><li>Shaft, pulley, housing(s), key, bearings (use library/standard parts), retaining rings</li><li>Assembly with exploded view</li><li>Drawings: each non-standard part + assembly with BOM</li><li><strong>Mathcad calc sheet</strong> showing: shaft diameter check, bearing L10 life, key shear stress</li><li>Standard SOP package (transmittal, self-check, comment log, sign-off)</li></ul>
+<h3 id="acceptance-criteria">Acceptance criteria <a class="anchor" href="#acceptance-criteria" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Calculations show factor of safety ≥ 2.0 on shaft</li><li>Bearing L10 ≥ required 10,000 hr</li><li>Fits noted on drawing per ISO 286 (e.g., ⌀30 k6, housing bore ⌀62 H7)</li><li>Surface finish symbols on bearing seats and key slot</li><li>BOM mass roll-up matches model mass within 1%</li><li>Passes Checker review with ≤ 5 Cat-B comments, 0 Cat-A</li></ul>
+<hr>
+<h2 id="a12-sheet-metal-enclosure-for-an-electronic-box">A1.2 — Sheet-metal Enclosure for an Electronic Box <a class="anchor" href="#a12-sheet-metal-enclosure-for-an-electronic-box" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 15–20 hours <strong>Difficulty:</strong> ★★★☆☆</p>
+<h3 id="brief-1">Brief <a class="anchor" href="#brief-1" aria-label="Link to section">#</a></h3>
+<p>Design a sheet-metal enclosure for a PCB measuring 200 × 150 × 80 mm (clearance 10 mm all sides).</p>
+<ul><li>Material: 1.5 mm cold-rolled steel, zinc-plated finish</li><li>Hinged removable lid</li><li>Cable cut-outs: 1× 16 mm dia, 1× 25×10 mm rectangle</li><li>M3 PEM nuts for PCB mounting (4 off, on standoffs)</li><li>Vent louvres for cooling</li><li>Mounting feet at corners (4 off)</li></ul>
+<h3 id="learning-goals-1">Learning goals <a class="anchor" href="#learning-goals-1" aria-label="Link to section">#</a></h3>
+<ul><li>Sheet-metal CAD (flange, bend, hem, sheet-metal cuts)</li><li>K-factor / bend allowance</li><li>Flat pattern generation</li><li>DFM for sheet metal (bend radii ≥ material thickness, relief notches, hole-to-bend distances)</li><li>DXF export ready for laser/punch</li></ul>
+<h3 id="required-reading-1">Required reading <a class="anchor" href="#required-reading-1" aria-label="Link to section">#</a></h3>
+<ul><li>Your sheet-metal CAD tutorial chapter</li><li>Bralla — Design for Manufacturability (sheet-metal section)</li><li>A laser-cutting / punching service&#x27;s design guidelines (e.g., Protolabs, Xometry — they&#x27;re free and excellent)</li></ul>
+<h3 id="deliverables-1">Deliverables <a class="anchor" href="#deliverables-1" aria-label="Link to section">#</a></h3>
+<ul><li>Each sheet-metal part as .prt</li><li>Flat patterns</li><li>Assembly with PCB mock-up (a simple rectangular block stands in)</li><li>Drawing of each part with <strong>flat pattern AND folded view</strong> with bend lines + bend table</li><li>DXF export of flat pattern</li><li>Standard SOP package</li></ul>
+<h3 id="acceptance-criteria-1">Acceptance criteria <a class="anchor" href="#acceptance-criteria-1" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Bend radii ≥ material thickness (1.5 mm)</li><li>Bend reliefs at all corners</li><li>Hole-to-bend distance ≥ 2.5× material thickness</li><li>K-factor specified on drawing</li><li>Flat pattern fits standard sheet size (note size on drawing)</li><li>No interference between lid and body when closed</li><li>DXF opens cleanly in a DXF viewer with bend lines visible</li></ul>
+<hr>
+<h2 id="a13-welded-frame-stand">A1.3 — Welded Frame / Stand <a class="anchor" href="#a13-welded-frame-stand" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 15–20 hours <strong>Difficulty:</strong> ★★★☆☆</p>
+<h3 id="brief-2">Brief <a class="anchor" href="#brief-2" aria-label="Link to section">#</a></h3>
+<p>Design a welded steel frame for one of:</p>
+<ul><li>A small workshop trolley (load 100 kg, 4 castors)</li><li>An equipment skid (mounts a 50 kg piece of equipment)</li><li>A jig stand (holds a part for inspection)</li></ul>
+<p>Use standard structural sections (RHS, SHS, angle, channel). Steel grade S275 or A36.</p>
+<h3 id="learning-goals-2">Learning goals <a class="anchor" href="#learning-goals-2" aria-label="Link to section">#</a></h3>
+<ul><li>CAD weldments (frame from profiles, structural members)</li><li>Weld symbols (AWS A2.4 or ISO 2553) — fillet welds with size, length, type</li><li>Cut list generation</li><li>Frame design fundamentals (triangulation, gussets)</li><li>GA (General Arrangement) drawing conventions</li></ul>
+<h3 id="required-reading-2">Required reading <a class="anchor" href="#required-reading-2" aria-label="Link to section">#</a></h3>
+<ul><li>AWS A2.4 (welding symbols) — free quick-reference cards online</li><li>Shigley — Chapter on welded joints</li><li>Your CAD weldments tutorial</li></ul>
+<h3 id="deliverables-2">Deliverables <a class="anchor" href="#deliverables-2" aria-label="Link to section">#</a></h3>
+<ul><li>Weldment model (single .prt or .asm depending on CAD)</li><li>Cut list (auto-generated, cleaned up)</li><li>GA drawing</li><li>Detail drawings for any plate parts (gussets, base plates)</li><li>Welding drawing (separate sheet) with all weld symbols</li><li>Standard SOP package</li></ul>
+<h3 id="acceptance-criteria-2">Acceptance criteria <a class="anchor" href="#acceptance-criteria-2" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Standard sections used (no custom extrusions)</li><li>Weld symbols specify: process (e.g., FCAW), size (e.g., 5 mm fillet), length, all-around/field as appropriate</li><li>Cut list matches model</li><li>Frame has lifting points or jacking provisions</li><li>Stability sanity-check (CoG inside support base)</li><li>Hand calc for one critical member shows σ ≤ allowable</li></ul>
+<hr>
+<h2 id="a14-dfm-improvement-of-an-existing-part">A1.4 — DFM Improvement of an Existing Part <a class="anchor" href="#a14-dfm-improvement-of-an-existing-part" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 8–12 hours <strong>Difficulty:</strong> ★★★☆☆</p>
+<h3 id="brief-3">Brief <a class="anchor" href="#brief-3" aria-label="Link to section">#</a></h3>
+<p>Take <strong>any part from your A0 or A1 assignments</strong> (or one supplied). Identify and implement <strong>5 DFM improvements</strong>. Document the before/after with cost-impact reasoning.</p>
+<h3 id="possible-improvements">Possible improvements <a class="anchor" href="#possible-improvements" aria-label="Link to section">#</a></h3>
+<ul><li>Consolidate adjacent features (combine two pockets into one)</li><li>Replace machined feature with stock standard (e.g., turned shoulder → snap ring)</li><li>Round all internal corners ≥ 1× tool radius</li><li>Replace special fastener with standard</li><li>Increase tolerance where function allows (look for tolerance creep)</li><li>Combine multiple parts into one (if it can be done without function loss)</li><li>Change material to lower-cost grade where strength allows</li><li>Add draft for castings; relieve sharp transitions</li></ul>
+<h3 id="learning-goals-3">Learning goals <a class="anchor" href="#learning-goals-3" aria-label="Link to section">#</a></h3>
+<ul><li>DFM mindset (cost-driven design)</li><li>Engineering trade-offs (function vs cost vs weight)</li><li>Communicating design decisions in writing</li><li>Should-cost thinking</li></ul>
+<h3 id="required-reading-3">Required reading <a class="anchor" href="#required-reading-3" aria-label="Link to section">#</a></h3>
+<ul><li>David Anderson — Design for Manufacturability (entire book is essentially this assignment)</li><li>Bralla — DFM for Mechanical Engineers (relevant process chapter)</li></ul>
+<h3 id="deliverables-3">Deliverables <a class="anchor" href="#deliverables-3" aria-label="Link to section">#</a></h3>
+<ul><li>Before/after models and drawings (clearly labelled)</li><li>DFM improvement table (5 rows): description, before cost driver, change, expected impact</li><li>1-page rationale with order-of-magnitude cost estimate</li><li>Standard SOP package</li></ul>
+<h3 id="acceptance-criteria-3">Acceptance criteria <a class="anchor" href="#acceptance-criteria-3" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>5 substantive improvements (not just cosmetic)</li><li>Each improvement justified with manufacturing reasoning</li><li>Cost-impact estimate at least directionally correct (e.g., &quot;saves ~30% by eliminating 2 operations&quot;)</li><li>Function not compromised (FEA or hand-calc to back this up if mass reduction)</li></ul>
+<hr>
+<h2 id="l1-capstone-30-minute-portfolio-review-technical-interview">L1 Capstone — 30-minute portfolio review + technical interview <a class="anchor" href="#l1-capstone-30-minute-portfolio-review-technical-interview" aria-label="Link to section">#</a></h2>
+<p>After all four assignments:</p>
+<ul><li>Present your portfolio (15 min)</li><li>Mentor asks <strong>one technical question per assignment</strong> (e.g., &quot;Why H7 fit on this bore?&quot; / &quot;What&#x27;s the bend allowance you used?&quot;)</li><li>Walk through one Comment Log and explain how you addressed comments</li><li>Demonstrate sheet-metal CAD live (5 min)</li></ul>
+<p><strong>Pass criteria</strong> = answer 80% of questions correctly + clean portfolio + clean review record across 4 packages.</p>
+<p><strong>On pass: you&#x27;re a Designer (L2).</strong></p>
+<p>Update resume to L1 milestone wording. Update LinkedIn. Start the GD&amp;T deep dive (Cogorno) — you&#x27;ll need it for L2.</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../roadmap/l0-assignments.html"><span class="pag-label">Previous</span><span class="pag-title">L0 · Assignments</span></a>
+<a class="next" href="../roadmap/l2-assignments.html"><span class="pag-label">Next</span><span class="pag-title">L2 · Assignments</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#a11-pulley-shaft-bearing-sub-assembly">A1.1 — Pulley + Shaft + Bearing Sub-assembly</a></li>
+<li class="toc-h3"><a href="#brief">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-reading">Required reading</a></li>
+<li class="toc-h3"><a href="#deliverables">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a12-sheet-metal-enclosure-for-an-electronic-box">A1.2 — Sheet-metal Enclosure for an Electronic Box</a></li>
+<li class="toc-h3"><a href="#brief-1">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals-1">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-reading-1">Required reading</a></li>
+<li class="toc-h3"><a href="#deliverables-1">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-1">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a13-welded-frame-stand">A1.3 — Welded Frame / Stand</a></li>
+<li class="toc-h3"><a href="#brief-2">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals-2">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-reading-2">Required reading</a></li>
+<li class="toc-h3"><a href="#deliverables-2">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-2">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a14-dfm-improvement-of-an-existing-part">A1.4 — DFM Improvement of an Existing Part</a></li>
+<li class="toc-h3"><a href="#brief-3">Brief</a></li>
+<li class="toc-h3"><a href="#possible-improvements">Possible improvements</a></li>
+<li class="toc-h3"><a href="#learning-goals-3">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-reading-3">Required reading</a></li>
+<li class="toc-h3"><a href="#deliverables-3">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-3">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#l1-capstone-30-minute-portfolio-review-technical-interview">L1 Capstone — 30-minute portfolio review + technical interview</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

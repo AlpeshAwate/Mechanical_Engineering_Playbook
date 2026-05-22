@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" role="img" aria-label="VAVE 6 phase job plan with implementation and audit wrap">
+  <defs>
+    <marker id="ah-vave" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/>
+    </marker>
+    <style>
+      .num  { font: 600 11px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.08em; fill:#0a0a0a; }
+      .lbl  { font: 500 13px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.04em; fill:#6b6b6b; }
+      .box  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .line { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+      .wrap { stroke:#0a0a0a; stroke-width:1.25; fill:none; stroke-dasharray:4 4; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">SAVE JOB PLAN · 6 PHASES · IMPLEMENTATION &amp; AUDIT WRAP THE CYCLE</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Top row 1 → 2 → 3 -->
+  <rect class="box" x="40"  y="80" width="200" height="74"/>
+  <text class="num" x="52" y="103">PHASE 01</text>
+  <text class="lbl" x="52" y="124">Information</text>
+  <text class="meta" x="52" y="142">Scope · baseline cost</text>
+
+  <line class="line" x1="240" y1="117" x2="280" y2="117" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="280" y="80" width="200" height="74"/>
+  <text class="num" x="292" y="103">PHASE 02</text>
+  <text class="lbl" x="292" y="124">Function Analysis</text>
+  <text class="meta" x="292" y="142">Verb-noun · FAST · cost</text>
+
+  <line class="line" x1="480" y1="117" x2="520" y2="117" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="520" y="80" width="200" height="74"/>
+  <text class="num" x="532" y="103">PHASE 03</text>
+  <text class="lbl" x="532" y="124">Creative</text>
+  <text class="meta" x="532" y="142">30–100 ideas · no judgment</text>
+
+  <!-- Down arrow from 3 to 4 -->
+  <path class="line" d="M 620 154 L 620 200" marker-end="url(#ah-vave)"/>
+
+  <!-- Bottom row 6 ← 5 ← 4 -->
+  <rect class="box" x="520" y="206" width="200" height="74"/>
+  <text class="num" x="532" y="229">PHASE 04</text>
+  <text class="lbl" x="532" y="250">Evaluation</text>
+  <text class="meta" x="532" y="268">Score · shortlist · kill log</text>
+
+  <line class="line" x1="520" y1="243" x2="480" y2="243" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="280" y="206" width="200" height="74"/>
+  <text class="num" x="292" y="229">PHASE 05</text>
+  <text class="lbl" x="292" y="250">Development</text>
+  <text class="meta" x="292" y="268">Engineer · should-cost · risk</text>
+
+  <line class="line" x1="280" y1="243" x2="240" y2="243" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="40"  y="206" width="200" height="74"/>
+  <text class="num" x="52" y="229">PHASE 06</text>
+  <text class="lbl" x="52" y="250">Presentation</text>
+  <text class="meta" x="52" y="268">Decision · ECN · sign-off</text>
+
+  <!-- Wrap-around: implementation & audit -->
+  <path class="wrap" d="M 140 280 C 140 330, 760 330, 760 290"/>
+  <text class="meta" x="280" y="324">IMPLEMENTATION → +90-DAY AUDIT → +12-MONTH AUDIT</text>
+
+  <!-- left tick mark indicating restart -->
+  <path class="line" d="M 140 280 L 140 295 L 95 295 L 95 117" stroke-dasharray="2 3" stroke-width="1"/>
+</svg>

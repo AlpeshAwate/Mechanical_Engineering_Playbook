@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>FAST Diagram · Design Review Kit</title>
+<meta name="description" content="Function Analysis System Technique — how to build the diagram.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">VAVE</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html" class="active"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>VAVE</span><span class="sep">/</span><span>FAST Diagram</span></nav>
+    <article>
+      <h1 id="fast-diagram-template-function-analysis-system-technique">FAST Diagram Template (Function Analysis System Technique)</h1>
+<blockquote><p>A FAST diagram organises functions logically: <strong>HOW</strong> moves you left → right; <strong>WHY</strong> moves you right → left. Built originally by Charles Bytheway (1965), still the gold standard for VAVE function analysis.</p></blockquote>
+<hr>
+<h2 id="how-to-build-a-fast-diagram">How to build a FAST diagram <a class="anchor" href="#how-to-build-a-fast-diagram" aria-label="Link to section">#</a></h2>
+<ol><li>List all functions from the Function-Cost Matrix.</li><li>Identify the <strong>task function</strong> (the highest-level user-perceived purpose). This goes at the <strong>far right</strong>.</li><li>Identify the <strong>basic function</strong> (the engineering essence of what the product does). Goes just left of the task.</li><li>For each function, ask <strong>&quot;HOW is this accomplished?&quot;</strong> — the answer goes one column to the left.</li><li>For each function, ask <strong>&quot;WHY do we do this?&quot;</strong> — the answer should be the function one column to the right.</li><li>The far-left functions are the <strong>lowest-level enabling functions</strong> (often individual parts / features).</li><li>Add <strong>all-the-time</strong> functions above the main line (constraints that must always be true: &quot;Withstand temperature&quot;, &quot;Resist corrosion&quot;).</li><li>Add <strong>one-time</strong> functions below (occur only during specific events: &quot;Allow assembly&quot;, &quot;Permit service&quot;).</li></ol>
+<hr>
+<h2 id="template-structure">Template structure <a class="anchor" href="#template-structure" aria-label="Link to section">#</a></h2>
+<pre><code>   HOW ←—————————————————————————————————————————— WHY
+
+
+   [Lowest-level     [Lower function]    [Basic function]    [Task function]
+    feature/part]    
+
+   e.g.              e.g.                e.g.                e.g.
+   Provide bore  →   Locate shaft    →   Transmit torque →   Drive output
+
+
+                       (above the line: all-the-time functions)
+                       — Withstand temperature 80-200°C
+                       — Resist outdoor corrosion
+                       — Support own weight
+
+                       (below the line: one-time functions)
+                       — Permit factory assembly
+                       — Allow service replacement</code></pre>
+<hr>
+<h2 id="worked-text-example-bracket-sub-assembly">Worked text example — Bracket sub-assembly <a class="anchor" href="#worked-text-example-bracket-sub-assembly" aria-label="Link to section">#</a></h2>
+<p><strong>Task function (far right):</strong> <em>Mount equipment to chassis</em> <strong>Basic function:</strong> <em>Locate shaft &amp; transmit load</em></p>
+<div class="table-wrap"><table><thead><tr><th>Column 1 (lowest)</th><th>Column 2</th><th>Column 3 (basic)</th><th>Column 4 (task)</th></tr></thead><tbody><tr><td>Provide planar contact face</td><td>Resist movement</td><td>Locate shaft</td><td>Mount equipment to chassis</td></tr><tr><td>Provide bore Ø20H7</td><td>Constrain shaft radially</td><td>Transmit load</td><td></td></tr><tr><td>Provide 4× clearance holes</td><td>Fasten to chassis</td><td></td><td></td></tr><tr><td>Provide dowel hole</td><td>Locate bracket precisely</td><td></td><td></td></tr><tr><td>Apply powder coat</td><td>Resist corrosion (all-the-time)</td><td></td><td></td></tr><tr><td>Provide nameplate boss</td><td>Identify product (aesthetic)</td><td></td><td></td></tr></tbody></table></div>
+<p><strong>Reading the diagram:</strong></p>
+<ul><li>HOW do we mount equipment to chassis? → By locating shaft &amp; transmitting load.</li><li>HOW do we locate the shaft? → By constraining it radially (via the bore).</li><li>HOW do we constrain it radially? → By providing a Ø20H7 bore.</li><li>WHY do we provide a Ø20H7 bore? → To constrain the shaft → to locate it → to transmit load → to mount equipment.</li></ul>
+<p><strong>Spotting VAVE targets:</strong></p>
+<ul><li><em>Provide nameplate boss</em> → WHY? → To identify product → which is aesthetic, not basic → and customer doesn&#x27;t see it. <strong>HIGH VAVE PRIORITY (eliminate).</strong></li><li><em>Apply powder coat</em> → WHY? → To resist corrosion → which is required (all-the-time). But HOW could it be done differently? <strong>MEDIUM PRIORITY (alternative finishes).</strong></li><li><em>Provide Ø20H7 bore</em> → WHY? → All the way to &quot;mount equipment&quot; — fully justified at every step. <strong>LOW PRIORITY.</strong></li></ul>
+<hr>
+<h2 id="build-your-fast-diagram">Build your FAST diagram <a class="anchor" href="#build-your-fast-diagram" aria-label="Link to section">#</a></h2>
+<p>Use Miro / Mural / Lucidchart / paper-on-wall. <strong>Don&#x27;t try to do it in a list</strong> — the visual layout is the whole point.</p>
+<p>For each function, mark it with:</p>
+<ul><li>Cost (from Function-Cost Matrix)</li><li>Customer-Value score (1–5)</li></ul>
+<p><strong>VAVE target = high cost + low value + can be re-engineered without breaking the basic function chain.</strong></p>
+<hr>
+<h2 id="tips">Tips <a class="anchor" href="#tips" aria-label="Link to section">#</a></h2>
+<ul><li>Resist the urge to write &quot;Be strong&quot; or &quot;Look nice&quot; — re-state as verb-measurable-noun (&quot;Withstand 500 N&quot;, &quot;Match brand standard&quot;).</li><li>The chain must be testable: every WHY answer must be a real function to its right.</li><li>If you can&#x27;t connect a function back to the basic/task functions through HOW/WHY, it&#x27;s likely <strong>unnecessary</strong> — VAVE target.</li><li>The most powerful VAVE moves usually emerge from looking at <strong>aesthetic</strong> and <strong>secondary</strong> functions, not the basic function chain.</li></ul>
+<hr>
+<p><strong>Save the final diagram as PDF/PNG in the workshop folder and reference it from the VAVE Report.</strong></p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../vave/scope-charter.html"><span class="pag-label">Previous</span><span class="pag-title">Scope Charter</span></a>
+<a class="next" href="../vave/proposal-sheet.html"><span class="pag-label">Next</span><span class="pag-title">VAVE Proposal Sheet</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#how-to-build-a-fast-diagram">How to build a FAST diagram</a></li>
+<li class="toc-h2"><a href="#template-structure">Template structure</a></li>
+<li class="toc-h2"><a href="#worked-text-example-bracket-sub-assembly">Worked text example — Bracket sub-assembly</a></li>
+<li class="toc-h2"><a href="#build-your-fast-diagram">Build your FAST diagram</a></li>
+<li class="toc-h2"><a href="#tips">Tips</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

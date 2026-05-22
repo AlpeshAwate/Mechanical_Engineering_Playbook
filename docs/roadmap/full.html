@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Full Roadmap L0 → L5 · Design Review Kit</title>
+<meta name="description" content="The full journey — skills, books, tools, graduation tests, resume milestones.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">ROADMAP</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html" class="active"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Roadmap</span><span class="sep">/</span><span>Full Roadmap L0 → L5</span></nav>
+    <article>
+      <h1 id="mechanical-design-mastery-roadmap">Mechanical Design Mastery Roadmap</h1>
+<h2 id="from-college-beginner-senior-mechanical-designer-who-can-solve-any-problem">From College Beginner → Senior Mechanical Designer who can solve ANY problem <a class="anchor" href="#from-college-beginner-senior-mechanical-designer-who-can-solve-any-problem" aria-label="Link to section">#</a></h2>
+<p><strong>Learn-by-doing. Real projects. Real deliverables. Real portfolio. Real career.</strong></p>
+<hr>
+<h2 id="the-philosophy">The philosophy <a class="anchor" href="#the-philosophy" aria-label="Link to section">#</a></h2>
+<blockquote><p><em>&quot;You don&#x27;t learn engineering by reading about it. You learn engineering by doing assignments that force you to use the tools, follow the process, and consult the books — and then defending your work in front of a reviewer.&quot;</em></p></blockquote>
+<p>This roadmap is a <strong>6-level (≈4–5 year)</strong> journey. Every level has:</p>
+<ol><li><strong>Skills to acquire</strong> (specific competencies)</li><li><strong>Tools to use</strong> (from the Tools guide)</li><li><strong>Books to read</strong> (from the Reading List)</li><li><strong>Process to follow</strong> (from the SOP / GD&amp;T / MBD guides)</li><li><strong>2–4 assignments</strong> (real deliverables that build the portfolio)</li><li><strong>Graduation test</strong> (objective criteria to advance)</li><li><strong>Resume milestone</strong> (what to add)</li></ol>
+<p><strong>The non-negotiable rule:</strong> <em>every assignment is delivered using the actual Design Review SOP from this kit — Designer Self-Check, Checker, Comment Log, Review Meeting, Sign-off, Master Register.</em> That&#x27;s how the process becomes muscle memory.</p>
+<hr>
+<h2 id="the-6-levels-at-a-glance">The 6 Levels at a glance <a class="anchor" href="#the-6-levels-at-a-glance" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Level</th><th>Title</th><th>Duration</th><th>Outcome</th></tr></thead><tbody><tr><td><strong>L0</strong></td><td>CAD Apprentice</td><td>3–6 months</td><td>Can model and detail a part to a basic drawing</td></tr><tr><td><strong>L1</strong></td><td>Junior Designer</td><td>6–12 months</td><td>Can detail an assembly, follow drawing standards, run a self-check</td></tr><tr><td><strong>L2</strong></td><td>Designer</td><td>1–2 years</td><td>Can own a sub-system, apply GD&amp;T, run tolerance stack-ups, present at IFR</td></tr><tr><td><strong>L3</strong></td><td>Senior Designer</td><td>2–3 years</td><td>Can own a product, lead reviews, mentor, simulate, design for X</td></tr><tr><td><strong>L4</strong></td><td>Lead Designer</td><td>3–4 years</td><td>Owns architecture, runs the design review process, drives standards</td></tr><tr><td><strong>L5</strong></td><td>Principal / Sr. Mech Designer</td><td>4–5+ years</td><td>Industry-recognised; defines roadmaps; mentors leads; solves the unsolvable</td></tr></tbody></table></div>
+<p>Time ranges are typical — talent and intensity vary. The <strong>gates between levels are objective</strong>, not time-based.</p>
+<hr>
+<h1 id="level-0-cad-apprentice">LEVEL 0 — CAD Apprentice</h1>
+<p><em>&quot;I can model a part and produce a basic drawing.&quot;</em></p>
+<p><strong>Duration:</strong> 3–6 months (parallel with last year of college, or first 6 months on the job)</p>
+<h2 id="what-youll-know-how-to-do">What you&#x27;ll know how to do <a class="anchor" href="#what-youll-know-how-to-do" aria-label="Link to section">#</a></h2>
+<ul><li>Navigate Creo/SolidWorks confidently — sketch, extrude, revolve, sweep, loft, fillet, chamfer, mirror, pattern.</li><li>Build a clean part with full feature definition, named features, parameters.</li><li>Generate a basic drawing: 3 views + iso, dimensions, title block.</li><li>Read engineering drawings (views, sections, dims, basic tolerances).</li><li>Understand basic units, scales, line types, projection (1st vs 3rd angle).</li><li>Use PDM at the basic level: check-in, check-out, revisions.</li></ul>
+<h2 id="tools-to-learn-from-the-tools-guide-1-2-3">Tools to learn (from the Tools guide §1, §2, §3) <a class="anchor" href="#tools-to-learn-from-the-tools-guide-1-2-3" aria-label="Link to section">#</a></h2>
+<ul><li><strong>Primary CAD:</strong> Creo Parametric (or whichever your team uses)</li><li><strong>PDM:</strong> Windchill / SolidWorks PDM (basic check-in/out)</li><li><strong>Viewer:</strong> Creo View / eDrawings</li><li><strong>Hardware:</strong> 3Dconnexion SpaceMouse from day 1 (yes, day 1 — it&#x27;s that important)</li><li><strong>Productivity:</strong> Snagit/ShareX (screenshots), Loom (record yourself explaining)</li></ul>
+<h2 id="books-to-read-from-the-reading-list">Books to read (from the Reading List) <a class="anchor" href="#books-to-read-from-the-reading-list" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Creo Parametric — A Comprehensive Guide</strong> (Sham Tickoo) — work through every tutorial</li><li><strong>Engineering Drawing and Design</strong> (Jensen/Helsel) — chapters 1–6 (basics)</li><li><strong>Machinery&#x27;s Handbook</strong> — <em>familiarise</em> with where to find threads, fits, materials (not read cover-to-cover)</li><li><strong>The Design of Everyday Things</strong> (Don Norman) — mindset</li></ol>
+<h2 id="process-to-follow-from-the-sop">Process to follow (from the SOP) <a class="anchor" href="#process-to-follow-from-the-sop" aria-label="Link to section">#</a></h2>
+<ul><li>For every assignment, even tiny ones, use:<ul><li><code>01_Designer_Self_Check.md</code> (full)</li><li><code>Transmittal.md</code> (simplified)</li></ul></li><li>Submit to a &quot;checker&quot; (your mentor / instructor / senior)</li><li>Receive comments in <code>Comment_Log.csv</code></li><li>Implement, sign off, register in <code>Master_Release_Register.csv</code></li></ul>
+<h2 id="assignments-the-portfolio-starts-now">Assignments (the portfolio starts NOW) <a class="anchor" href="#assignments-the-portfolio-starts-now" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>Rule:</strong> every assignment delivered as: native CAD + PDF drawing + STEP + 1-page write-up explaining design intent + completed Self-Check.</p></blockquote>
+<h3 id="a01-the-hex-bolt-nut">A0.1 — The Hex Bolt + Nut <a class="anchor" href="#a01-the-hex-bolt-nut" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Model an M10 × 1.5 hex bolt and matching nut to ISO 4014 / ISO 4032 dimensions. Drawing with 3 views, dims, thread callout, title block.</li><li><strong>Learning goals:</strong> Sketcher discipline, revolve, helix/cosmetic thread, drawing fundamentals, standard parts research.</li><li><strong>Reference:</strong> Machinery&#x27;s Handbook (Fastener section) + ISO 4014/4032.</li><li><strong>Deliverables:</strong> .prt, .drw, .pdf, .step, self-check, 1-page write-up.</li></ul>
+<h3 id="a02-a-coffee-mug-your-way">A0.2 — A Coffee Mug (your way) <a class="anchor" href="#a02-a-coffee-mug-your-way" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Design any coffee mug you&#x27;d actually use. Must hold ≥ 300 ml. Include exploded view and full drawing.</li><li><strong>Learning goals:</strong> Free-form modelling, sweep/loft, mass properties, ergonomic thinking.</li><li><strong>Twist:</strong> Calculate the mass empty and full of water. Present in title block.</li><li><strong>Deliverables:</strong> as above + render (KeyShot/Creo Render).</li></ul>
+<h3 id="a03-a-mechanism-4-bar-linkage">A0.3 — A Mechanism (4-bar linkage) <a class="anchor" href="#a03-a-mechanism-4-bar-linkage" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Model a 4-bar linkage that converts rotation to a defined output motion. Assemble; verify motion in Creo Mechanism (or motion study).</li><li><strong>Learning goals:</strong> Assembly mates/constraints, motion analysis, design intent.</li><li><strong>Deliverables:</strong> part files, .asm, drawing with parts list, video of motion (Loom or .mp4).</li></ul>
+<h3 id="a04-reverse-engineer-a-real-object">A0.4 — Reverse-Engineer a Real Object <a class="anchor" href="#a04-reverse-engineer-a-real-object" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Pick a physical object (stapler, hinge, faucet head). Disassemble, measure with calipers, model it. Drawing of every part + assembly.</li><li><strong>Learning goals:</strong> Translating physical to digital, measurement discipline, design tree organisation.</li><li><strong>Deliverables:</strong> full package + photos of the original + measurement notes.</li></ul>
+<h2 id="graduation-test-l0-l1">Graduation test (L0 → L1) <a class="anchor" href="#graduation-test-l0-l1" aria-label="Link to section">#</a></h2>
+<p>You can advance when:</p>
+<ul class="task-list"><li>You complete all 4 assignments with checker sign-off.</li><li>Your drawings pass the <strong>Designer Self-Check</strong> with ≤ 3 Cat-B comments.</li><li>You can name and demonstrate 10 modelling operations from memory.</li><li>You can read a drawing you&#x27;ve never seen and explain every callout.</li><li>You&#x27;re using the SpaceMouse and PDM without thinking about it.</li></ul>
+<h2 id="resume-milestone">Resume milestone <a class="anchor" href="#resume-milestone" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>CAD Skills:</strong> Creo Parametric — proficient (parts, assemblies, drawings). Familiar with ISO/ASME drawing standards. Portfolio of 4 designed-and-detailed parts/assemblies. <em>[Link to portfolio]</em></p></blockquote>
+<hr>
+<h1 id="level-1-junior-designer">LEVEL 1 — Junior Designer</h1>
+<p><em>&quot;I can detail an assembly, apply standards, and run my own self-check.&quot;</em></p>
+<p><strong>Duration:</strong> 6–12 months</p>
+<h2 id="what-youll-know-how-to-do-1">What you&#x27;ll know how to do <a class="anchor" href="#what-youll-know-how-to-do-1" aria-label="Link to section">#</a></h2>
+<ul><li>Build multi-level assemblies (sub-assemblies, exploded views, BOMs).</li><li>Apply ± tolerances correctly per design intent.</li><li>Use limits &amp; fits (ISO 286 / ASME B4.2).</li><li>Apply surface finishes, weld symbols, thread callouts correctly.</li><li>Generate a BOM from the model; reconcile with assembly.</li><li>Understand and follow your company&#x27;s drafting standard.</li><li>Run the full Self-Check; respond to a Checker&#x27;s comments professionally.</li><li>Search standard part libraries (McMaster, Misumi, TraceParts).</li></ul>
+<h2 id="tools-added">Tools added <a class="anchor" href="#tools-added" aria-label="Link to section">#</a></h2>
+<ul><li><strong>Standard parts:</strong> McMaster-Carr, Misumi, TraceParts, GrabCAD</li><li><strong>Drawing markup:</strong> Bluebeam Revu or Adobe Acrobat</li><li><strong>Mathcad</strong> or <strong>Excel + units</strong> for basic calcs</li><li><strong>Sheet-metal module</strong> in your CAD</li></ul>
+<h2 id="books-to-read">Books to read <a class="anchor" href="#books-to-read" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Shigley&#x27;s Mechanical Engineering Design</strong> — chapters on shafts, fasteners, springs (apply to assignments)</li><li><strong>Cogorno — Geometric Dimensioning and Tolerancing</strong> — <em>first read</em> (you&#x27;ll re-read at L2)</li><li><strong>Design for Manufacturability</strong> (David Anderson) — chapters on tolerancing and standard parts</li><li><strong>Manual of Engineering Drawing</strong> (Simmons — BS 8888) OR <strong>Engineering Drawing Practices</strong> (ASME Y14.100 + Y14.5)</li></ol>
+<h2 id="process-to-follow">Process to follow <a class="anchor" href="#process-to-follow" aria-label="Link to section">#</a></h2>
+<ul><li>Every assignment goes through the <strong>full 7-step review loop</strong> (with a real checker — mentor or peer).</li><li>Use <strong>Comment Log</strong> for every review.</li><li>Practice writing 2-line <strong>MoMs</strong> even for small reviews.</li><li>Add an <strong>ECN</strong> for any post-release change to your own work.</li></ul>
+<h2 id="assignments">Assignments <a class="anchor" href="#assignments" aria-label="Link to section">#</a></h2>
+<h3 id="a11-design-a-pulley-shaft-bearing-sub-assembly">A1.1 — Design a Pulley + Shaft + Bearing Sub-assembly <a class="anchor" href="#a11-design-a-pulley-shaft-bearing-sub-assembly" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Given a 5 kN radial load and 1500 rpm, design a shaft with two bearings and a V-belt pulley. Select bearings from SKF/NSK catalogue. Detail every part.</li><li><strong>Learning goals:</strong> Shaft sizing (Shigley Ch. 7), bearing selection, fits (k6/H7/h6), surface finish callouts, full assembly drawing with BOM.</li><li><strong>Calculations:</strong> Mathcad sheet with shaft sizing, bearing life, key dimensions.</li><li><strong>Deliverables:</strong> parts + assembly + drawings + BOM + Mathcad calc sheet + write-up.</li></ul>
+<h3 id="a12-sheet-metal-enclosure-for-an-electronic-box">A1.2 — Sheet-metal Enclosure for an Electronic Box <a class="anchor" href="#a12-sheet-metal-enclosure-for-an-electronic-box" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Design a sheet-metal enclosure (1.5 mm steel) for a 200×150×80 mm PCB. Hinged lid, cable cut-outs, M3 PEM nut fastening, ventilation.</li><li><strong>Learning goals:</strong> Sheet-metal CAD, K-factor, bend radii, flat pattern, DFM for sheet metal.</li><li><strong>Deliverables:</strong> parts + flat patterns + assembly + drawing showing flat pattern with bend lines + DXF export ready for laser/punch.</li></ul>
+<h3 id="a13-weldment-frame">A1.3 — Weldment / Frame <a class="anchor" href="#a13-weldment-frame" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Design a small welded steel frame (e.g., trolley, jig stand, equipment skid). Use standard structural sections.</li><li><strong>Learning goals:</strong> Weldments, weld symbols (AWS A2.4 / ISO 2553), cut list, frame design.</li><li><strong>Deliverables:</strong> weldment model + cut list + drawing with weld callouts + GA drawing.</li></ul>
+<h3 id="a14-improve-an-existing-part-dfm">A1.4 — Improve an Existing Part (DFM) <a class="anchor" href="#a14-improve-an-existing-part-dfm" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Pick a part from one of your earlier assignments. Apply 5 DFM improvements (consolidate features, reduce stock removal, standardise fasteners, etc.). Document before/after.</li><li><strong>Learning goals:</strong> DFM mindset, cost-awareness, design iteration.</li><li><strong>Deliverables:</strong> before/after models + drawings + 1-page DFM rationale + cost-impact estimate.</li></ul>
+<h2 id="graduation-test-l1-l2">Graduation test (L1 → L2) <a class="anchor" href="#graduation-test-l1-l2" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>4 assignments delivered through the full SOP.</li><li>Your drawings pass Checker review with ≤ 5 total Cat-B comments and 0 Cat-A.</li><li>You can correctly select &amp; apply: H7/h6 fits, surface finish 1.6 Ra, M-class threads, weld symbols for fillet/groove welds.</li><li>You can generate a clean BOM that reconciles with assembly mass within 1%.</li><li>You can explain WHY each tolerance on your drawing is what it is.</li></ul>
+<h2 id="resume-milestone-1">Resume milestone <a class="anchor" href="#resume-milestone-1" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>Mechanical Designer (Junior):</strong> Designed and detailed mechanical assemblies including [shaft+bearing assy], [sheet-metal enclosure], [welded frame]. Applied ISO/ASME drafting standards, ISO 286 fits, AWS welding symbols, DFM principles. Portfolio of N completed packages reviewed and released per a formal design-review SOP.</p></blockquote>
+<hr>
+<h1 id="level-2-designer">LEVEL 2 — Designer</h1>
+<p><em>&quot;I can own a sub-system. I apply GD&amp;T from function. I run stack-ups. I present at IFR.&quot;</em></p>
+<p><strong>Duration:</strong> 1–2 years</p>
+<h2 id="what-youll-know-how-to-do-2">What you&#x27;ll know how to do <a class="anchor" href="#what-youll-know-how-to-do-2" aria-label="Link to section">#</a></h2>
+<ul><li>Apply the <strong>10-step GD&amp;T process</strong> from function to FCF.</li><li>Run <strong>1D and 2D tolerance stack-ups</strong> (Excel + first taste of 3D).</li><li>Apply MBD (semantic PMI in Creo) per the <strong>MBD-in-Creo guide</strong>.</li><li>Run <strong>designer-level FEA</strong> (Creo Simulate / SolidWorks Sim / Ansys Discovery).</li><li>Own a sub-system end-to-end: requirements → concept → IFR → IFA → IFC.</li><li>Present your work at a design review and defend your decisions.</li><li>Mentor an L0/L1 informally.</li></ul>
+<h2 id="tools-added-1">Tools added <a class="anchor" href="#tools-added-1" aria-label="Link to section">#</a></h2>
+<ul><li><strong>MBD module</strong> (Creo MBD or SolidWorks MBD)</li><li><strong>ModelCHECK</strong> as part of your workflow</li><li><strong>Designer-level FEA:</strong> Creo Simulate / SW Simulation / Ansys Discovery</li><li><strong>Tolerance:</strong> Excel RSS template + introduction to CETOL/3DCS/TolAnalyst</li><li><strong>Python (basics)</strong> — for CAD automation scripts, data analysis</li><li><strong>Mathcad</strong> for living calculation reports</li></ul>
+<h2 id="books-to-read-1">Books to read <a class="anchor" href="#books-to-read-1" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Cogorno GD&amp;T</strong> — <em>re-read with rigour</em> + ASME Y14.5-2018 (cover-to-cover, slowly)</li><li><strong>Meadows — Tolerance Stack-Ups for Manufacturing</strong></li><li><strong>Ashby — Materials Selection in Mechanical Design</strong></li><li><strong>Roark&#x27;s Formulas</strong> — start using actively</li><li><strong>Practical Stress Analysis with Finite Elements</strong> (Mac Donald) — to support your FEA</li><li><strong>Bickford — Bolted Joints</strong> (start)</li></ol>
+<h2 id="process-to-follow-1">Process to follow <a class="anchor" href="#process-to-follow-1" aria-label="Link to section">#</a></h2>
+<ul><li>Now you&#x27;re the <strong>Originator</strong> for full packages.</li><li>Run formal IFR → IFA → IFC for at least 2 packages.</li><li>Use the <strong>GD&amp;T-specific checklist</strong> (<code>05_GDT_Specific_Check.md</code>).</li><li>Use the <strong>MBD release checklist</strong> (<code>06_MBD_Release_Check.md</code>) for at least 1 release.</li><li>Run a <strong>tolerance stack-up</strong> for every Cat-A KPC.</li><li>Capture decisions in a project-level <strong>Design Decision Log</strong> (from the Excellence guide).</li></ul>
+<h2 id="assignments-1">Assignments <a class="anchor" href="#assignments-1" aria-label="Link to section">#</a></h2>
+<h3 id="a21-bracket-to-chassis-full-gdt-worked-example">A2.1 — Bracket-to-Chassis: Full GD&amp;T Worked Example <a class="anchor" href="#a21-bracket-to-chassis-full-gdt-worked-example" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Mounting bracket carrying a Ø20 H7 bore at controlled position relative to a customer&#x27;s chassis hole pattern (true position ≤ 0.1 mm).</li><li><strong>Must include:</strong><ul><li>Functional requirements doc (1 page)</li><li>Tolerance stack-up (Excel: WC + RSS)</li><li>Datum cascade diagram</li><li>Drawing with full GD&amp;T per ASME Y14.5-2018</li><li>MBD release in Creo (semantic PMI, Combined States, 3D PDF + STEP AP242)</li><li>GD&amp;T Specific Check completed</li></ul></li><li><strong>Learning goals:</strong> End-to-end GD&amp;T process; MBD execution.</li></ul>
+<h3 id="a22-sub-assembly-with-fea">A2.2 — Sub-assembly with FEA <a class="anchor" href="#a22-sub-assembly-with-fea" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Design a load-bearing bracket or arm subject to defined loads. Run FEA. Iterate the design twice based on results.</li><li><strong>Must include:</strong> Loads/BCs documented, mesh convergence study, results report, design iteration log, final drawing.</li><li><strong>Learning goals:</strong> FEA workflow, design iteration based on data.</li></ul>
+<h3 id="a23-multi-part-assembly-with-dfa-scoring">A2.3 — Multi-part Assembly with DFA Scoring <a class="anchor" href="#a23-multi-part-assembly-with-dfa-scoring" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Design a small assembly (8–15 parts, e.g., a hand-operated clamp, a small gearbox housing). Apply Boothroyd-Dewhurst DFA analysis. Iterate to reduce part count.</li><li><strong>Must include:</strong> Initial DFA score, identified consolidations, final DFA score, before/after assembly drawings, cost-impact estimate.</li><li><strong>Learning goals:</strong> DFA discipline, design economics.</li></ul>
+<h3 id="a24-material-selection-study-ashby">A2.4 — Material Selection Study (Ashby) <a class="anchor" href="#a24-material-selection-study-ashby" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Take an existing part (yours or supplied). Define performance index, plot on Ashby chart, recommend alternative material with sustainability and cost trade-off.</li><li><strong>Must include:</strong> Ashby chart with candidates, performance index derivation, decision matrix, embedded carbon estimate (CES Selector / Granta / Makersite / Matmatch).</li><li><strong>Learning goals:</strong> Material selection rigour; introduce sustainability.</li></ul>
+<h3 id="a25-lead-a-design-review-capstone">A2.5 — Lead a Design Review (capstone) <a class="anchor" href="#a25-lead-a-design-review-capstone" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Take one of the above packages and <strong>chair the IFR meeting</strong>. Invite a peer (Checker), a senior (Mfg/Quality reviewer), and a mentor (Lead). Capture MoM. Disposition comments. Sign IFR gate.</li><li><strong>Learning goals:</strong> Running a review meeting (the soft skill that defines a designer).</li></ul>
+<h2 id="graduation-test-l2-l3">Graduation test (L2 → L3) <a class="anchor" href="#graduation-test-l2-l3" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>5 assignments delivered; capstone successfully chaired.</li><li>Your tolerance stack-ups close to the requirement on paper, before any drawing change.</li><li>You can answer all <strong>8 GD&amp;T questions</strong> for any Cat-A FCF on your drawings.</li><li>At least 1 MBD package released with semantic PMI, ModelCHECK pass, STEP AP242 verified.</li><li>FEA results documented with mesh convergence; assumptions stated.</li><li>You have personally been a Checker for at least 2 L0/L1 packages.</li></ul>
+<h2 id="resume-milestone-2">Resume milestone <a class="anchor" href="#resume-milestone-2" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>Mechanical Designer:</strong> Owned end-to-end design of [sub-system X] from requirements through IFC release per ASME Y14.5-2018 GD&amp;T. Performed tolerance stack-ups, FEA (Creo Simulate / Ansys), DFA reduction (15→9 parts, ~30% cost saving). Released MBD packages with semantic PMI (Creo MBD, STEP AP242, 3D PDF). Material selection per Ashby methodology. Chaired internal design reviews. Mentored junior designers. <em>[Portfolio link]</em></p></blockquote>
+<hr>
+<h1 id="level-3-senior-designer">LEVEL 3 — Senior Designer</h1>
+<p><em>&quot;I can own a product. I lead reviews. I mentor. I simulate. I design for X.&quot;</em></p>
+<p><strong>Duration:</strong> 2–3 years</p>
+<h2 id="what-youll-know-how-to-do-3">What you&#x27;ll know how to do <a class="anchor" href="#what-youll-know-how-to-do-3" aria-label="Link to section">#</a></h2>
+<ul><li>Own a <strong>complete product</strong> (not just a sub-system) from concept to mass-production.</li><li>Lead a multi-discipline design review (you&#x27;re the Design Lead in the SOP).</li><li>Run <strong>3D tolerance simulation</strong> (CETOL / 3DCS / VSA).</li><li>Conduct <strong>DFMEA</strong> sessions.</li><li>Apply DFx: DFM, DFA, DFR, DFI, DFS, DFE.</li><li>Run <strong>DoE</strong> / robust design experiments.</li><li>Should-cost a design (aPriori / DFMA).</li><li>Mentor formally (1–2 juniors).</li><li>Write a <strong>technical report</strong> that customers / regulators read.</li></ul>
+<h2 id="tools-added-2">Tools added <a class="anchor" href="#tools-added-2" aria-label="Link to section">#</a></h2>
+<ul><li><strong>3D tolerance simulation:</strong> Sigmetrix CETOL 6σ or 3DCS or Siemens VSA</li><li><strong>Advanced FEA:</strong> Ansys Mechanical / Abaqus (work with the analyst, learn to set up models)</li><li><strong>CAM awareness:</strong> Mastercam / NX CAM (you don&#x27;t program — you understand the constraints)</li><li><strong>Should-cost:</strong> aPriori / Boothroyd DFMA Concurrent Costing</li><li><strong>FMEA:</strong> APIS IQ-RM or Relyence</li><li><strong>Statistical:</strong> Minitab or JMP for DoE / SPC</li><li><strong>PLM:</strong> intermediate Windchill — change management, ECN routing</li></ul>
+<h2 id="books-to-read-2">Books to read <a class="anchor" href="#books-to-read-2" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Bickford — Bolted Joints</strong> (full)</li><li><strong>O&#x27;Connor — Practical Reliability Engineering</strong></li><li><strong>Carlson — Effective FMEAs</strong></li><li><strong>Liker &amp; Morgan — The Toyota Product Development System</strong></li><li><strong>Ulrich &amp; Eppinger — Product Design and Development</strong></li><li><strong>Drake — Dimensioning and Tolerancing Handbook</strong> (reference)</li><li><strong>Bathe — Finite Element Procedures</strong> (theoretical depth)</li></ol>
+<h2 id="process-to-follow-2">Process to follow <a class="anchor" href="#process-to-follow-2" aria-label="Link to section">#</a></h2>
+<ul><li>You are now the <strong>Design Lead</strong> for at least one product line.</li><li>You <strong>own the package</strong>: nominate reviewers, chair meetings, sign IFR gate, recommend IFA, recommend IFC to the Engineering Manager.</li><li>You <strong>run the comment log consolidation</strong> and disposition.</li><li>You drive <strong>lessons-learned</strong> at end of project and feed corporate knowledge base.</li></ul>
+<h2 id="assignments-2">Assignments <a class="anchor" href="#assignments-2" aria-label="Link to section">#</a></h2>
+<h3 id="a31-own-a-full-product-through-ifrifaifc">A3.1 — Own a Full Product Through IFR/IFA/IFC <a class="anchor" href="#a31-own-a-full-product-through-ifrifaifc" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Take a real product (or simulated brief: e.g., a portable winch, a robotic gripper, a battery pack housing). Own it from concept to IFC. Use the full SOP.</li><li><strong>Must include:</strong> Project plan, FRD, DFMEA, multiple design reviews, tolerance simulation (3D where possible), should-cost analysis, full MBD release.</li><li><strong>Duration:</strong> 3–6 months.</li></ul>
+<h3 id="a32-dfmea-workshop-you-facilitate">A3.2 — DFMEA Workshop (you facilitate) <a class="anchor" href="#a32-dfmea-workshop-you-facilitate" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Lead a DFMEA on one of your products. Invite cross-functional team (Mfg, Quality, Service, real or simulated). Capture FMEA in the standard template. Implement actions.</li><li><strong>Learning goals:</strong> Facilitation skills, risk thinking, structured failure-mode analysis.</li></ul>
+<h3 id="a33-robust-design-doe-study">A3.3 — Robust Design / DoE Study <a class="anchor" href="#a33-robust-design-doe-study" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Pick a parameter on one of your designs (e.g., a sealing force, an interference fit, a clearance). Design and run a Taguchi or factorial DoE (real or simulated) to find robust setpoints.</li><li><strong>Learning goals:</strong> Variation thinking; Taguchi/Montgomery.</li></ul>
+<h3 id="a34-cost-down-project">A3.4 — Cost-Down Project <a class="anchor" href="#a34-cost-down-project" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Take an existing product. Apply should-cost analysis. Identify top-5 cost drivers. Propose redesigns. Present business case.</li><li><strong>Learning goals:</strong> Engineering economics; influencing without authority.</li></ul>
+<h3 id="a35-technical-paper-whitepaper">A3.5 — Technical Paper / Whitepaper <a class="anchor" href="#a35-technical-paper-whitepaper" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Write a 4–8 page technical paper on a design challenge you solved. Suitable for: internal knowledge base, an IMechE/ASME conference, or a vendor blog.</li><li><strong>Learning goals:</strong> Technical writing. The senior-defining skill.</li></ul>
+<h3 id="a36-mentor-an-l1-through-4-assignments">A3.6 — Mentor an L1 through 4 assignments <a class="anchor" href="#a36-mentor-an-l1-through-4-assignments" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Formally mentor a junior. Sign their checker reviews. Hold weekly 1-on-1s. Help them graduate to L2.</li><li><strong>Learning goals:</strong> Leadership begins.</li></ul>
+<h2 id="graduation-test-l3-l4">Graduation test (L3 → L4) <a class="anchor" href="#graduation-test-l3-l4" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>You&#x27;ve owned at least one complete product from concept to IFC.</li><li>You&#x27;ve led at least 5 multi-discipline design reviews.</li><li>You&#x27;ve published one paper or internal whitepaper.</li><li>You&#x27;ve successfully mentored at least one engineer to a level promotion.</li><li>You can independently negotiate scope and timing with PM / customer.</li><li>You&#x27;re recognised by at least one cross-functional discipline (Mfg / Quality / Service) as their preferred designer to work with.</li></ul>
+<h2 id="resume-milestone-3">Resume milestone <a class="anchor" href="#resume-milestone-3" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>Senior Mechanical Designer:</strong> Owned end-to-end design of [product] from concept through mass production, leading multi-discipline reviews per [standard] SOP. Conducted 3D tolerance simulation (CETOL/3DCS), DFMEA, DoE-based robust optimisation, and should-cost analysis (aPriori) reducing BOM cost by X%. Authored technical paper <em>&quot;[title]&quot;</em> presented at [venue]. Mentored N junior designers to promotion. <em>[Portfolio + publications link]</em></p></blockquote>
+<hr>
+<h1 id="level-4-lead-designer">LEVEL 4 — Lead Designer</h1>
+<p><em>&quot;I own the architecture. I run the process. I drive the standards.&quot;</em></p>
+<p><strong>Duration:</strong> 3–4 years (cumulative ~6–9 years experience)</p>
+<h2 id="what-youll-know-how-to-do-4">What you&#x27;ll know how to do <a class="anchor" href="#what-youll-know-how-to-do-4" aria-label="Link to section">#</a></h2>
+<ul><li>Define <strong>product architecture</strong> (the decomposition into sub-systems, interfaces, ICDs).</li><li>Run <strong>set-based concurrent engineering</strong> (multiple options carried through IFR).</li><li>Author / evolve <strong>company standards</strong> (drafting, GD&amp;T, MBD, materials).</li><li>Run a <strong>portfolio of projects</strong> simultaneously through their gates.</li><li>Coach Senior Designers; build career ladders.</li><li>Engage <strong>customers/vendors</strong> as the technical authority.</li><li>Drive <strong>digital thread</strong> initiatives (CAD ↔ PLM ↔ ERP ↔ MES ↔ Field).</li><li>Run <strong>post-mortems/retros</strong> that change behaviour.</li></ul>
+<h2 id="tools-added-3">Tools added <a class="anchor" href="#tools-added-3" aria-label="Link to section">#</a></h2>
+<ul><li><strong>Requirements management:</strong> Jama / DOORS / Polarion</li><li><strong>Project portfolio:</strong> Jira, MS Project / Smartsheet</li><li><strong>Analytics:</strong> PowerBI / Tableau for engineering KPI dashboards</li><li><strong>AI/automation:</strong> scripted ModelCHECK rules, custom JLink/Python tools, AI design-check pilots</li><li><strong>3D tolerance simulation:</strong> owner-level</li><li><strong>Generative design:</strong> evaluate and pilot</li></ul>
+<h2 id="books-to-read-3">Books to read <a class="anchor" href="#books-to-read-3" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Pahl &amp; Beitz — Engineering Design</strong> (full)</li><li><strong>Allen Ward — Lean Product and Process Development</strong> (SBCE)</li><li><strong>Kossiakoff — Systems Engineering Principles and Practice</strong></li><li><strong>Bryan Fischer — Mastering Model-Based Definition</strong></li><li><strong>Stuart Pugh — Total Design</strong></li><li><strong>Genichi Taguchi — Robust Design</strong></li><li><strong>Camille Fournier — The Manager&#x27;s Path</strong> (even if you stay IC)</li></ol>
+<h2 id="process-to-follow-3">Process to follow <a class="anchor" href="#process-to-follow-3" aria-label="Link to section">#</a></h2>
+<ul><li>You <strong>own the SOP itself</strong> for your team. Improve it. Audit compliance.</li><li>You <strong>chair the cross-project Engineering Quality</strong> review.</li><li>You&#x27;re the <strong>deputy</strong> to the Engineering Manager on the IFC gate for non-strategic releases.</li><li>You <strong>govern</strong> the corporate part library, drafting standard, materials AML.</li></ul>
+<h2 id="assignments-3">Assignments <a class="anchor" href="#assignments-3" aria-label="Link to section">#</a></h2>
+<h3 id="a41-stand-up-the-design-decision-log-for-a-project-family">A4.1 — Stand Up the Design Decision Log for a Project Family <a class="anchor" href="#a41-stand-up-the-design-decision-log-for-a-project-family" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Implement Design Decision Log in Confluence/Notion across one product line. Backfill from past 2 projects. Train team.</li><li><strong>Outcome:</strong> Institutional memory now exists.</li></ul>
+<h3 id="a42-run-an-sbce-pilot">A4.2 — Run an SBCE Pilot <a class="anchor" href="#a42-run-an-sbce-pilot" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Pick a complex sub-system on a new project. Carry 2–3 design options through IFR. Use data to eliminate. Document outcome vs traditional approach.</li></ul>
+<h3 id="a43-improve-an-internal-standard">A4.3 — Improve an Internal Standard <a class="anchor" href="#a43-improve-an-internal-standard" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Pick a corporate standard (e.g., the drafting std, fastener torque table, MBD start part). Lead its annual review with discipline leads. Issue updated revision.</li></ul>
+<h3 id="a44-audit-improve-compliance-with-the-design-review-sop">A4.4 — Audit + Improve Compliance with the Design Review SOP <a class="anchor" href="#a44-audit-improve-compliance-with-the-design-review-sop" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Audit 5 recent IFC releases against the SOP checklists. Report gaps. Propose 3 changes. Champion adoption.</li></ul>
+<h3 id="a45-build-an-engineering-kpi-dashboard">A4.5 — Build an Engineering KPI Dashboard <a class="anchor" href="#a45-build-an-engineering-kpi-dashboard" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Define engineering KPIs (comment trends, cycle times, ECN counts, FAI pass rates). Build live PowerBI/Tableau dashboard. Present monthly to management.</li></ul>
+<h3 id="a46-customer-facing-technical-lead-role">A4.6 — Customer-Facing Technical Lead Role <a class="anchor" href="#a46-customer-facing-technical-lead-role" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Be the technical face to a customer on a meaningful project. Negotiate requirements. Defend design decisions. Manage scope.</li></ul>
+<h3 id="a47-develop-an-l2-l3-engineer">A4.7 — Develop an L2 → L3 Engineer <a class="anchor" href="#a47-develop-an-l2-l3-engineer" aria-label="Link to section">#</a></h3>
+<ul><li><strong>Brief:</strong> Formally develop a designer through a full year toward promotion. Define their development plan. Mentor weekly. Champion them at calibration.</li></ul>
+<h2 id="graduation-test-l4-l5">Graduation test (L4 → L5) <a class="anchor" href="#graduation-test-l4-l5" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>You&#x27;ve shipped multiple products to mass production through your processes.</li><li>At least one company standard has your name on it.</li><li>You&#x27;ve successfully developed at least one Senior Designer.</li><li>You&#x27;re consulted on engineering decisions outside your direct projects.</li><li>You can run a customer technical meeting without supervision and walk out with the right outcome.</li><li>You&#x27;ve contributed to (or are contributing to) an external standard, conference, or publication.</li></ul>
+<h2 id="resume-milestone-4">Resume milestone <a class="anchor" href="#resume-milestone-4" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>Lead Mechanical Designer:</strong> Lead engineering authority on [product family] (Rev. value $XXM). Owned architecture, interfaces, and design quality. Established [Design Decision Log / SBCE practice / KPI dashboard / company standard]. Mentored team of N designers; promoted Y to Senior level. Customer-facing technical lead on [marquee project]. Reduced design cycle time X%, drove BOM cost down Y%, improved first-pass FAI yield to Z%. Co-author of [standard / paper / patent]. <em>[Portfolio]</em></p></blockquote>
+<hr>
+<h1 id="level-5-principal-senior-mechanical-designer">LEVEL 5 — Principal / Senior Mechanical Designer</h1>
+<p><em>&quot;Industry-recognised. Defines the roadmap. Mentors leads. Solves the unsolvable.&quot;</em></p>
+<p><strong>Duration:</strong> 4–5+ years from start (cumulative typically 10+ years)</p>
+<h2 id="what-youll-know-how-to-do-5">What you&#x27;ll know how to do <a class="anchor" href="#what-youll-know-how-to-do-5" aria-label="Link to section">#</a></h2>
+<ul><li>Define <strong>multi-year engineering technology roadmaps</strong> (which CAD, which simulation tools, which AI bets, when MBD Stage 3, etc.).</li><li><strong>Solve any problem statement</strong> — by knowing how to decompose, who to involve, what to read, when to prototype, when to simulate.</li><li>Set <strong>R&amp;D direction</strong> and link it to business strategy.</li><li>Represent the company in <strong>standards bodies, conferences, customer/regulator boards</strong>.</li><li>Build the <strong>next generation</strong> of senior engineers — your legacy is the team you leave behind.</li></ul>
+<h2 id="tools-youve-moved-beyond-tools">Tools — you&#x27;ve moved beyond tools <a class="anchor" href="#tools-youve-moved-beyond-tools" aria-label="Link to section">#</a></h2>
+<p>At this level, tools are means to ends. You <strong>choose</strong> which tools the organisation should adopt, fund, sunset. You pilot frontier tech (AI, generative, AR/VR) and judge what crosses the chasm.</p>
+<h2 id="books-you-re-read-the-great-ones-and-read-across-disciplines">Books — you re-read the great ones and read across disciplines <a class="anchor" href="#books-you-re-read-the-great-ones-and-read-across-disciplines" aria-label="Link to section">#</a></h2>
+<ul><li><strong>Pahl &amp; Beitz</strong> (annually)</li><li><strong>Toyota Product Development System</strong> (re-read in light of current company)</li><li><strong>Skunk Works</strong> (Ben Rich) — for inspiration on what&#x27;s possible</li><li><strong>Engineering and the Mind&#x27;s Eye</strong> (Ferguson) — for reflection</li><li><strong>One non-engineering book a quarter</strong> — economics, biography, design, philosophy, history</li><li><strong>Standards drafts and committee papers</strong> — you&#x27;re shaping them now</li></ul>
+<h2 id="process-you-are-the-process">Process — you ARE the process <a class="anchor" href="#process-you-are-the-process" aria-label="Link to section">#</a></h2>
+<p>You define what &quot;good&quot; looks like. You&#x27;re the <strong>last line of defense at IFC gate</strong> for strategic releases. You <strong>govern engineering quality</strong> for the organisation.</p>
+<h2 id="what-solves-any-problem-actually-means">What &quot;solves any problem&quot; actually means <a class="anchor" href="#what-solves-any-problem-actually-means" aria-label="Link to section">#</a></h2>
+<p>A true L5 has built a personal <strong>problem-solving framework</strong>, roughly:</p>
+<ol><li><strong>Decompose</strong> — restate the problem in your own words; identify what&#x27;s actually being asked vs what&#x27;s been said.</li><li><strong>Find the prior art</strong> — does anyone in our team, this company, this industry, or any industry have a similar problem? (Search lessons-learned, ASME papers, patents, conferences, your network.)</li><li><strong>Identify what you don&#x27;t know</strong> — list assumptions, get them tested cheaply.</li><li><strong>Choose the cheapest-to-falsify path</strong> — analytical first if possible, prototype next, full sim/test last.</li><li><strong>Recruit the team</strong> — who needs to be involved? Who decides? Who&#x27;s affected?</li><li><strong>Apply the right process discipline</strong> — formal review for risk, lighter for novelty.</li><li><strong>Iterate with feedback loops</strong> — short cycles, capture learning, share early.</li><li><strong>Deliver and document</strong> — not just the solution, but the reasoning (for the next person).</li></ol>
+<p>This is what 10+ years of disciplined practice <strong>becomes</strong>.</p>
+<h2 id="assignments-at-l5-theyre-called-engagements">Assignments at L5 — they&#x27;re called &quot;engagements&quot; <a class="anchor" href="#assignments-at-l5-theyre-called-engagements" aria-label="Link to section">#</a></h2>
+<ul><li><strong>Set the 3-year mechanical engineering technology roadmap.</strong></li><li><strong>Lead a moonshot project</strong> that the company isn&#x27;t sure is possible.</li><li><strong>Author a patent</strong> that protects a meaningful business position.</li><li><strong>Found / lead an internal community of practice</strong> (e.g., MBD guild, materials community).</li><li><strong>Represent the company</strong> in ASME / ISO / SAE / IMechE working group.</li><li><strong>Identify and develop your successor</strong> — by name, by plan.</li></ul>
+<h2 id="resume-milestone-5">Resume milestone <a class="anchor" href="#resume-milestone-5" aria-label="Link to section">#</a></h2>
+<blockquote><p><strong>Principal Mechanical Designer / Senior Mechanical Designer:</strong> Technical authority for [product line / function]. Defined and executed the [3-year engineering technology roadmap / MBD transformation / generative design adoption]. Inventor on N patents. Author of M publications. Active member of [ASME/IMechE/SAE] [committee]. Built engineering practices that scaled the org from X to Y engineers without compromising design quality. Mentored Z engineers to Senior or Lead. <em>[Patents / publications / talks]</em></p></blockquote>
+<hr>
+<h1 id="how-to-actually-run-this-roadmap-the-operating-model">How to actually run this roadmap (the operating model)</h1>
+<h2 id="for-the-individual">For the individual <a class="anchor" href="#for-the-individual" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Pick your current level</strong> honestly (use the graduation tests).</li><li><strong>Start with the first assignment</strong> at your current level — don&#x27;t skip.</li><li><strong>Open the corresponding chapters</strong> of the books listed.</li><li><strong>Use the actual SOP</strong> for every assignment delivery — checklists, comment log, the works.</li><li><strong>Find a checker / mentor</strong> for every submission — without external review, you don&#x27;t grow.</li><li><strong>Track progress</strong> in <code>07_roadmap/trackers/Personal_Progress_Tracker.md</code>.</li><li><strong>Update your portfolio</strong> within 30 days of every assignment.</li><li><strong>Update your resume</strong> at every level milestone.</li></ol>
+<h2 id="for-the-team-manager">For the team / manager <a class="anchor" href="#for-the-team-manager" aria-label="Link to section">#</a></h2>
+<ol><li><strong>Place every engineer on the ladder</strong> during their next 1-on-1.</li><li><strong>Assign one growth assignment</strong> per quarter, in addition to project work.</li><li><strong>Pair every L0/L1 with an L2+ mentor.</strong></li><li><strong>Run a quarterly &quot;design clinic&quot;</strong> — engineers present a finished assignment for group review.</li><li><strong>Maintain a team library</strong> of the books — budget ~£300–500/eng/year.</li><li><strong>Recognise progression</strong> publicly when someone graduates a level.</li><li><strong>Tie promotions</strong> to the graduation tests — objective, evidence-based.</li></ol>
+<h2 id="time-budgeting">Time budgeting <a class="anchor" href="#time-budgeting" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Activity</th><th>Time per week</th></tr></thead><tbody><tr><td>Project / day-job work</td><td>30–35 hrs</td></tr><tr><td>Growth assignment work</td><td>3–5 hrs</td></tr><tr><td>Reading</td><td>2–3 hrs</td></tr><tr><td>Mentoring (giving or receiving)</td><td>1–2 hrs</td></tr><tr><td>Reviewing others&#x27; work</td><td>1–2 hrs</td></tr><tr><td><strong>Total</strong></td><td><strong>~40 hrs</strong></td></tr></tbody></table></div>
+<p>Growth time is <strong>part of the job</strong>, not extra. Managers who don&#x27;t carve it out get teams that stagnate.</p>
+<hr>
+<h1 id="portfolio-what-to-build-and-how-to-present-it">Portfolio — what to build and how to present it</h1>
+<p>A real portfolio (not a list of skills) is the single biggest career multiplier.</p>
+<h3 id="per-assignment-artefacts-always">Per-assignment artefacts (always) <a class="anchor" href="#per-assignment-artefacts-always" aria-label="Link to section">#</a></h3>
+<ol><li><strong>One-page summary:</strong> problem, approach, key decisions, result, lessons. With one hero image.</li><li><strong>CAD files:</strong> native + STEP + PDF drawing (link to portfolio storage).</li><li><strong>Process artefacts:</strong> Self-Check, Comment Log, MoM, Release Register entry (anonymised if needed).</li><li><strong>Calculations:</strong> Mathcad / Excel.</li><li><strong>Simulation:</strong> if FEA done, results report.</li><li><strong>Reflection:</strong> what you&#x27;d do differently.</li></ol>
+<h3 id="where-to-host">Where to host <a class="anchor" href="#where-to-host" aria-label="Link to section">#</a></h3>
+<ul><li><strong>GrabCAD Workbench / Onshape Public / GitHub</strong> for files.</li><li><strong>Personal site</strong> (Carrd, Notion-as-site, simple HTML, Webflow) for the summary pages.</li><li><strong>LinkedIn</strong> for the headline + key projects.</li><li><strong>Behance / personal PDF book</strong> for visual presentation.</li></ul>
+<h3 id="what-recruiters-and-managers-actually-look-for">What recruiters and managers actually look for <a class="anchor" href="#what-recruiters-and-managers-actually-look-for" aria-label="Link to section">#</a></h3>
+<ul><li>Evidence you <strong>followed a process</strong> (not just &quot;made cool models&quot;)</li><li>Evidence you <strong>thought about cost, manufacturing, quality</strong> — not just geometry</li><li>Evidence you <strong>incorporated feedback</strong> (comment logs showing real iteration)</li><li>Evidence you can <strong>communicate</strong> — written, visual, verbal (a 2-min Loom of you walking through a design is gold)</li><li>Evidence of <strong>progression</strong> — each project visibly harder than the last</li></ul>
+<hr>
+<h1 id="resume-the-level-by-level-template">Resume — the level-by-level template</h1>
+<p>Use the resume milestones above as starting points. General principles:</p>
+<ul><li><strong>Lead with outcomes</strong>, not activities. <em>&quot;Reduced BOM cost 18%&quot;</em> &gt; <em>&quot;Worked on cost reduction&quot;</em>.</li><li><strong>Quantify everything</strong> — money, time, mass, count, percentage.</li><li><strong>Cite standards</strong> — <em>&quot;per ASME Y14.5-2018&quot;</em> lands with hiring managers.</li><li><strong>Show the process</strong> — <em>&quot;led IFR/IFA/IFC reviews per [company standard]&quot;</em> signals discipline.</li><li><strong>Link the portfolio</strong> — a recruiter who can see your work decides in 60 seconds.</li><li><strong>One page until L4</strong>, two pages from L4 onwards.</li></ul>
+<p>See <code>07_roadmap/portfolio_templates/Resume_Template.md</code> for full level-by-level resume templates.</p>
+<hr>
+<h1 id="anti-patterns-what-kills-careers-at-every-level">Anti-patterns — what kills careers at every level</h1>
+<div class="table-wrap"><table><thead><tr><th>Level</th><th>The trap</th></tr></thead><tbody><tr><td>L0</td><td>Skipping fundamentals because tutorials feel slow</td></tr><tr><td>L1</td><td>Modelling beautifully but ignoring drafting standards</td></tr><tr><td>L2</td><td>Applying GD&amp;T from habit instead of from function and stack-up</td></tr><tr><td>L3</td><td>Becoming &quot;the CAD expert&quot; instead of &quot;the design expert&quot;</td></tr><tr><td>L4</td><td>Doing the work yourself because it&#x27;s faster than coaching</td></tr><tr><td>L5</td><td>Resting on past technical authority instead of staying current</td></tr></tbody></table></div>
+<hr>
+<h1 id="final-word">Final word</h1>
+<blockquote><p><em>&quot;In 5 years, you will be the same person you are today, except for the books you read, the people you meet, and the work you ship.&quot;</em></p></blockquote>
+<p>This roadmap is the <strong>scaffolding</strong>. The actual climbing is yours.</p>
+<p>Every assignment you finish — using the real process, with a real checker, against the real standard — moves you forward by an amount that compounds.</p>
+<p>Engineers who run this roadmap consistently for <strong>3 years</strong> out-perform those who don&#x27;t by an unrecognisable margin.</p>
+<p><strong>Start with assignment A0.1 — the hex bolt. Today.</strong></p>
+<hr>
+<p><strong>Companion files in this folder:</strong></p>
+<ul><li><code>assignments/</code> — detailed brief for each assignment (one file per assignment)</li><li><code>portfolio_templates/Assignment_Writeup_Template.md</code></li><li><code>portfolio_templates/Resume_Template.md</code></li><li><code>trackers/Personal_Progress_Tracker.md</code></li><li><code>trackers/Team_Progression_Board.md</code></li></ul>
+<p><strong>Maintained alongside the full Design Review Kit.</strong> Version 1.0 · 2026-05-21</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../roadmap/index.html"><span class="pag-label">Previous</span><span class="pag-title">Roadmap · Quick Start</span></a>
+<a class="next" href="../roadmap/l0-assignments.html"><span class="pag-label">Next</span><span class="pag-title">L0 · Assignments</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#from-college-beginner-senior-mechanical-designer-who-can-solve-any-problem">From College Beginner → Senior Mechanical Designer who can solve ANY problem</a></li>
+<li class="toc-h2"><a href="#the-philosophy">The philosophy</a></li>
+<li class="toc-h2"><a href="#the-6-levels-at-a-glance">The 6 Levels at a glance</a></li>
+<li class="toc-h2"><a href="#what-youll-know-how-to-do">What you&#x27;ll know how to do</a></li>
+<li class="toc-h2"><a href="#tools-to-learn-from-the-tools-guide-1-2-3">Tools to learn (from the Tools guide §1, §2, §3)</a></li>
+<li class="toc-h2"><a href="#books-to-read-from-the-reading-list">Books to read (from the Reading List)</a></li>
+<li class="toc-h2"><a href="#process-to-follow-from-the-sop">Process to follow (from the SOP)</a></li>
+<li class="toc-h2"><a href="#assignments-the-portfolio-starts-now">Assignments (the portfolio starts NOW)</a></li>
+<li class="toc-h3"><a href="#a01-the-hex-bolt-nut">A0.1 — The Hex Bolt + Nut</a></li>
+<li class="toc-h3"><a href="#a02-a-coffee-mug-your-way">A0.2 — A Coffee Mug (your way)</a></li>
+<li class="toc-h3"><a href="#a03-a-mechanism-4-bar-linkage">A0.3 — A Mechanism (4-bar linkage)</a></li>
+<li class="toc-h3"><a href="#a04-reverse-engineer-a-real-object">A0.4 — Reverse-Engineer a Real Object</a></li>
+<li class="toc-h2"><a href="#graduation-test-l0-l1">Graduation test (L0 → L1)</a></li>
+<li class="toc-h2"><a href="#resume-milestone">Resume milestone</a></li>
+<li class="toc-h2"><a href="#what-youll-know-how-to-do-1">What you&#x27;ll know how to do</a></li>
+<li class="toc-h2"><a href="#tools-added">Tools added</a></li>
+<li class="toc-h2"><a href="#books-to-read">Books to read</a></li>
+<li class="toc-h2"><a href="#process-to-follow">Process to follow</a></li>
+<li class="toc-h2"><a href="#assignments">Assignments</a></li>
+<li class="toc-h3"><a href="#a11-design-a-pulley-shaft-bearing-sub-assembly">A1.1 — Design a Pulley + Shaft + Bearing Sub-assembly</a></li>
+<li class="toc-h3"><a href="#a12-sheet-metal-enclosure-for-an-electronic-box">A1.2 — Sheet-metal Enclosure for an Electronic Box</a></li>
+<li class="toc-h3"><a href="#a13-weldment-frame">A1.3 — Weldment / Frame</a></li>
+<li class="toc-h3"><a href="#a14-improve-an-existing-part-dfm">A1.4 — Improve an Existing Part (DFM)</a></li>
+<li class="toc-h2"><a href="#graduation-test-l1-l2">Graduation test (L1 → L2)</a></li>
+<li class="toc-h2"><a href="#resume-milestone-1">Resume milestone</a></li>
+<li class="toc-h2"><a href="#what-youll-know-how-to-do-2">What you&#x27;ll know how to do</a></li>
+<li class="toc-h2"><a href="#tools-added-1">Tools added</a></li>
+<li class="toc-h2"><a href="#books-to-read-1">Books to read</a></li>
+<li class="toc-h2"><a href="#process-to-follow-1">Process to follow</a></li>
+<li class="toc-h2"><a href="#assignments-1">Assignments</a></li>
+<li class="toc-h3"><a href="#a21-bracket-to-chassis-full-gdt-worked-example">A2.1 — Bracket-to-Chassis: Full GD&amp;T Worked Example</a></li>
+<li class="toc-h3"><a href="#a22-sub-assembly-with-fea">A2.2 — Sub-assembly with FEA</a></li>
+<li class="toc-h3"><a href="#a23-multi-part-assembly-with-dfa-scoring">A2.3 — Multi-part Assembly with DFA Scoring</a></li>
+<li class="toc-h3"><a href="#a24-material-selection-study-ashby">A2.4 — Material Selection Study (Ashby)</a></li>
+<li class="toc-h3"><a href="#a25-lead-a-design-review-capstone">A2.5 — Lead a Design Review (capstone)</a></li>
+<li class="toc-h2"><a href="#graduation-test-l2-l3">Graduation test (L2 → L3)</a></li>
+<li class="toc-h2"><a href="#resume-milestone-2">Resume milestone</a></li>
+<li class="toc-h2"><a href="#what-youll-know-how-to-do-3">What you&#x27;ll know how to do</a></li>
+<li class="toc-h2"><a href="#tools-added-2">Tools added</a></li>
+<li class="toc-h2"><a href="#books-to-read-2">Books to read</a></li>
+<li class="toc-h2"><a href="#process-to-follow-2">Process to follow</a></li>
+<li class="toc-h2"><a href="#assignments-2">Assignments</a></li>
+<li class="toc-h3"><a href="#a31-own-a-full-product-through-ifrifaifc">A3.1 — Own a Full Product Through IFR/IFA/IFC</a></li>
+<li class="toc-h3"><a href="#a32-dfmea-workshop-you-facilitate">A3.2 — DFMEA Workshop (you facilitate)</a></li>
+<li class="toc-h3"><a href="#a33-robust-design-doe-study">A3.3 — Robust Design / DoE Study</a></li>
+<li class="toc-h3"><a href="#a34-cost-down-project">A3.4 — Cost-Down Project</a></li>
+<li class="toc-h3"><a href="#a35-technical-paper-whitepaper">A3.5 — Technical Paper / Whitepaper</a></li>
+<li class="toc-h3"><a href="#a36-mentor-an-l1-through-4-assignments">A3.6 — Mentor an L1 through 4 assignments</a></li>
+<li class="toc-h2"><a href="#graduation-test-l3-l4">Graduation test (L3 → L4)</a></li>
+<li class="toc-h2"><a href="#resume-milestone-3">Resume milestone</a></li>
+<li class="toc-h2"><a href="#what-youll-know-how-to-do-4">What you&#x27;ll know how to do</a></li>
+<li class="toc-h2"><a href="#tools-added-3">Tools added</a></li>
+<li class="toc-h2"><a href="#books-to-read-3">Books to read</a></li>
+<li class="toc-h2"><a href="#process-to-follow-3">Process to follow</a></li>
+<li class="toc-h2"><a href="#assignments-3">Assignments</a></li>
+<li class="toc-h3"><a href="#a41-stand-up-the-design-decision-log-for-a-project-family">A4.1 — Stand Up the Design Decision Log for a Project Family</a></li>
+<li class="toc-h3"><a href="#a42-run-an-sbce-pilot">A4.2 — Run an SBCE Pilot</a></li>
+<li class="toc-h3"><a href="#a43-improve-an-internal-standard">A4.3 — Improve an Internal Standard</a></li>
+<li class="toc-h3"><a href="#a44-audit-improve-compliance-with-the-design-review-sop">A4.4 — Audit + Improve Compliance with the Design Review SOP</a></li>
+<li class="toc-h3"><a href="#a45-build-an-engineering-kpi-dashboard">A4.5 — Build an Engineering KPI Dashboard</a></li>
+<li class="toc-h3"><a href="#a46-customer-facing-technical-lead-role">A4.6 — Customer-Facing Technical Lead Role</a></li>
+<li class="toc-h3"><a href="#a47-develop-an-l2-l3-engineer">A4.7 — Develop an L2 → L3 Engineer</a></li>
+<li class="toc-h2"><a href="#graduation-test-l4-l5">Graduation test (L4 → L5)</a></li>
+<li class="toc-h2"><a href="#resume-milestone-4">Resume milestone</a></li>
+<li class="toc-h2"><a href="#what-youll-know-how-to-do-5">What you&#x27;ll know how to do</a></li>
+<li class="toc-h2"><a href="#tools-youve-moved-beyond-tools">Tools — you&#x27;ve moved beyond tools</a></li>
+<li class="toc-h2"><a href="#books-you-re-read-the-great-ones-and-read-across-disciplines">Books — you re-read the great ones and read across disciplines</a></li>
+<li class="toc-h2"><a href="#process-you-are-the-process">Process — you ARE the process</a></li>
+<li class="toc-h2"><a href="#what-solves-any-problem-actually-means">What &quot;solves any problem&quot; actually means</a></li>
+<li class="toc-h2"><a href="#assignments-at-l5-theyre-called-engagements">Assignments at L5 — they&#x27;re called &quot;engagements&quot;</a></li>
+<li class="toc-h2"><a href="#resume-milestone-5">Resume milestone</a></li>
+<li class="toc-h2"><a href="#for-the-individual">For the individual</a></li>
+<li class="toc-h2"><a href="#for-the-team-manager">For the team / manager</a></li>
+<li class="toc-h2"><a href="#time-budgeting">Time budgeting</a></li>
+<li class="toc-h3"><a href="#per-assignment-artefacts-always">Per-assignment artefacts (always)</a></li>
+<li class="toc-h3"><a href="#where-to-host">Where to host</a></li>
+<li class="toc-h3"><a href="#what-recruiters-and-managers-actually-look-for">What recruiters and managers actually look for</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

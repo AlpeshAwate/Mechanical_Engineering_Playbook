@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>L2 · Assignments · Design Review Kit</title>
+<meta name="description" content="GD&amp;T worked example, FEA bracket, DFA, materials, lead a review.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">ROADMAP</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html" class="active"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Roadmap</span><span class="sep">/</span><span>L2 · Assignments</span></nav>
+    <article>
+      <h1 id="level-2-designer-assignment-briefs">Level 2 — Designer — Assignment Briefs</h1>
+<blockquote><p>L2 is where you move from &quot;I make drawings&quot; to &quot;I own design intent.&quot; Every assignment now requires upfront functional analysis, tolerance stack-up, and design review leadership.</p></blockquote>
+<hr>
+<h2 id="a21-bracket-to-chassis-full-gdt-worked-example">A2.1 — Bracket-to-Chassis: Full GD&amp;T Worked Example <a class="anchor" href="#a21-bracket-to-chassis-full-gdt-worked-example" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 30–40 hours <strong>Difficulty:</strong> ★★★★☆</p>
+<h3 id="brief">Brief <a class="anchor" href="#brief" aria-label="Link to section">#</a></h3>
+<p>A bracket bolts to a customer&#x27;s chassis using 4 × M8 bolts on a 100 × 80 mm pattern. A shaft passes through a Ø20H7 bore in the bracket and must align with the chassis hole within <strong>0.1 mm true position</strong> when assembled.</p>
+<h3 id="functional-requirements-youll-write-this-start-here">Functional requirements (you&#x27;ll write this — start here) <a class="anchor" href="#functional-requirements-youll-write-this-start-here" aria-label="Link to section">#</a></h3>
+<p>Write a 1-page FRD covering:</p>
+<ul><li>Bracket mass &lt; 0.5 kg</li><li>Must not deflect &gt; 0.2 mm under shaft side-load of 200 N</li><li>Service life: 10 years outdoor (consider corrosion)</li><li>Must align with chassis hole within 0.1 mm true position</li></ul>
+<h3 id="process-to-follow-the-gdt-10-steps">Process to follow (the GD&amp;T 10 steps) <a class="anchor" href="#process-to-follow-the-gdt-10-steps" aria-label="Link to section">#</a></h3>
+<ol><li>Functional requirements (above)</li><li>Identify mating interfaces (3-2-1 analysis)</li><li><strong>Tolerance stack-up in Excel</strong> — show worst-case + RSS for the 0.1 mm KPC</li><li>Datum cascade diagram</li><li>Pick datum features (Steps 5-test)</li><li>Choose GD&amp;T symbols (decision tree)</li><li>Allocate tolerance values (from stack-up)</li><li>Document on drawing per ASME Y14.5-2018</li><li>Peer check using <code>05_GDT_Specific_Check.md</code></li><li>Verify (L1: design-time review with mentor)</li></ol>
+<h3 id="required-reading">Required reading <a class="anchor" href="#required-reading" aria-label="Link to section">#</a></h3>
+<ul><li>Cogorno — GD&amp;T (re-read Chs. 1–6)</li><li>Meadows — Tolerance Stack-Ups (Chs. 1–4)</li><li>ASME Y14.5-2018 (sections 5, 7, 8, 9 minimum)</li><li>This kit&#x27;s <code>GDT_End_to_End_Process.md</code></li></ul>
+<h3 id="deliverables">Deliverables <a class="anchor" href="#deliverables" aria-label="Link to section">#</a></h3>
+<ul><li>1-page Functional Requirements Document</li><li>Excel stack-up showing WC and RSS, with each contributor explained</li><li>Datum cascade diagram (sketch or in CAD)</li><li>Bracket model with full geometry</li><li><strong>MBD release</strong> in Creo: semantic GTOLs, Combined States, ModelCHECK pass</li><li>2D drawing (hybrid release) carrying ASME Y14.41 &quot;for reference&quot; note</li><li>STEP AP242 + 3D PDF</li><li>Completed GD&amp;T Specific Check + MBD Release Check</li><li>Standard SOP package</li></ul>
+<h3 id="acceptance-criteria">Acceptance criteria <a class="anchor" href="#acceptance-criteria" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Stack-up closes the 0.1 mm KPC with WC and proves margin via RSS</li><li>Every datum letter on drawing has a datum-feature symbol on functional geometry</li><li>All GTOLs are semantic (verified by Annotation Feature Verification)</li><li>Position tolerance on bore = stack-up-allocated value</li><li>Material modifiers (Ⓜ on clearance, RFS on bore) used correctly per fit type</li><li>No deprecated symbols</li><li>STEP AP242 opens in a neutral viewer with PMI visible</li><li>Pass IFR + IFC reviews</li></ul>
+<hr>
+<h2 id="a22-load-bearing-bracket-with-fea">A2.2 — Load-bearing Bracket with FEA <a class="anchor" href="#a22-load-bearing-bracket-with-fea" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 25–35 hours <strong>Difficulty:</strong> ★★★★☆</p>
+<h3 id="brief-1">Brief <a class="anchor" href="#brief-1" aria-label="Link to section">#</a></h3>
+<p>Design a wall-mounted bracket carrying a 30 kg vertical load at 250 mm from the wall. Material: aluminium 6082-T6. Optimise for mass while meeting:</p>
+<ul><li>Stress: σ_max ≤ allowable (yield / 2)</li><li>Deflection at load point: ≤ 1.5 mm</li><li>Fatigue: design for 10⁶ cycles of 0–30 kg pulsating load</li></ul>
+<h3 id="process-to-follow">Process to follow <a class="anchor" href="#process-to-follow" aria-label="Link to section">#</a></h3>
+<ul><li>Concept FEA before detailing (rough geometry)</li><li>Two design iterations based on FEA results (capture in design log)</li><li>Mesh convergence study (3 mesh sizes, document)</li><li>Final FEA report including assumptions, BCs, results, conclusions</li><li>Full drawing release</li></ul>
+<h3 id="required-reading-1">Required reading <a class="anchor" href="#required-reading-1" aria-label="Link to section">#</a></h3>
+<ul><li>Mac Donald — Practical Stress Analysis with Finite Elements</li><li>Shigley — Ch. 6 (fatigue)</li><li>Your FEA tool&#x27;s verification manual (read at least one benchmark)</li></ul>
+<h3 id="tools">Tools <a class="anchor" href="#tools" aria-label="Link to section">#</a></h3>
+<ul><li>Creo Simulate / SolidWorks Sim / Ansys Discovery</li><li>Excel for fatigue calc (Soderberg / Goodman)</li></ul>
+<h3 id="deliverables-1">Deliverables <a class="anchor" href="#deliverables-1" aria-label="Link to section">#</a></h3>
+<ul><li>Concept FEA report (1 page)</li><li>Iteration log (3 versions: initial, after iter-1, final)</li><li>Mesh convergence chart (stress vs element size)</li><li>Final FEA report (5–8 pages): geometry, material, BCs, loads, mesh, results, assumptions, conclusions</li><li>Full release drawing</li><li>Standard SOP package</li></ul>
+<h3 id="acceptance-criteria-1">Acceptance criteria <a class="anchor" href="#acceptance-criteria-1" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Mesh convergence demonstrated (&lt; 5% change in max stress between finest two meshes)</li><li>Loads/BCs justified in writing</li><li>Final design meets all three constraints</li><li>Fatigue calculation explicit (mean, alternating, factor of safety)</li><li>At least 20% mass reduction from iteration 1 to final</li><li>FEA report could be handed to a customer</li></ul>
+<hr>
+<h2 id="a23-dfa-reduction-project">A2.3 — DFA Reduction Project <a class="anchor" href="#a23-dfa-reduction-project" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 20–30 hours <strong>Difficulty:</strong> ★★★★☆</p>
+<h3 id="brief-2">Brief <a class="anchor" href="#brief-2" aria-label="Link to section">#</a></h3>
+<p>Design an 8–15 part assembly (a hand-operated clamp, a small gearbox housing, a connector with strain relief, a quick-release mechanism). Apply Boothroyd-Dewhurst DFA methodology. Iterate to reduce part count by ≥ 30%.</p>
+<h3 id="process">Process <a class="anchor" href="#process" aria-label="Link to section">#</a></h3>
+<ol><li>Initial concept design (10–15 parts)</li><li>DFA analysis: for each part, ask the three Boothroyd questions:<ul><li>Does it move relative to all other parts?</li><li>Must it be of a different material?</li><li>Must it be separate to allow assembly/service of other parts?</li></ul></li><li>If &quot;no&quot; to all three → candidate for elimination/consolidation</li><li>Redesign with consolidations</li><li>Final DFA score + assembly time estimate</li><li>Full release</li></ol>
+<h3 id="required-reading-2">Required reading <a class="anchor" href="#required-reading-2" aria-label="Link to section">#</a></h3>
+<ul><li>Boothroyd, Dewhurst, Knight — Product Design for M&amp;A (DFA chapters)</li><li>DFMA training material (if you have access)</li></ul>
+<h3 id="deliverables-2">Deliverables <a class="anchor" href="#deliverables-2" aria-label="Link to section">#</a></h3>
+<ul><li>Initial concept (model + drawing + part list)</li><li>DFA worksheet (Excel, one row per part) with Boothroyd questions and disposition</li><li>Final design (model + drawing + part list)</li><li>Before/after comparison (parts, mass, est. assembly time, est. cost)</li><li>1-page rationale</li><li>Standard SOP package</li></ul>
+<h3 id="acceptance-criteria-2">Acceptance criteria <a class="anchor" href="#acceptance-criteria-2" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>≥ 30% part-count reduction</li><li>DFA worksheet completed for every original part</li><li>Function preserved (demonstrate via motion sim or hand calc)</li><li>Cost-impact estimate provided</li><li>No tolerance compromise that creates a problem upstream</li></ul>
+<hr>
+<h2 id="a24-material-selection-study-ashby-method">A2.4 — Material Selection Study (Ashby Method) <a class="anchor" href="#a24-material-selection-study-ashby-method" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 12–18 hours <strong>Difficulty:</strong> ★★★☆☆</p>
+<h3 id="brief-3">Brief <a class="anchor" href="#brief-3" aria-label="Link to section">#</a></h3>
+<p>Take an existing part (yours or supplied: e.g., a structural arm, a heat sink, a pressure plate). Define the performance index using Ashby&#x27;s methodology. Plot candidate materials on the appropriate Ashby chart. Recommend an alternative material with full trade-off analysis covering performance, cost, AND embedded carbon.</p>
+<h3 id="process-1">Process <a class="anchor" href="#process-1" aria-label="Link to section">#</a></h3>
+<ol><li>Define function, objective, constraints, free variable</li><li>Derive the performance index (e.g., for stiff-light beam: E^(1/2)/ρ)</li><li>Plot on Ashby chart (use Granta Selector or sketch on log-log paper)</li><li>Shortlist 5 candidates</li><li>Decision matrix: performance, cost (£/kg from Matmatch), embedded carbon (kgCO₂e/kg)</li><li>Recommend + justify</li></ol>
+<h3 id="required-reading-3">Required reading <a class="anchor" href="#required-reading-3" aria-label="Link to section">#</a></h3>
+<ul><li>Ashby — Materials Selection in Mechanical Design (Chs. 1–6 are the core)</li></ul>
+<h3 id="tools-1">Tools <a class="anchor" href="#tools-1" aria-label="Link to section">#</a></h3>
+<ul><li>Granta Selector (CES EduPack) if you have access, or</li><li>Matmatch + manual Ashby chart sketching, or</li><li>Makersite / Ecochain for embedded carbon</li></ul>
+<h3 id="deliverables-3">Deliverables <a class="anchor" href="#deliverables-3" aria-label="Link to section">#</a></h3>
+<ul><li>Function/objective/constraints/free-variable table</li><li>Performance index derivation</li><li>Ashby chart with candidates highlighted</li><li>Decision matrix</li><li>2-page recommendation</li><li>Standard SOP package (lighter — this is a study, not a release)</li></ul>
+<h3 id="acceptance-criteria-3">Acceptance criteria <a class="anchor" href="#acceptance-criteria-3" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Performance index correctly derived (algebra shown)</li><li>At least 5 candidate materials, including the incumbent</li><li>Embedded carbon considered with quantitative data</li><li>Recommendation defensible against challenge</li></ul>
+<hr>
+<h2 id="a25-capstone-lead-a-real-design-review">A2.5 — Capstone: Lead a Real Design Review <a class="anchor" href="#a25-capstone-lead-a-real-design-review" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 8–12 hours (preparation), 2 hours (meeting), 4 hours (follow-up) <strong>Difficulty:</strong> ★★★★★ (the soft skill that defines a designer)</p>
+<h3 id="brief-4">Brief <a class="anchor" href="#brief-4" aria-label="Link to section">#</a></h3>
+<p>Take <strong>A2.1 or A2.2 or A2.3</strong> package. <strong>Chair</strong> the IFR meeting for it. Invite:</p>
+<ul><li>A peer (your Checker)</li><li>A senior (Mfg or Quality reviewer)</li><li>A mentor (acts as Design Lead — but YOU chair)</li><li>(Optional) a junior (L0/L1) to observe</li></ul>
+<h3 id="process-to-follow-1">Process to follow <a class="anchor" href="#process-to-follow-1" aria-label="Link to section">#</a></h3>
+<ol><li>Send Kick-off Email 5 days before</li><li>Collect comments via shared log</li><li>Consolidate + pre-disposition 24h before meeting</li><li><strong>Chair the meeting</strong> using the MoM template</li><li>Walk every Cat A &amp; B comment live in CAD/3D PDF</li><li>Capture agreed dispositions</li><li>Send MoM within 24h</li><li>Implement comments</li><li>Back-check with peer</li><li>Sign IFR gate</li></ol>
+<h3 id="learning-goals">Learning goals <a class="anchor" href="#learning-goals" aria-label="Link to section">#</a></h3>
+<ul><li>Running a meeting (controlling time, drawing out quiet voices, parking off-topic)</li><li>Defending design decisions with data</li><li>Handling disagreement gracefully</li><li>Writing crisp MoMs</li></ul>
+<h3 id="deliverables-4">Deliverables <a class="anchor" href="#deliverables-4" aria-label="Link to section">#</a></h3>
+<ul><li>Kick-off email</li><li>Pre-meeting consolidated comment log</li><li>MoM (your write-up)</li><li>Updated package post-implementation</li><li>Signed IFR gate</li><li>1-page reflection on how the meeting went and what you&#x27;d do differently</li></ul>
+<h3 id="acceptance-criteria-4">Acceptance criteria <a class="anchor" href="#acceptance-criteria-4" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Meeting started and ended on time</li><li>Every comment addressed (not &quot;noted&quot;)</li><li>MoM circulated within 24h, capturing decisions accurately</li><li>Back-check completed by Checker</li><li>Reflection shows self-awareness</li></ul>
+<hr>
+<h2 id="l2-capstone-review-45-minutes-with-senior-manager">L2 Capstone Review — 45 minutes with senior + manager <a class="anchor" href="#l2-capstone-review-45-minutes-with-senior-manager" aria-label="Link to section">#</a></h2>
+<ul><li>Present portfolio (15 min)</li><li><strong>GD&amp;T deep dive</strong> (15 min): senior picks one drawing from A2.1 and asks the <strong>8 questions</strong> about each Cat-A FCF</li><li><strong>FEA scrutiny</strong> (10 min): defend your A2.2 mesh, BCs, conclusions</li><li><strong>Process discussion</strong> (5 min): what&#x27;s the SOP step you find hardest, and why?</li></ul>
+<p><strong>Pass criteria:</strong> answer 80% of GD&amp;T questions correctly + FEA defensible + signs of leadership in A2.5.</p>
+<p><strong>On pass: you&#x27;re a Senior Designer (L3).</strong></p>
+<p>This is the <strong>first promotion that requires defending your work technically and leading others</strong>. Take it seriously.</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../roadmap/l1-assignments.html"><span class="pag-label">Previous</span><span class="pag-title">L1 · Assignments</span></a>
+<a class="next" href="../roadmap/l3-l5-engagements.html"><span class="pag-label">Next</span><span class="pag-title">L3 · L4 · L5 · Engagements</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#a21-bracket-to-chassis-full-gdt-worked-example">A2.1 — Bracket-to-Chassis: Full GD&amp;T Worked Example</a></li>
+<li class="toc-h3"><a href="#brief">Brief</a></li>
+<li class="toc-h3"><a href="#functional-requirements-youll-write-this-start-here">Functional requirements (you&#x27;ll write this — start here)</a></li>
+<li class="toc-h3"><a href="#process-to-follow-the-gdt-10-steps">Process to follow (the GD&amp;T 10 steps)</a></li>
+<li class="toc-h3"><a href="#required-reading">Required reading</a></li>
+<li class="toc-h3"><a href="#deliverables">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a22-load-bearing-bracket-with-fea">A2.2 — Load-bearing Bracket with FEA</a></li>
+<li class="toc-h3"><a href="#brief-1">Brief</a></li>
+<li class="toc-h3"><a href="#process-to-follow">Process to follow</a></li>
+<li class="toc-h3"><a href="#required-reading-1">Required reading</a></li>
+<li class="toc-h3"><a href="#tools">Tools</a></li>
+<li class="toc-h3"><a href="#deliverables-1">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-1">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a23-dfa-reduction-project">A2.3 — DFA Reduction Project</a></li>
+<li class="toc-h3"><a href="#brief-2">Brief</a></li>
+<li class="toc-h3"><a href="#process">Process</a></li>
+<li class="toc-h3"><a href="#required-reading-2">Required reading</a></li>
+<li class="toc-h3"><a href="#deliverables-2">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-2">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a24-material-selection-study-ashby-method">A2.4 — Material Selection Study (Ashby Method)</a></li>
+<li class="toc-h3"><a href="#brief-3">Brief</a></li>
+<li class="toc-h3"><a href="#process-1">Process</a></li>
+<li class="toc-h3"><a href="#required-reading-3">Required reading</a></li>
+<li class="toc-h3"><a href="#tools-1">Tools</a></li>
+<li class="toc-h3"><a href="#deliverables-3">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-3">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a25-capstone-lead-a-real-design-review">A2.5 — Capstone: Lead a Real Design Review</a></li>
+<li class="toc-h3"><a href="#brief-4">Brief</a></li>
+<li class="toc-h3"><a href="#process-to-follow-1">Process to follow</a></li>
+<li class="toc-h3"><a href="#learning-goals">Learning goals</a></li>
+<li class="toc-h3"><a href="#deliverables-4">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-4">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#l2-capstone-review-45-minutes-with-senior-manager">L2 Capstone Review — 45 minutes with senior + manager</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

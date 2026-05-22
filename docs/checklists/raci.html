@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>RACI Matrix · Design Review Kit</title>
+<meta name="description" content="Responsibility map across all roles for every SOP activity.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">CHECKLISTS</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page no-toc">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html" class="active"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Checklists</span><span class="sep">/</span><span>RACI Matrix</span></nav>
+    <article>
+      <h1 id="raci-matrix-design-review-process">RACI Matrix — Design Review Process</h1>
+<p><strong>R</strong> = Responsible (does the work) · <strong>A</strong> = Accountable (one only, final owner) · <strong>C</strong> = Consulted · <strong>I</strong> = Informed</p>
+<div class="table-wrap"><table><thead><tr><th>Activity</th><th>Originator</th><th>Checker</th><th>Design Lead</th><th>Discipline Reviewers</th><th>Project Mgr</th><th>Eng. Mgr</th><th>Doc Control</th><th>Client/Vendor</th></tr></thead><tbody><tr><td>Run designer self-check</td><td><strong>R/A</strong></td><td>I</td><td>I</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Issue package for IFR</td><td>R</td><td>C</td><td><strong>A</strong></td><td>I</td><td>I</td><td>I</td><td>R</td><td>–</td></tr><tr><td>Submit comments at IFR</td><td>–</td><td>R</td><td>I</td><td><strong>R</strong></td><td>C</td><td>I</td><td>–</td><td>–</td></tr><tr><td>Consolidate &amp; disposition comments</td><td>C</td><td>C</td><td><strong>R/A</strong></td><td>C</td><td>I</td><td>I</td><td>–</td><td>–</td></tr><tr><td>Chair review meeting</td><td>I</td><td>C</td><td><strong>R/A</strong></td><td>C</td><td>I</td><td>I</td><td>I</td><td>–</td></tr><tr><td>Capture MoM</td><td>–</td><td>–</td><td>R</td><td>–</td><td>–</td><td>–</td><td><strong>A</strong></td><td>–</td></tr><tr><td>Implement accepted comments</td><td><strong>R/A</strong></td><td>C</td><td>I</td><td>I</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Back-check implementation</td><td>I</td><td><strong>R/A</strong></td><td>C</td><td>I</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Sign IFR gate</td><td>I</td><td>R</td><td><strong>A</strong></td><td>I</td><td>I</td><td>I</td><td>I</td><td>–</td></tr><tr><td>Issue package for IFA</td><td>R</td><td>C</td><td>R</td><td>I</td><td><strong>A</strong></td><td>C</td><td>R</td><td>I</td></tr><tr><td>Obtain client approval</td><td>I</td><td>–</td><td>C</td><td>–</td><td><strong>R/A</strong></td><td>C</td><td>R</td><td>R</td></tr><tr><td>Sign IFA gate</td><td>I</td><td>I</td><td>C</td><td>–</td><td><strong>A</strong></td><td>C</td><td>I</td><td>C</td></tr><tr><td>Issue package for IFC</td><td>R</td><td>R</td><td>R</td><td>C</td><td>R</td><td><strong>A</strong></td><td>R</td><td>I</td></tr><tr><td>Sign IFC gate (final)</td><td>I</td><td>I</td><td>C</td><td>I</td><td>C</td><td><strong>R/A</strong></td><td>I</td><td>I</td></tr><tr><td>Lock revision in PDM, distribute</td><td>I</td><td>I</td><td>I</td><td>I</td><td>I</td><td>I</td><td><strong>R/A</strong></td><td>I</td></tr><tr><td>Update Master Register</td><td>–</td><td>–</td><td>I</td><td>–</td><td>I</td><td>I</td><td><strong>R/A</strong></td><td>–</td></tr><tr><td>Raise ECN for post-IFC change</td><td>R</td><td>C</td><td><strong>A</strong></td><td>C</td><td>C</td><td>C</td><td>I</td><td>I</td></tr><tr><td>Collect As-Built redlines</td><td>I</td><td>–</td><td>C</td><td>C</td><td>R</td><td>I</td><td>I</td><td>C</td></tr><tr><td>Issue As-Built package</td><td>R</td><td>R</td><td>C</td><td>I</td><td><strong>A</strong></td><td>C</td><td>R</td><td>I</td></tr><tr><td>Audit compliance (quarterly)</td><td>I</td><td>I</td><td>I</td><td>I</td><td>I</td><td>C</td><td>I</td><td>–</td></tr></tbody></table></div>
+<p><strong>Notes:</strong></p>
+<ul><li>Originator and Checker must be different people.</li><li>Design Lead and Project Manager may be the same role on small projects, but the IFC gate is always the Engineering Manager.</li><li>Document Control owns the official &quot;issued&quot; record; if it isn&#x27;t in the register, it isn&#x27;t released.</li></ul>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../checklists/mbd-release.html"><span class="pag-label">Previous</span><span class="pag-title">MBD Release Check</span></a>
+<a class="next" href="../templates/index.html"><span class="pag-label">Next</span><span class="pag-title">Templates</span></a>
+</nav>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>L0 · Assignments · Design Review Kit</title>
+<meta name="description" content="Hex bolt, coffee mug, 4-bar linkage, reverse-engineering.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">ROADMAP</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html" class="active"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Roadmap</span><span class="sep">/</span><span>L0 · Assignments</span></nav>
+    <article>
+      <h1 id="level-0-cad-apprentice-assignment-briefs">Level 0 — CAD Apprentice — Assignment Briefs</h1>
+<p>For each assignment, deliver as a single zipped folder containing:</p>
+<pre><code>A0.X_&lt;YourName&gt;_&lt;YYYYMMDD&gt;/
+├── CAD/                 (.prt, .asm, .drw)
+├── exports/             (.pdf, .step, .png renders)
+├── 01_self_check.pdf    (completed Designer Self-Check)
+├── 02_transmittal.pdf
+├── 03_writeup.pdf       (1-page write-up; see template)
+└── 04_comment_log.csv   (filled after checker review)</code></pre>
+<hr>
+<h2 id="a01-hex-bolt-nut-to-iso-4014-iso-4032">A0.1 — Hex Bolt &amp; Nut to ISO 4014 / ISO 4032 <a class="anchor" href="#a01-hex-bolt-nut-to-iso-4014-iso-4032" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 4–6 hours <strong>Difficulty:</strong> ★☆☆☆☆</p>
+<h3 id="brief">Brief <a class="anchor" href="#brief" aria-label="Link to section">#</a></h3>
+<p>Model a hex-head bolt M10 × 1.5 × 60 mm (ISO 4014) and the matching hex nut (ISO 4032). Produce a fully dimensioned drawing for each, plus an assembly drawing with the nut threaded onto the bolt.</p>
+<h3 id="learning-goals">Learning goals <a class="anchor" href="#learning-goals" aria-label="Link to section">#</a></h3>
+<ul><li>Sketcher discipline (fully constrained sketches)</li><li>Revolved features, helical threads (cosmetic + true)</li><li>Drawing fundamentals: views, dimensions, title block</li><li>Reading and applying a standard (ISO 4014)</li><li>Using a Self-Check before submission</li></ul>
+<h3 id="required-tools">Required tools <a class="anchor" href="#required-tools" aria-label="Link to section">#</a></h3>
+<ul><li>Creo Parametric (or your CAD)</li><li>ISO 4014, ISO 4032 (from your standards library)</li><li>Machinery&#x27;s Handbook — Fastener section</li><li>The Designer Self-Check (<code>02_checklists/01_Designer_Self_Check.md</code>)</li></ul>
+<h3 id="deliverables">Deliverables <a class="anchor" href="#deliverables" aria-label="Link to section">#</a></h3>
+<ol><li>Bolt and nut .prt files</li><li>Assembly .asm</li><li>Three drawings (bolt, nut, assembly) — A4 or A3, ISO/ASME format</li><li>STEP export</li><li>Filled self-check</li><li>1-page write-up: what you learned + your top 3 mistakes caught by the self-check</li></ol>
+<h3 id="acceptance-criteria-checker-checks">Acceptance criteria (checker checks) <a class="anchor" href="#acceptance-criteria-checker-checks" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Sketches fully constrained</li><li>Thread callout per ISO (M10×1.5-6g for bolt, 6H for nut)</li><li>Across-flats dimension matches ISO 4014 table (16 mm for M10)</li><li>Title block populated with name, date, material (Steel 8.8), scale, sheet x of y</li><li>Assembly drawing shows thread engagement correctly</li></ul>
+<hr>
+<h2 id="a02-a-coffee-mug-design-detail">A0.2 — A Coffee Mug (Design + Detail) <a class="anchor" href="#a02-a-coffee-mug-design-detail" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 6–8 hours <strong>Difficulty:</strong> ★★☆☆☆</p>
+<h3 id="brief-1">Brief <a class="anchor" href="#brief-1" aria-label="Link to section">#</a></h3>
+<p>Design a coffee mug you&#x27;d actually want to use. Hold capacity ≥ 300 ml. Include handle. Detail it for ceramic manufacturing.</p>
+<h3 id="learning-goals-1">Learning goals <a class="anchor" href="#learning-goals-1" aria-label="Link to section">#</a></h3>
+<ul><li>Free-form modelling (sweep, loft, or revolve)</li><li>Mass properties (calculate empty mass and full-of-water mass)</li><li>Ergonomic thinking (handle position, lip thickness)</li><li>Render the result for portfolio</li></ul>
+<h3 id="required-tools-1">Required tools <a class="anchor" href="#required-tools-1" aria-label="Link to section">#</a></h3>
+<ul><li>Your CAD</li><li>KeyShot / Creo Render Studio / Photoview (for the render)</li><li>A real coffee mug (measure with calipers!)</li></ul>
+<h3 id="deliverables-1">Deliverables <a class="anchor" href="#deliverables-1" aria-label="Link to section">#</a></h3>
+<ol><li>.prt</li><li>Drawing with key views + cross-section showing wall thickness</li><li>STEP</li><li>PNG render (1920×1080) — your &quot;hero image&quot; for portfolio</li><li>Self-check + write-up</li><li>Mass calc: empty mass + full mass (assume water density 1000 kg/m³)</li></ol>
+<h3 id="acceptance-criteria">Acceptance criteria <a class="anchor" href="#acceptance-criteria" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Capacity verified ≥ 300 ml via Creo&#x27;s Volume tool</li><li>Wall thickness uniform (2.5–4 mm typical for ceramic)</li><li>Handle has min 25 mm finger clearance</li><li>Render presentable enough for a portfolio</li><li>Title-block mass matches calculation</li></ul>
+<hr>
+<h2 id="a03-4-bar-linkage-mechanism">A0.3 — 4-bar Linkage Mechanism <a class="anchor" href="#a03-4-bar-linkage-mechanism" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 8–10 hours <strong>Difficulty:</strong> ★★★☆☆</p>
+<h3 id="brief-2">Brief <a class="anchor" href="#brief-2" aria-label="Link to section">#</a></h3>
+<p>Design a 4-bar linkage that converts continuous input rotation into a defined output motion (your choice: rocker, slider, double-rocker). Assemble the mechanism. Simulate motion. Produce drawings.</p>
+<h3 id="learning-goals-2">Learning goals <a class="anchor" href="#learning-goals-2" aria-label="Link to section">#</a></h3>
+<ul><li>Assembly mates / constraints (revolute joints)</li><li>Motion analysis (Creo Mechanism Dynamics, or motion study)</li><li>Design intent in assemblies</li><li>Producing a parts-list (BOM) on assembly drawing</li></ul>
+<h3 id="required-tools-2">Required tools <a class="anchor" href="#required-tools-2" aria-label="Link to section">#</a></h3>
+<ul><li>Your CAD with motion/mechanism module</li><li>A reference (Norton &quot;Design of Machinery&quot; Ch.3 OR Shigley Ch.16)</li></ul>
+<h3 id="deliverables-2">Deliverables <a class="anchor" href="#deliverables-2" aria-label="Link to section">#</a></h3>
+<ol><li>4 link parts + 2 pivot pins + base = 7 parts minimum</li><li>Assembly with revolute joints</li><li>Motion video (10 seconds, MP4 or Loom)</li><li>Assembly drawing with BOM (parts list)</li><li>Individual part drawings (4 link drawings)</li><li>Self-check + write-up</li></ol>
+<h3 id="acceptance-criteria-1">Acceptance criteria <a class="anchor" href="#acceptance-criteria-1" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Grashof condition checked (state in write-up)</li><li>No interference during motion (run Interference Check at multiple positions)</li><li>BOM shows correct quantities</li><li>Motion video clearly shows intended output</li><li>Parts have meaningful names (not <code>Part1</code>, <code>Part2</code>)</li></ul>
+<hr>
+<h2 id="a04-reverse-engineer-a-real-object">A0.4 — Reverse-Engineer a Real Object <a class="anchor" href="#a04-reverse-engineer-a-real-object" aria-label="Link to section">#</a></h2>
+<p><strong>Time budget:</strong> 10–15 hours <strong>Difficulty:</strong> ★★★★☆</p>
+<h3 id="brief-3">Brief <a class="anchor" href="#brief-3" aria-label="Link to section">#</a></h3>
+<p>Pick a physical mechanical object with 5–15 distinct parts (suggestions: stapler, door hinge, faucet aerator, hand drill chuck, bicycle pedal, computer mouse internal, lock cylinder). Disassemble (if you own it!), measure every part with calipers, model every part, assemble, draw.</p>
+<h3 id="learning-goals-3">Learning goals <a class="anchor" href="#learning-goals-3" aria-label="Link to section">#</a></h3>
+<ul><li>Measurement discipline (calipers, scale)</li><li>Translating physical to digital</li><li>Reasoning about <em>why</em> a feature exists (function)</li><li>Building a real assembly tree</li></ul>
+<h3 id="required-tools-3">Required tools <a class="anchor" href="#required-tools-3" aria-label="Link to section">#</a></h3>
+<ul><li>Your CAD</li><li>Digital calipers (or a ruler if you have none — but get calipers)</li><li>Phone camera</li><li>The object itself</li></ul>
+<h3 id="deliverables-3">Deliverables <a class="anchor" href="#deliverables-3" aria-label="Link to section">#</a></h3>
+<ol><li>Photos of original (assembled + disassembled + close-ups)</li><li>Measurement notebook (sketches + dims)</li><li>All part files (5–15)</li><li>Assembly .asm</li><li>Exploded view drawing</li><li>BOM</li><li>2-page write-up: what each part does, why it&#x27;s shaped that way, what you couldn&#x27;t measure and how you guessed</li><li>Self-check</li></ol>
+<h3 id="acceptance-criteria-2">Acceptance criteria <a class="anchor" href="#acceptance-criteria-2" aria-label="Link to section">#</a></h3>
+<ul class="task-list"><li>Every part measured (not guessed) within ±0.5 mm</li><li>Assembly tree logical (sub-assemblies where natural)</li><li>Exploded view actually makes assembly sequence clear</li><li>You can explain the function of every part</li><li>At least one observation about a DFM/DFA choice the original designer made</li></ul>
+<hr>
+<h2 id="l0-capstone-present-all-4-assignments">L0 Capstone — Present All 4 Assignments <a class="anchor" href="#l0-capstone-present-all-4-assignments" aria-label="Link to section">#</a></h2>
+<p>After completing all four assignments, do a <strong>20-minute portfolio review</strong> with your mentor.</p>
+<p>You should be able to:</p>
+<ul><li>Show your portfolio (online or PDF)</li><li>Walk through each assignment in 3 minutes</li><li>Defend a design decision in each one</li><li>Explain a mistake you caught in your self-check</li><li>Show your filled Master Release Register entry for all four</li></ul>
+<p><strong>On successful capstone, you&#x27;re a Junior Designer (L1). Update LinkedIn. Celebrate.</strong></p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../roadmap/full.html"><span class="pag-label">Previous</span><span class="pag-title">Full Roadmap L0 → L5</span></a>
+<a class="next" href="../roadmap/l1-assignments.html"><span class="pag-label">Next</span><span class="pag-title">L1 · Assignments</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#a01-hex-bolt-nut-to-iso-4014-iso-4032">A0.1 — Hex Bolt &amp; Nut to ISO 4014 / ISO 4032</a></li>
+<li class="toc-h3"><a href="#brief">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-tools">Required tools</a></li>
+<li class="toc-h3"><a href="#deliverables">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-checker-checks">Acceptance criteria (checker checks)</a></li>
+<li class="toc-h2"><a href="#a02-a-coffee-mug-design-detail">A0.2 — A Coffee Mug (Design + Detail)</a></li>
+<li class="toc-h3"><a href="#brief-1">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals-1">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-tools-1">Required tools</a></li>
+<li class="toc-h3"><a href="#deliverables-1">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a03-4-bar-linkage-mechanism">A0.3 — 4-bar Linkage Mechanism</a></li>
+<li class="toc-h3"><a href="#brief-2">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals-2">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-tools-2">Required tools</a></li>
+<li class="toc-h3"><a href="#deliverables-2">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-1">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#a04-reverse-engineer-a-real-object">A0.4 — Reverse-Engineer a Real Object</a></li>
+<li class="toc-h3"><a href="#brief-3">Brief</a></li>
+<li class="toc-h3"><a href="#learning-goals-3">Learning goals</a></li>
+<li class="toc-h3"><a href="#required-tools-3">Required tools</a></li>
+<li class="toc-h3"><a href="#deliverables-3">Deliverables</a></li>
+<li class="toc-h3"><a href="#acceptance-criteria-2">Acceptance criteria</a></li>
+<li class="toc-h2"><a href="#l0-capstone-present-all-4-assignments">L0 Capstone — Present All 4 Assignments</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

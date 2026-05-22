@@ -1,0 +1,10 @@
+Idea_ID,Idea_Short,Decision_Date,Owner,ECN_No,Status (Open/InDesign/InQual/Cutover/Complete/Abandoned),Predicted_Saving_per_unit,Predicted_Annual_Saving,Realised_Saving_per_unit (90d),Realised_Annual_Saving (90d),Sustained_Saving (12mo),Variance_Reason,Notes
+1,Eliminate nameplate boss,2026-05-30,J.Doe,ECN-1023,Complete,0.45,45000,0.46,46000,46000,,Slightly better than estimate
+2,Powder coat → e-coat,2026-05-30,A.Khan,ECN-1024,Cutover,0.30,30000,0.28,28000,,Slightly under,Coating thickness margin
+3,Bare aluminium (no coat),2026-05-30,M.Singh,ECN-1025,InQual,0.85,85000,,,,,Corrosion test ongoing
+5,3xM10 vs 4xM8 bolts,2026-05-30,S.Lee,ECN-1026,Complete,0.15,15000,0.15,15000,15000,,
+6,Bore tol H7 → H8,2026-05-30,R.Patel,ECN-1027,Complete,0.25,25000,0.30,30000,30000,,Inspection time also down
+8,Cast Al vs billet,2026-05-30,K.Wong,ECN-1028,InDesign,1.40,140000,,,,,Tooling 6 weeks out
+10,Ra 0.4 → Ra 0.8,2026-05-30,J.Doe,ECN-1029,Complete,0.40,40000,0.38,38000,38000,,Minor finish nonconformance
+,,,,,,,,,,,,
+TOTALS,,,,,,,380000,,157000,,,Update monthly

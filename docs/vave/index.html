@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>VAVE · Universal Procedure · Design Review Kit</title>
+<meta name="description" content="The 6-phase SAVE International job plan + implementation audit.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">VAVE</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html" class="active"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>VAVE</span><span class="sep">/</span><span>VAVE · Universal Procedure</span></nav>
+    <article>
+      <h1 id="va-ve-universal-procedure-for-performing-value-analysis-value-engineering">VA / VE — Universal Procedure for Performing Value Analysis &amp; Value Engineering</h1>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" role="img" aria-label="VAVE 6 phase job plan with implementation and audit wrap">
+  <defs>
+    <marker id="ah-vave" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/>
+    </marker>
+    <style>
+      .num  { font: 600 11px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.08em; fill:#0a0a0a; }
+      .lbl  { font: 500 13px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.04em; fill:#6b6b6b; }
+      .box  { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .line { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+      .wrap { stroke:#0a0a0a; stroke-width:1.25; fill:none; stroke-dasharray:4 4; }
+    </style>
+  </defs>
+
+  <text class="meta" x="20" y="22">SAVE JOB PLAN · 6 PHASES · IMPLEMENTATION &amp; AUDIT WRAP THE CYCLE</text>
+  <line class="line" x1="20" y1="30" x2="800" y2="30" stroke-width="1"/>
+
+  <!-- Top row 1 → 2 → 3 -->
+  <rect class="box" x="40"  y="80" width="200" height="74"/>
+  <text class="num" x="52" y="103">PHASE 01</text>
+  <text class="lbl" x="52" y="124">Information</text>
+  <text class="meta" x="52" y="142">Scope · baseline cost</text>
+
+  <line class="line" x1="240" y1="117" x2="280" y2="117" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="280" y="80" width="200" height="74"/>
+  <text class="num" x="292" y="103">PHASE 02</text>
+  <text class="lbl" x="292" y="124">Function Analysis</text>
+  <text class="meta" x="292" y="142">Verb-noun · FAST · cost</text>
+
+  <line class="line" x1="480" y1="117" x2="520" y2="117" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="520" y="80" width="200" height="74"/>
+  <text class="num" x="532" y="103">PHASE 03</text>
+  <text class="lbl" x="532" y="124">Creative</text>
+  <text class="meta" x="532" y="142">30–100 ideas · no judgment</text>
+
+  <!-- Down arrow from 3 to 4 -->
+  <path class="line" d="M 620 154 L 620 200" marker-end="url(#ah-vave)"/>
+
+  <!-- Bottom row 6 ← 5 ← 4 -->
+  <rect class="box" x="520" y="206" width="200" height="74"/>
+  <text class="num" x="532" y="229">PHASE 04</text>
+  <text class="lbl" x="532" y="250">Evaluation</text>
+  <text class="meta" x="532" y="268">Score · shortlist · kill log</text>
+
+  <line class="line" x1="520" y1="243" x2="480" y2="243" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="280" y="206" width="200" height="74"/>
+  <text class="num" x="292" y="229">PHASE 05</text>
+  <text class="lbl" x="292" y="250">Development</text>
+  <text class="meta" x="292" y="268">Engineer · should-cost · risk</text>
+
+  <line class="line" x1="280" y1="243" x2="240" y2="243" marker-end="url(#ah-vave)"/>
+
+  <rect class="box" x="40"  y="206" width="200" height="74"/>
+  <text class="num" x="52" y="229">PHASE 06</text>
+  <text class="lbl" x="52" y="250">Presentation</text>
+  <text class="meta" x="52" y="268">Decision · ECN · sign-off</text>
+
+  <!-- Wrap-around: implementation & audit -->
+  <path class="wrap" d="M 140 280 C 140 330, 760 330, 760 290"/>
+  <text class="meta" x="280" y="324">IMPLEMENTATION → +90-DAY AUDIT → +12-MONTH AUDIT</text>
+
+  <!-- left tick mark indicating restart -->
+  <path class="line" d="M 140 280 L 140 295 L 95 295 L 95 117" stroke-dasharray="2 3" stroke-width="1"/>
+</svg><figcaption class="diagram-caption">FIG. 5 · SAVE 6-phase job plan</figcaption></figure>
+
+<p><strong>Companion to the Design Review SOP, GD&amp;T, MBD, Engineering Excellence, Tools, and Mastery Roadmap guides</strong></p>
+<hr>
+<h2 id="1-what-va-and-ve-actually-are-and-arent">1. What VA and VE actually are (and aren&#x27;t) <a class="anchor" href="#1-what-va-and-ve-actually-are-and-arent" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Term</th><th>When</th><th>Focus</th></tr></thead><tbody><tr><td><strong>Value Engineering (VE)</strong></td><td>Applied during <strong>new product design</strong> (before production)</td><td>Designing-in value from the start</td></tr><tr><td><strong>Value Analysis (VA)</strong></td><td>Applied on <strong>existing products</strong> in production</td><td>Removing cost from what you already make</td></tr><tr><td><strong>VAVE</strong></td><td>Common umbrella term</td><td>The combined practice</td></tr></tbody></table></div>
+<p><strong>Originated by:</strong> Lawrence D. Miles at General Electric, 1947. <strong>Governing standard:</strong> SAVE International — Value Methodology Standard. <strong>Certifications:</strong> AVS, CVS (Associate / Certified Value Specialist).</p>
+<h3 id="the-fundamental-equation">The fundamental equation <a class="anchor" href="#the-fundamental-equation" aria-label="Link to section">#</a></h3>
+<pre><code>            Function
+Value  =  ─────────────
+              Cost</code></pre>
+<blockquote><p><strong>VAVE is NOT cost-cutting.</strong> Cost-cutting reduces the denominator. VAVE <em>maintains or improves the function</em> while reducing the cost. Anything that drops the function below customer-acceptable is <strong>not</strong> a valid VAVE outcome — it&#x27;s a quality erosion.</p></blockquote>
+<h3 id="what-vave-attacks">What VAVE attacks <a class="anchor" href="#what-vave-attacks" aria-label="Link to section">#</a></h3>
+<ul><li>Over-specification (tolerances tighter than function needs)</li><li>Over-engineering (features customers don&#x27;t value)</li><li>Over-processing (unnecessary operations / finishes)</li><li>Over-sourcing (premium materials where standard works)</li><li>Hidden cost (assembly time, scrap, inspection, packaging, warranty)</li><li>Legacy choices (decisions inherited from earlier programs, never re-examined)</li></ul>
+<hr>
+<h2 id="2-when-to-run-vave-the-trigger-map">2. When to run VAVE (the trigger map) <a class="anchor" href="#2-when-to-run-vave-the-trigger-map" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Trigger</th><th>Type</th><th>Usually drives</th></tr></thead><tbody><tr><td>New product entering detailed design</td><td>VE</td><td>Design-in optimisation</td></tr><tr><td>Cost target gap at IFA/IFC</td><td>VE</td><td>Targeted cost-down before release</td></tr><tr><td>Annual cost-down program</td><td>VA</td><td>Production-line redesign</td></tr><tr><td>Margin erosion / commodity cycle</td><td>VA</td><td>Material substitution / re-sourcing</td></tr><tr><td>Customer-imposed price reduction</td><td>VA</td><td>Defensive VAVE</td></tr><tr><td>New competitor at lower price</td><td>VA</td><td>Re-architecture</td></tr><tr><td>Material / part obsolescence</td><td>VA</td><td>Forced redesign — leverage it</td></tr><tr><td>New manufacturing capability</td><td>VA</td><td>Process-substitution VAVE</td></tr><tr><td>Field issue / warranty cost spike</td><td>VA + DFR</td><td>Combine VAVE with reliability fix</td></tr><tr><td>ESG / sustainability target</td><td>VA</td><td>Sustainability-led VAVE</td></tr></tbody></table></div>
+<hr>
+<h2 id="3-the-universal-6-phase-vave-procedure-per-save-international">3. The Universal 6-Phase VAVE Procedure (per SAVE International) <a class="anchor" href="#3-the-universal-6-phase-vave-procedure-per-save-international" aria-label="Link to section">#</a></h2>
+<p>The SAVE Job Plan is the recognised universal procedure. Every company adapts it — but the bones are these six phases:</p>
+<pre><code>1. INFORMATION → 2. FUNCTION ANALYSIS → 3. CREATIVE
+       ↓
+6. PRESENTATION ← 5. DEVELOPMENT ← 4. EVALUATION</code></pre>
+<p>Plus an <strong>Implementation / Audit</strong> wrap-around. Total cycle typically <strong>3–12 weeks</strong> depending on product complexity.</p>
+<h3 id="phase-1-information-define-the-scope-and-baseline">Phase 1 — INFORMATION (Define the scope and baseline) <a class="anchor" href="#phase-1-information-define-the-scope-and-baseline" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> 5–15% of effort</p>
+<p><strong>Activities:</strong></p>
+<ul><li>Define the <strong>product scope</strong> (single part, assembly, full product, family).</li><li>Build the <strong>baseline cost model</strong> (should-cost): material + labour + overhead + tooling amortisation + scrap + warranty.</li><li>Gather <strong>drawings, BOM, routings, supplier prices, volumes, lifecycle data, warranty data, customer feedback, specifications</strong>.</li><li>Identify <strong>stakeholders</strong> (Mfg, Quality, Procurement, Service, Sales, Customer).</li><li>Define the <strong>target</strong> (e.g., 15% cost reduction with zero function loss in 90 days).</li><li>Capture <strong>constraints</strong> (regulatory, customer specs, interfaces that can&#x27;t change).</li></ul>
+<p><strong>Outputs:</strong></p>
+<ul><li>Scope statement</li><li>Baseline cost breakdown (per part, per process, per category)</li><li>Constraints list</li><li>Quantified VAVE target</li></ul>
+<p><strong>Tools/templates:</strong> aPriori / Boothroyd should-cost · <code>08_vave/templates/Baseline_Cost_Sheet.csv</code> · <code>Scope_Charter.md</code></p>
+<h3 id="phase-2-function-analysis-the-heart-of-vave-what-makes-it-different-from-cost-cutting">Phase 2 — FUNCTION ANALYSIS (the heart of VAVE — what makes it different from cost-cutting) <a class="anchor" href="#phase-2-function-analysis-the-heart-of-vave-what-makes-it-different-from-cost-cutting" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> 15–25% of effort</p>
+<p>This is the phase most &quot;cost-cutting workshops&quot; skip — which is why most fail.</p>
+<p><strong>Activities:</strong></p>
+<ul><li>For every part / sub-assembly, identify its <strong>functions</strong> using the <strong>two-word rule</strong>: <em>active verb + measurable noun</em>.<ul><li>✅ &quot;Transmit torque&quot;, &quot;Resist corrosion&quot;, &quot;Locate shaft&quot;, &quot;Dissipate heat&quot;</li><li>❌ &quot;Be strong&quot;, &quot;Look nice&quot;, &quot;Work well&quot;</li></ul></li><li>Classify each function:<ul><li><strong>Basic function</strong> — the reason the product exists (the customer pays for this)</li><li><strong>Secondary function</strong> — supports the basic function (necessary)</li><li><strong>Aesthetic / sell function</strong> — perceived value (often debatable)</li><li><strong>Unwanted function</strong> — side-effects (noise, heat, weight)</li></ul></li><li>Build a <strong>FAST diagram</strong> (Function Analysis System Technique) — a tree showing How? (left) and Why? (right) for every function.</li><li>Allocate <strong>baseline cost to each function</strong> (function-cost matrix).</li><li>Identify <strong>mismatches:</strong> high cost on low-value function → prime VAVE target.</li></ul>
+<p><strong>Outputs:</strong></p>
+<ul><li>Function list (verb-noun, classified)</li><li><strong>FAST diagram</strong></li><li><strong>Function-Cost Matrix</strong> (functions × cost)</li><li>Ranked VAVE targets (&quot;Function X consumes 38% of cost but is secondary — top candidate&quot;)</li></ul>
+<p><strong>Tools/templates:</strong> Whiteboard / Miro for FAST · <code>Function_Cost_Matrix.csv</code> · <code>FAST_Diagram_Template.md</code></p>
+<blockquote><p><strong>The defining VAVE question:</strong> <em>&quot;Does this function justify this cost?&quot;</em> If the answer isn&#x27;t an obvious &quot;yes&quot;, the function is a VAVE target.</p></blockquote>
+<h3 id="phase-3-creative-speculation-generate-alternatives">Phase 3 — CREATIVE / SPECULATION (Generate alternatives) <a class="anchor" href="#phase-3-creative-speculation-generate-alternatives" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> 10–15% of effort</p>
+<p><strong>Activities:</strong></p>
+<ul><li>For each ranked target function, brainstorm <strong>alternative ways to perform that function</strong> at lower cost.</li><li><strong>Rules:</strong><ul><li>Quantity first, quality second (defer judgement)</li><li>No criticism during brainstorming</li><li>Build on others&#x27; ideas</li><li>Wild ideas welcome — they often inspire workable ones</li></ul></li><li>Techniques to use:<ul><li>SCAMPER (Substitute / Combine / Adapt / Modify / Put to other use / Eliminate / Reverse)</li><li>TRIZ inventive principles (40 principles for engineering contradictions)</li><li>Analogy from other industries</li><li>Standard-part substitution</li><li>Process substitution (machining → casting; welded → cast; assembly → integrated)</li><li>Material substitution (alloy → engineering plastic; steel → aluminium)</li><li>Tolerance relaxation where function allows</li><li>Make/Buy reversal</li><li>Eliminate (the highest-value VAVE outcome — remove the part entirely)</li></ul></li></ul>
+<p><strong>Outputs:</strong></p>
+<ul><li>Idea log (target: 30–100 ideas per target function — quantity matters)</li></ul>
+<p><strong>Tools/templates:</strong> <code>Idea_Log.csv</code> · Miro brainstorm board</p>
+<h3 id="phase-4-evaluation-judgement-filter-the-ideas">Phase 4 — EVALUATION / JUDGEMENT (Filter the ideas) <a class="anchor" href="#phase-4-evaluation-judgement-filter-the-ideas" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> 10–15% of effort</p>
+<p><strong>Activities:</strong></p>
+<ul><li>Group similar ideas (affinity diagram)</li><li>Quick <strong>feasibility scoring</strong> (1–5) on: technical feasibility, cost saving, risk, time to implement, regulatory impact.</li><li>Use a <strong>weighted decision matrix</strong> to rank ideas.</li><li>Shortlist top 5–15 ideas for development.</li><li>Kill the rest with a brief rationale (so they&#x27;re not re-proposed in 6 months).</li></ul>
+<p><strong>Outputs:</strong></p>
+<ul><li>Decision matrix (Excel)</li><li>Shortlist of ideas to develop</li><li>Killed-ideas log with rationale</li></ul>
+<p><strong>Tools/templates:</strong> <code>Decision_Matrix.csv</code> · <code>Killed_Ideas_Log.csv</code></p>
+<h3 id="phase-5-development-engineer-the-shortlisted-ideas">Phase 5 — DEVELOPMENT (Engineer the shortlisted ideas) <a class="anchor" href="#phase-5-development-engineer-the-shortlisted-ideas" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> 30–40% of effort</p>
+<p>For each shortlisted idea, develop:</p>
+<ul><li><strong>Engineering analysis:</strong> does it meet function, stress, life, regulatory?</li><li><strong>Should-cost:</strong> new cost vs baseline cost — net saving</li><li><strong>Investment required:</strong> tooling, qualification, FAI, NRE</li><li><strong>Payback period</strong> (NRE ÷ annual saving)</li><li><strong>Risk assessment:</strong> technical, schedule, supply, customer acceptance</li><li><strong>Implementation path:</strong> ECN, qualification testing, customer notification</li><li><strong>Sustainability impact:</strong> embedded carbon, end-of-life</li></ul>
+<p>This is where most VAVE programs need real engineering hours — don&#x27;t shortcut it.</p>
+<p><strong>Outputs:</strong></p>
+<ul><li>Per-idea <strong>VAVE Proposal Sheet</strong> (1 page each)</li><li>Engineering analysis attachments</li><li>Updated business case</li></ul>
+<p><strong>Tools/templates:</strong> <code>VAVE_Proposal_Sheet.md</code> · CAD redesigns · FEA / DFMEA where applicable</p>
+<h3 id="phase-6-presentation-recommendation-decision">Phase 6 — PRESENTATION / RECOMMENDATION (Decision) <a class="anchor" href="#phase-6-presentation-recommendation-decision" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> 5–10% of effort</p>
+<p><strong>Activities:</strong></p>
+<ul><li>Compile the <strong>VAVE Report</strong>: baseline, functions, top ideas, business cases, recommendations.</li><li>Present to <strong>VAVE Steering Committee</strong> (Eng Mgr + Procurement + Operations + Finance + Sales + Customer if applicable).</li><li>For each recommendation, get a decision: <strong>Accept / Reject / Defer / Combine with another</strong>.</li><li>Accepted ideas → enter the <strong>ECN process</strong> via the Design Review SOP.</li></ul>
+<p><strong>Outputs:</strong></p>
+<ul><li>VAVE Report (deck + spreadsheet)</li><li>Decision log with owner + due dates</li><li>ECN registrations for accepted ideas</li></ul>
+<p><strong>Tools/templates:</strong> <code>VAVE_Report_Template.md</code> · ECN form from <code>03_templates/</code></p>
+<h3 id="phase-7-implementation-audit-the-unglamorous-part-that-determines-success">Phase 7 — IMPLEMENTATION &amp; AUDIT (the unglamorous part that determines success) <a class="anchor" href="#phase-7-implementation-audit-the-unglamorous-part-that-determines-success" aria-label="Link to section">#</a></h3>
+<p><strong>Duration:</strong> weeks to months after decision</p>
+<p><strong>Activities:</strong></p>
+<ul><li>Each accepted idea runs through the <strong>mini Design Review</strong> loop (from the SOP):<ul><li>ECN raised</li><li>Mini multi-discipline review</li><li>Drawing/model updated</li><li>Qualification testing (where required)</li><li>Customer notification (where required)</li><li>Tooling change</li><li>First-article inspection (FAI)</li><li>Use-up plan for legacy stock</li></ul></li><li>Track each idea to <strong>realised savings</strong> (not predicted).</li><li>Audit at +90 days and +12 months to confirm the saving stuck.</li></ul>
+<p><strong>Outputs:</strong></p>
+<ul><li>Implementation tracker</li><li>Realised vs predicted savings report</li><li>Lessons-learned for next VAVE cycle</li></ul>
+<hr>
+<h2 id="4-vave-team-composition-cross-functional-is-non-negotiable">4. VAVE Team Composition (cross-functional is non-negotiable) <a class="anchor" href="#4-vave-team-composition-cross-functional-is-non-negotiable" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Role</th><th>Why critical</th></tr></thead><tbody><tr><td><strong>VAVE Facilitator (Lead)</strong></td><td>Drives the methodology; preferably CVS-certified</td></tr><tr><td><strong>Design Engineering</strong></td><td>Knows the function, can redesign</td></tr><tr><td><strong>Manufacturing Engineering</strong></td><td>Knows the cost drivers in production</td></tr><tr><td><strong>Quality</strong></td><td>Defends inspectability and customer specs</td></tr><tr><td><strong>Procurement</strong></td><td>Knows supply markets, prices, AVL</td></tr><tr><td><strong>Industrial / Process Engineering</strong></td><td>Knows assembly, throughput, labour</td></tr><tr><td><strong>Service / Field</strong></td><td>Knows what fails, what&#x27;s hard to maintain</td></tr><tr><td><strong>Sales / Product Management</strong></td><td>Speaks for the customer/market</td></tr><tr><td><strong>Finance</strong></td><td>Validates the cost model and savings</td></tr><tr><td><strong>Customer rep (when applicable)</strong></td><td>For customer-imposed VAVE or aerospace/auto</td></tr></tbody></table></div>
+<p><strong>Team size:</strong> 6–10 ideal. Below 6, you miss perspectives. Above 10, the workshop becomes inefficient.</p>
+<hr>
+<h2 id="5-where-the-savings-actually-come-from-the-empirical-heat-map">5. Where the savings actually come from (the empirical heat map) <a class="anchor" href="#5-where-the-savings-actually-come-from-the-empirical-heat-map" aria-label="Link to section">#</a></h2>
+<p>Across hundreds of published VAVE case studies, savings cluster here:</p>
+<div class="table-wrap"><table><thead><tr><th>Savings source</th><th>Typical share</th></tr></thead><tbody><tr><td><strong>Part / feature elimination</strong></td><td>20–30%</td></tr><tr><td><strong>Material substitution</strong></td><td>15–25%</td></tr><tr><td><strong>Tolerance relaxation</strong></td><td>10–20%</td></tr><tr><td><strong>Standardisation</strong> (fasteners, vendor parts)</td><td>10–15%</td></tr><tr><td><strong>Process substitution</strong> (cast vs machined etc.)</td><td>10–15%</td></tr><tr><td><strong>Make-vs-buy reversal</strong></td><td>5–10%</td></tr><tr><td><strong>Packaging / logistics</strong></td><td>5–10%</td></tr><tr><td><strong>Assembly time reduction (DFA)</strong></td><td>5–10%</td></tr></tbody></table></div>
+<blockquote><p><strong>The single highest-leverage VAVE move is to eliminate a part entirely.</strong> Apply the Boothroyd 3-question test (does it move? must it be different material? must it be separate for assembly/service?) — if &quot;no&quot; to all three, it&#x27;s a candidate to eliminate.</p></blockquote>
+<hr>
+<h2 id="6-common-pitfalls-and-how-to-avoid-them">6. Common pitfalls (and how to avoid them) <a class="anchor" href="#6-common-pitfalls-and-how-to-avoid-them" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>❌ Pitfall</th><th>✅ Counter-move</th></tr></thead><tbody><tr><td>Skipping Function Analysis (&quot;we know what it does&quot;)</td><td>Force the verb-noun discipline. Without it, you&#x27;re cost-cutting, not VAVE.</td></tr><tr><td>Only Engineering in the room</td><td>Cross-functional team is the whole point</td></tr><tr><td>Predicted savings vs realised savings drift</td><td>Audit at +90 and +12 months</td></tr><tr><td>Customer approval surprise</td><td>Identify customer-touch features early; involve customer or sales rep</td></tr><tr><td>Tolerance relaxation breaks downstream assembly</td><td>Re-do tolerance stack-up after every change</td></tr><tr><td>Material substitution breaks regulatory compliance</td><td>Compliance matrix updated for every change</td></tr><tr><td>Ideas killed without rationale (re-proposed in 6 months)</td><td>Killed-ideas log with brief why</td></tr><tr><td>VAVE done once and never repeated</td><td>Annual VA cadence on top SKUs; VE built into every NPI</td></tr><tr><td>&quot;Cost-cut&quot; disguised as VAVE</td><td>Function-value test: any change that drops function below customer-acceptable is rejected</td></tr><tr><td>Savings reported but never landed in P&amp;L</td><td>Finance signs off realised savings, not predicted</td></tr><tr><td>Treating VAVE as &quot;Procurement&#x27;s job&quot;</td><td>Procurement runs commercial negotiation; VAVE is engineering value re-creation</td></tr></tbody></table></div>
+<hr>
+<h2 id="7-vave-governance-the-operating-model">7. VAVE governance (the operating model) <a class="anchor" href="#7-vave-governance-the-operating-model" aria-label="Link to section">#</a></h2>
+<h3 id="per-product-cadence">Per-product cadence <a class="anchor" href="#per-product-cadence" aria-label="Link to section">#</a></h3>
+<ul><li><strong>VE built into NPI:</strong> mandatory VAVE step between IFR and IFA on every new product.</li><li><strong>VA cycle:</strong> annual on Top-20 SKUs by volume or cost contribution.</li><li><strong>Reactive VA:</strong> triggered by margin erosion, competitor price, customer demand.</li></ul>
+<h3 id="committee-structure">Committee structure <a class="anchor" href="#committee-structure" aria-label="Link to section">#</a></h3>
+<ul><li><strong>VAVE Steering Committee</strong> — meets monthly; approves charters, releases NRE budget, signs off realised savings. Eng Mgr + Procurement + Operations + Finance + Sales.</li><li><strong>VAVE Workshops</strong> — chartered per product, 3–12 weeks, 6–10 people.</li><li><strong>Implementation Tracker</strong> — owned by Project Management Office (PMO).</li></ul>
+<h3 id="kpis-to-track">KPIs to track <a class="anchor" href="#kpis-to-track" aria-label="Link to section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>KPI</th><th>Target</th></tr></thead><tbody><tr><td>% new products with VE step before IFA</td><td>100%</td></tr><tr><td>Annual VAVE saving as % of COGS</td><td>1–3% (sustained)</td></tr><tr><td>Realised vs predicted savings</td><td>≥ 80%</td></tr><tr><td>Average payback period</td><td>&lt; 12 months</td></tr><tr><td>Number of ideas generated per workshop</td><td>30–100</td></tr><tr><td>Idea-to-implementation cycle time</td><td>&lt; 6 months</td></tr><tr><td>Saving sustained at +12 months</td><td>≥ 90% of landed</td></tr></tbody></table></div>
+<hr>
+<h2 id="8-how-vave-fits-into-the-design-review-sop">8. How VAVE fits into the Design Review SOP <a class="anchor" href="#8-how-vave-fits-into-the-design-review-sop" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>SOP Stage</th><th>VAVE activity</th></tr></thead><tbody><tr><td>Concept</td><td>Function analysis at architecture level (early VE)</td></tr><tr><td>IFR</td><td>Should-cost baseline established; quick VE pass</td></tr><tr><td><strong>Between IFR and IFA</strong></td><td><strong>Formal VE workshop</strong> for any product missing cost target</td></tr><tr><td>IFA</td><td>Cost target confirmed; VAVE-driven changes incorporated</td></tr><tr><td>IFC</td><td>Locked baseline; no further VAVE until production stable</td></tr><tr><td>As-Built</td><td>Production cost validated vs forecast</td></tr><tr><td><strong>Annual</strong></td><td><strong>Formal VA cycle</strong> on Top-20 SKUs by COGS contribution</td></tr><tr><td>Post-ECN</td><td>Audit savings landed; update Master Register</td></tr></tbody></table></div>
+<p>VAVE-driven changes are <strong>always implemented via the standard ECN process</strong> from <code>03_templates/ECN_ECO.md</code> — no shortcuts.</p>
+<hr>
+<h2 id="9-vave-vs-adjacent-practices-clear-the-confusion">9. VAVE vs adjacent practices — clear the confusion <a class="anchor" href="#9-vave-vs-adjacent-practices-clear-the-confusion" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Practice</th><th>What it is</th><th>How it differs from VAVE</th></tr></thead><tbody><tr><td><strong>VAVE</strong></td><td>Function-based value optimisation</td><td>Function comes first, cost second</td></tr><tr><td><strong>Cost reduction / cost-cutting</strong></td><td>Drop cost by any means</td><td>Often drops function — different mindset</td></tr><tr><td><strong>DFM / DFA</strong></td><td>Design for ease of manufacture / assembly</td><td>A subset of VAVE techniques</td></tr><tr><td><strong>Should-cost</strong></td><td>Bottom-up cost modelling</td><td>A tool used within VAVE, not VAVE itself</td></tr><tr><td><strong>Lean / waste elimination</strong></td><td>Removes process waste</td><td>Process-focused; VAVE is product-focused</td></tr><tr><td><strong>Six Sigma</strong></td><td>Reduces variation</td><td>Quality-focused; complementary to VAVE</td></tr><tr><td><strong>TRIZ</strong></td><td>Innovation methodology</td><td>A creativity tool used in VAVE Phase 3</td></tr><tr><td><strong>Strategic sourcing</strong></td><td>Procurement-driven cost negotiation</td><td>Negotiation; VAVE re-engineers the spec</td></tr><tr><td><strong>Tear-down analysis</strong></td><td>Reverse engineering competitors</td><td>Input to VAVE, not VAVE itself</td></tr></tbody></table></div>
+<hr>
+<h2 id="10-tools-used-at-each-phase">10. Tools used at each phase <a class="anchor" href="#10-tools-used-at-each-phase" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Phase</th><th>Tools</th></tr></thead><tbody><tr><td>Information</td><td>aPriori, DFMA Concurrent Costing, ERP cost extracts, supplier quotes, sales/warranty data</td></tr><tr><td>Function Analysis</td><td>Whiteboard / Miro / Mural for FAST, Excel function-cost matrix</td></tr><tr><td>Creative</td><td>Brainstorming, SCAMPER, TRIZ, idea-management software (Brightidea, IdeaScale)</td></tr><tr><td>Evaluation</td><td>Weighted decision matrix (Excel), Pugh matrix</td></tr><tr><td>Development</td><td>CAD, FEA (Ansys, Creo Simulate), aPriori, Mathcad, DFMEA tools</td></tr><tr><td>Presentation</td><td>PowerPoint / Pitch / Notion; the Steering Committee deck</td></tr><tr><td>Implementation</td><td>ECN process (from this kit), PLM (Windchill), MES, tracker (Jira/Smartsheet)</td></tr><tr><td>Audit</td><td>PowerBI / Tableau dashboards; Finance reports</td></tr></tbody></table></div>
+<hr>
+<h2 id="11-quick-start-templates-included">11. Quick-start templates included <a class="anchor" href="#11-quick-start-templates-included" aria-label="Link to section">#</a></h2>
+<p>In <code>08_vave/templates/</code>:</p>
+<ul><li><code>Scope_Charter.md</code> — defines the workshop</li><li><code>Baseline_Cost_Sheet.csv</code> — per-part / per-feature cost breakdown</li><li><code>Function_Cost_Matrix.csv</code> — functions × cost allocation</li><li><code>FAST_Diagram_Template.md</code> — function-tree template</li><li><code>Idea_Log.csv</code> — Phase 3 brainstorm capture</li><li><code>Decision_Matrix.csv</code> — Phase 4 weighted scoring</li><li><code>VAVE_Proposal_Sheet.md</code> — 1-page per shortlisted idea</li><li><code>VAVE_Report_Template.md</code> — final deck/report structure</li><li><code>Implementation_Tracker.csv</code> — accepted-idea tracking to realised savings</li><li><code>Killed_Ideas_Log.csv</code> — rejected ideas with rationale</li></ul>
+<p>In <code>08_vave/examples/</code>:</p>
+<ul><li><code>Example_Bracket_VAVE.md</code> — worked example end-to-end</li></ul>
+<hr>
+<h2 id="12-a-6-week-vave-workshop-timeline-template">12. A 6-week VAVE workshop timeline (template) <a class="anchor" href="#12-a-6-week-vave-workshop-timeline-template" aria-label="Link to section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Week</th><th>Phase</th><th>Activities</th><th>Time commitment</th></tr></thead><tbody><tr><td>1</td><td>Information</td><td>Kickoff, scope charter, baseline cost gathering</td><td>4 hrs team + 8 hrs Lead solo</td></tr><tr><td>2</td><td>Function Analysis</td><td>Verb-noun list, FAST diagram, cost allocation</td><td>Full-day workshop</td></tr><tr><td>3</td><td>Creative</td><td>Idea generation across all targets</td><td>1.5-day workshop</td></tr><tr><td>4</td><td>Evaluation</td><td>Affinity, scoring, shortlist</td><td>Half-day workshop</td></tr><tr><td>5</td><td>Development</td><td>Each shortlisted idea developed (parallel work)</td><td>6–8 hrs / idea (engineering)</td></tr><tr><td>6</td><td>Presentation</td><td>Compile report; Steering Committee review</td><td>Half-day Lead + 2-hr Steering Committee</td></tr><tr><td>7+</td><td>Implementation</td><td>ECN, redesign, qualification, tooling, FAI</td><td>Per change; usually 1–6 months</td></tr><tr><td>+90d</td><td>Audit</td><td>Realised savings check</td><td>2 hrs Finance + Lead</td></tr><tr><td>+12mo</td><td>Audit</td><td>Sustained savings check</td><td>2 hrs Finance + Lead</td></tr></tbody></table></div>
+<hr>
+<h2 id="13-the-defining-test-is-what-you-did-actually-vave">13. The defining test — is what you did actually VAVE? <a class="anchor" href="#13-the-defining-test-is-what-you-did-actually-vave" aria-label="Link to section">#</a></h2>
+<p>After every change, ask:</p>
+<ol><li><strong>Function:</strong> does the product still perform every basic and secondary function?</li><li><strong>Customer:</strong> would the customer accept this if they knew?</li><li><strong>Cost:</strong> did the realised cost go down?</li><li><strong>Audit:</strong> is Finance reporting the saving?</li></ol>
+<p>If all four are YES → it was VAVE. If function dropped → it was cost-cutting (re-classify). If cost didn&#x27;t actually land → it was theatre (do better next time).</p>
+<hr>
+<h2 id="14-references">14. References <a class="anchor" href="#14-references" aria-label="Link to section">#</a></h2>
+<ul><li><strong>SAVE International — Value Methodology Standard</strong> (the authoritative source)</li><li><strong>Lawrence D. Miles — Techniques of Value Analysis and Engineering</strong> (the founding text)</li><li><strong>Thomas Snodgrass / Theodore Fowlke — Function Analysis</strong> (FAST methodology)</li><li><strong>Stuart Pugh — Total Design</strong> (Pugh decision matrix)</li><li><strong>Genrich Altshuller — TRIZ-related works</strong> (40 principles of invention)</li><li><strong>Boothroyd, Dewhurst, Knight — Product Design for M&amp;A</strong> (DFA — overlaps heavily with VAVE)</li><li>ISO 9001 / IATF 16949 / AS9100 — quality systems with VAVE alignment</li><li>AVS / CVS certification — SAVE International</li></ul>
+<hr>
+<h2 id="15-final-word">15. Final word <a class="anchor" href="#15-final-word" aria-label="Link to section">#</a></h2>
+<blockquote><p><em>&quot;VAVE is not a workshop you run once. It is a discipline you build into your engineering culture.&quot;</em></p></blockquote>
+<p>The companies that win on VAVE do three things:</p>
+<ol><li><strong>They make VE mandatory on every new product</strong> (built into NPI gate criteria)</li><li><strong>They run VA annually on every Top-N SKU</strong> (a cadence, not an event)</li><li><strong>They audit realised savings, not predictions</strong> (and Finance owns the number)</li></ol>
+<p>Companies that &quot;do a VAVE workshop&quot; once a year tend to deliver 30–50% of predicted savings. Companies that <strong>operationalise VAVE</strong> sustain 1–3% of COGS in savings <em>year on year</em> — which compounds into a structural cost advantage no competitor can copy with a single workshop.</p>
+<hr>
+<p><strong>End of guide.</strong></p>
+<p>Maintained alongside: <code>Design_Review_Procedure.md</code>, <code>GDT_End_to_End_Process.md</code>, <code>MBD_in_Creo_Best_Practice.md</code>, <code>Engineering_Excellence_Beyond_Basics.md</code>, <code>Useful_Tools_for_Mechanical_Engineers.md</code>, <code>Mastery_Reading_List.md</code>, <code>00_Mastery_Roadmap.md</code>.</p>
+<p>Version 1.0 · Reviewed: 2026-05-21</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../roadmap/team-board.html"><span class="pag-label">Previous</span><span class="pag-title">Team Progression Board</span></a>
+<a class="next" href="../vave/example-bracket.html"><span class="pag-label">Next</span><span class="pag-title">Worked Example · Bracket</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#1-what-va-and-ve-actually-are-and-arent">1. What VA and VE actually are (and aren&#x27;t)</a></li>
+<li class="toc-h3"><a href="#the-fundamental-equation">The fundamental equation</a></li>
+<li class="toc-h3"><a href="#what-vave-attacks">What VAVE attacks</a></li>
+<li class="toc-h2"><a href="#2-when-to-run-vave-the-trigger-map">2. When to run VAVE (the trigger map)</a></li>
+<li class="toc-h2"><a href="#3-the-universal-6-phase-vave-procedure-per-save-international">3. The Universal 6-Phase VAVE Procedure (per SAVE International)</a></li>
+<li class="toc-h3"><a href="#phase-1-information-define-the-scope-and-baseline">Phase 1 — INFORMATION (Define the scope and baseline)</a></li>
+<li class="toc-h3"><a href="#phase-2-function-analysis-the-heart-of-vave-what-makes-it-different-from-cost-cutting">Phase 2 — FUNCTION ANALYSIS (the heart of VAVE — what makes it different from cost-cutting)</a></li>
+<li class="toc-h3"><a href="#phase-3-creative-speculation-generate-alternatives">Phase 3 — CREATIVE / SPECULATION (Generate alternatives)</a></li>
+<li class="toc-h3"><a href="#phase-4-evaluation-judgement-filter-the-ideas">Phase 4 — EVALUATION / JUDGEMENT (Filter the ideas)</a></li>
+<li class="toc-h3"><a href="#phase-5-development-engineer-the-shortlisted-ideas">Phase 5 — DEVELOPMENT (Engineer the shortlisted ideas)</a></li>
+<li class="toc-h3"><a href="#phase-6-presentation-recommendation-decision">Phase 6 — PRESENTATION / RECOMMENDATION (Decision)</a></li>
+<li class="toc-h3"><a href="#phase-7-implementation-audit-the-unglamorous-part-that-determines-success">Phase 7 — IMPLEMENTATION &amp; AUDIT (the unglamorous part that determines success)</a></li>
+<li class="toc-h2"><a href="#4-vave-team-composition-cross-functional-is-non-negotiable">4. VAVE Team Composition (cross-functional is non-negotiable)</a></li>
+<li class="toc-h2"><a href="#5-where-the-savings-actually-come-from-the-empirical-heat-map">5. Where the savings actually come from (the empirical heat map)</a></li>
+<li class="toc-h2"><a href="#6-common-pitfalls-and-how-to-avoid-them">6. Common pitfalls (and how to avoid them)</a></li>
+<li class="toc-h2"><a href="#7-vave-governance-the-operating-model">7. VAVE governance (the operating model)</a></li>
+<li class="toc-h3"><a href="#per-product-cadence">Per-product cadence</a></li>
+<li class="toc-h3"><a href="#committee-structure">Committee structure</a></li>
+<li class="toc-h3"><a href="#kpis-to-track">KPIs to track</a></li>
+<li class="toc-h2"><a href="#8-how-vave-fits-into-the-design-review-sop">8. How VAVE fits into the Design Review SOP</a></li>
+<li class="toc-h2"><a href="#9-vave-vs-adjacent-practices-clear-the-confusion">9. VAVE vs adjacent practices — clear the confusion</a></li>
+<li class="toc-h2"><a href="#10-tools-used-at-each-phase">10. Tools used at each phase</a></li>
+<li class="toc-h2"><a href="#11-quick-start-templates-included">11. Quick-start templates included</a></li>
+<li class="toc-h2"><a href="#12-a-6-week-vave-workshop-timeline-template">12. A 6-week VAVE workshop timeline (template)</a></li>
+<li class="toc-h2"><a href="#13-the-defining-test-is-what-you-did-actually-vave">13. The defining test — is what you did actually VAVE?</a></li>
+<li class="toc-h2"><a href="#14-references">14. References</a></li>
+<li class="toc-h2"><a href="#15-final-word">15. Final word</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

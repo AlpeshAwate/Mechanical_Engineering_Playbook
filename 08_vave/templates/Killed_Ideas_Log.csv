@@ -1,0 +1,6 @@
+Idea_ID,Date,Originator,Idea_Description,Reason_Killed,Re-consider_Trigger,Killed_By
+4,2026-05-22,J.Doe,Change material to 304 stainless steel,Net cost increase due to material premium,If SS commodity price drops > 30%,Steering Committee
+9,2026-05-22,A.Khan,Eliminate dowel pin,Position tolerance stack-up fails,If KPC requirement relaxed,Design Lead
+11,2026-05-22,M.Singh,Outsource entire bracket to Vietnam supplier,Logistics + tariff exceeds savings,If freight model changes,Procurement
+12,2026-05-22,S.Lee,3D-print bracket in steel,Cost per unit ~5× current at this volume,If volume drops < 100/yr,Mfg Engineering
+,,,,,,

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" role="img" aria-label="The 7-step design review loop">
+  <defs>
+    <marker id="ah-loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/>
+    </marker>
+    <style>
+      .num { font: 600 11px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.1em; fill:#0a0a0a; }
+      .lbl { font: 500 13px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .meta { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.04em; fill:#6b6b6b; }
+      .box { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .line { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+      .loop { stroke:#0a0a0a; stroke-width:1.25; fill:none; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+
+  <!-- Row 1: steps 1-4 -->
+  <rect class="box" x="20"  y="50"  width="170" height="74"/>
+  <text class="num" x="32"  y="73">STEP 01</text>
+  <text class="lbl" x="32"  y="94">Prepare</text>
+  <text class="meta" x="32" y="112">Originator · T-5d</text>
+
+  <line class="line" x1="190" y1="87" x2="220" y2="87" marker-end="url(#ah-loop)"/>
+
+  <rect class="box" x="220" y="50"  width="170" height="74"/>
+  <text class="num" x="232" y="73">STEP 02</text>
+  <text class="lbl" x="232" y="94">Kick-off</text>
+  <text class="meta" x="232" y="112">Design Lead · T-3d</text>
+
+  <line class="line" x1="390" y1="87" x2="420" y2="87" marker-end="url(#ah-loop)"/>
+
+  <rect class="box" x="420" y="50"  width="170" height="74"/>
+  <text class="num" x="432" y="73">STEP 03</text>
+  <text class="lbl" x="432" y="94">Review</text>
+  <text class="meta" x="432" y="112">Disciplines · D1–5</text>
+
+  <line class="line" x1="590" y1="87" x2="620" y2="87" marker-end="url(#ah-loop)"/>
+
+  <rect class="box" x="620" y="50"  width="170" height="74"/>
+  <text class="num" x="632" y="73">STEP 04</text>
+  <text class="lbl" x="632" y="94">Consolidate</text>
+  <text class="meta" x="632" y="112">Design Lead · D5–6</text>
+
+  <!-- bend down -->
+  <path class="line" d="M 705 124 L 705 200" marker-end="url(#ah-loop)"/>
+
+  <!-- Row 2: steps 5-7 right→left -->
+  <rect class="box" x="620" y="206" width="170" height="74"/>
+  <text class="num" x="632" y="229">STEP 05</text>
+  <text class="lbl" x="632" y="250">Review Meeting</text>
+  <text class="meta" x="632" y="268">Lead chairs · D6/11</text>
+
+  <line class="line" x1="620" y1="243" x2="590" y2="243" marker-end="url(#ah-loop)"/>
+
+  <rect class="box" x="420" y="206" width="170" height="74"/>
+  <text class="num" x="432" y="229">STEP 06</text>
+  <text class="lbl" x="432" y="250">Back-check</text>
+  <text class="meta" x="432" y="268">Origin. + Checker · D7–9</text>
+
+  <line class="line" x1="420" y1="243" x2="390" y2="243" marker-end="url(#ah-loop)"/>
+
+  <rect class="box" x="220" y="206" width="170" height="74"/>
+  <text class="num" x="232" y="229">STEP 07</text>
+  <text class="lbl" x="232" y="250">Sign-off &amp; Release</text>
+  <text class="meta" x="232" y="268">Doc Control · D10/14</text>
+
+  <!-- Loop back -->
+  <path class="loop" d="M 220 243 L 100 243 L 100 87 L 190 87"/>
+  <text class="meta" x="40" y="170">RETURN ON</text>
+  <text class="meta" x="40" y="183">NEXT REVISION</text>
+
+  <!-- Top rule label -->
+  <line class="line" x1="20" y1="24" x2="190" y2="24"/>
+  <text class="meta" x="20" y="18">THE 7-STEP REVIEW LOOP — IDENTICAL AT EVERY STAGE</text>
+</svg>

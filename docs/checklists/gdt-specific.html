@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>GD&amp;T Specific Check · Design Review Kit</title>
+<meta name="description" content="Deep review for any drawing carrying GD&amp;T — 8 sections + the 8 FCF questions.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/print.css" media="print">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='600' text-anchor='middle' fill='%23fff'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body data-base-path="../">
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">DR</span>
+    <a href="../index.html">Design Review Kit</a>
+  </div>
+  <div class="header-mid">CHECKLISTS</div>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-rail">Menu</button>
+    <button class="search-trigger" type="button" aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><line x1="11" y1="11" x2="14.5" y2="14.5"/></svg>
+      <span class="placeholder">Search</span>
+      <span class="kbd">Ctrl K</span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop"></div>
+<div class="page">
+  <aside class="nav-rail" id="nav-rail" aria-label="Site navigation">
+    <div class="nav-section">
+<span class="nav-section-title">Overview</span>
+<ul class="nav-list">
+<li><a href="../index.html"><span class="nav-num">·</span>Home</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Procedure</span>
+<ul class="nav-list">
+<li><a href="../sop/procedure.html"><span class="nav-num">ENG-SOP-DR-001</span>Design Review Procedure</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Checklists</span>
+<ul class="nav-list">
+<li><a href="../checklists/index.html"><span class="nav-num">·</span>Checklists</a></li>
+<li><a href="../checklists/designer-self-check.html"><span class="nav-num">01</span>Designer Self-Check</a></li>
+<li><a href="../checklists/checker.html"><span class="nav-num">02</span>Checker Independent Review</a></li>
+<li><a href="../checklists/manufacturing.html"><span class="nav-num">03a</span>Discipline · Manufacturing</a></li>
+<li><a href="../checklists/quality.html"><span class="nav-num">03b</span>Discipline · Quality</a></li>
+<li><a href="../checklists/procurement.html"><span class="nav-num">03c</span>Discipline · Procurement</a></li>
+<li><a href="../checklists/service-stress-other.html"><span class="nav-num">03d</span>Discipline · Service / Stress / Other</a></li>
+<li><a href="../checklists/gate-ifr.html"><span class="nav-num">04a</span>Gate · IFR</a></li>
+<li><a href="../checklists/gate-ifa.html"><span class="nav-num">04b</span>Gate · IFA</a></li>
+<li><a href="../checklists/gate-ifc.html"><span class="nav-num">04c</span>Gate · IFC</a></li>
+<li><a href="../checklists/gate-asbuilt.html"><span class="nav-num">04d</span>Gate · As-Built</a></li>
+<li><a href="../checklists/gdt-specific.html" class="active"><span class="nav-num">05</span>GD&amp;T Specific Check</a></li>
+<li><a href="../checklists/mbd-release.html"><span class="nav-num">06</span>MBD Release Check</a></li>
+<li><a href="../checklists/raci.html"><span class="nav-num">·</span>RACI Matrix</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Templates</span>
+<ul class="nav-list">
+<li><a href="../templates/index.html"><span class="nav-num">·</span>Templates</a></li>
+<li><a href="../templates/comment-log.html"><span class="nav-num">·</span>Comment Log</a></li>
+<li><a href="../templates/transmittal.html"><span class="nav-num">·</span>Transmittal</a></li>
+<li><a href="../templates/kickoff-email.html"><span class="nav-num">·</span>Kickoff Email</a></li>
+<li><a href="../templates/mom.html"><span class="nav-num">·</span>Meeting Minutes</a></li>
+<li><a href="../templates/deviation-ncr.html"><span class="nav-num">·</span>Deviation / NCR</a></li>
+<li><a href="../templates/ecn-eco.html"><span class="nav-num">·</span>ECN / ECO</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Logs</span>
+<ul class="nav-list">
+<li><a href="../logs/index.html"><span class="nav-num">·</span>Logs</a></li>
+<li><a href="../logs/master-register.html"><span class="nav-num">·</span>Master Release Register</a></li>
+<li><a href="../logs/sample-comment-log.html"><span class="nav-num">·</span>Sample Comment Log</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Guides</span>
+<ul class="nav-list">
+<li><a href="../guides/index.html"><span class="nav-num">·</span>Guides</a></li>
+<li><a href="../guides/gdt-process.html"><span class="nav-num">·</span>GD&amp;T End-to-End Process</a></li>
+<li><a href="../guides/mbd.html"><span class="nav-num">·</span>MBD in Creo</a></li>
+<li><a href="../guides/excellence.html"><span class="nav-num">·</span>Engineering Excellence</a></li>
+<li><a href="../guides/maturity-assessment.html"><span class="nav-num">·</span>Maturity Self-Assessment</a></li>
+<li><a href="../guides/tools.html"><span class="nav-num">·</span>Useful Tools</a></li>
+<li><a href="../guides/reading-list.html"><span class="nav-num">·</span>Mastery Reading List</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Roadmap</span>
+<ul class="nav-list">
+<li><a href="../roadmap/index.html"><span class="nav-num">·</span>Roadmap · Quick Start</a></li>
+<li><a href="../roadmap/full.html"><span class="nav-num">·</span>Full Roadmap L0 → L5</a></li>
+<li><a href="../roadmap/l0-assignments.html"><span class="nav-num">L0</span>L0 · Assignments</a></li>
+<li><a href="../roadmap/l1-assignments.html"><span class="nav-num">L1</span>L1 · Assignments</a></li>
+<li><a href="../roadmap/l2-assignments.html"><span class="nav-num">L2</span>L2 · Assignments</a></li>
+<li><a href="../roadmap/l3-l5-engagements.html"><span class="nav-num">L3+</span>L3 · L4 · L5 · Engagements</a></li>
+<li><a href="../roadmap/writeup-template.html"><span class="nav-num">·</span>Writeup Template</a></li>
+<li><a href="../roadmap/resume-template.html"><span class="nav-num">·</span>Resume Templates</a></li>
+<li><a href="../roadmap/personal-tracker.html"><span class="nav-num">·</span>Personal Tracker</a></li>
+<li><a href="../roadmap/team-board.html"><span class="nav-num">·</span>Team Progression Board</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">VAVE</span>
+<ul class="nav-list">
+<li><a href="../vave/index.html"><span class="nav-num">·</span>VAVE · Universal Procedure</a></li>
+<li><a href="../vave/example-bracket.html"><span class="nav-num">·</span>Worked Example · Bracket</a></li>
+<li><a href="../vave/scope-charter.html"><span class="nav-num">·</span>Scope Charter</a></li>
+<li><a href="../vave/fast-diagram.html"><span class="nav-num">·</span>FAST Diagram</a></li>
+<li><a href="../vave/proposal-sheet.html"><span class="nav-num">·</span>VAVE Proposal Sheet</a></li>
+<li><a href="../vave/report-template.html"><span class="nav-num">·</span>VAVE Report</a></li>
+<li><a href="../vave/baseline-cost-sheet.html"><span class="nav-num">·</span>Baseline Cost Sheet</a></li>
+<li><a href="../vave/function-cost-matrix.html"><span class="nav-num">·</span>Function-Cost Matrix</a></li>
+<li><a href="../vave/idea-log.html"><span class="nav-num">·</span>Idea Log</a></li>
+<li><a href="../vave/decision-matrix.html"><span class="nav-num">·</span>Decision Matrix</a></li>
+<li><a href="../vave/killed-ideas-log.html"><span class="nav-num">·</span>Killed Ideas Log</a></li>
+<li><a href="../vave/implementation-tracker.html"><span class="nav-num">·</span>Implementation Tracker</a></li>
+</ul></div>
+<div class="nav-section">
+<span class="nav-section-title">Gap Analysis</span>
+<ul class="nav-list">
+<li><a href="../gaps/index.html"><span class="nav-num">·</span>What We Are Missing</a></li>
+</ul></div>
+  </aside>
+  <main class="content" id="content">
+    <nav class="breadcrumb"><a href="../index.html">Kit</a><span class="sep">/</span><span>Checklists</span><span class="sep">/</span><span>GD&amp;T Specific Check</span></nav>
+    <article>
+      <h1 id="checklist-05-gdt-specific-review-checklist">Checklist 05 — GD&amp;T-Specific Review Checklist</h1>
+<p><strong>Use this in addition to the standard Checker checklist whenever a drawing carries any FCF.</strong></p>
+<p><strong>Drawing No:</strong> ____________  <strong>Rev:</strong> _____  <strong>Reviewer:</strong> ____________  <strong>Date:</strong> _________ <strong>Standard cited on drawing:</strong> ☐ ASME Y14.5-2009 ☐ ASME Y14.5-2018 ☐ ISO 1101 ☐ Other: _______</p>
+<hr>
+<h2 id="a-foundation-was-the-work-done-top-down">A. Foundation — was the work done top-down? <a class="anchor" href="#a-foundation-was-the-work-done-top-down" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>A Functional Requirements / KPC list exists for the parent assembly.</li><li>A tolerance stack-up exists and shows the chosen FCF values close the budget.</li><li>A datum cascade diagram (assembly DRF → part DRFs) is on file.</li><li>Datums on this part match how it is <strong>clamped/located in the assembly fixture</strong>.</li></ul>
+<blockquote><p>If any of the above is &quot;no&quot; → the GD&amp;T may look right but is built on sand. Reject and ask for the upstream work.</p></blockquote>
+<h2 id="b-datum-scheme">B. Datum scheme <a class="anchor" href="#b-datum-scheme" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Every datum letter used in an FCF has a datum-feature symbol on the actual feature.</li><li>Datum letters are not re-used with different meanings anywhere on the drawing.</li><li>Datum sequence (A|B|C) reflects 3-2-1 contact order in assembly.</li><li>Datum features are functional, accessible, stable, repeatable, manufacturable (the 5 tests).</li><li>If the part is as-cast / as-forged → datum targets are used (not raw surfaces).</li><li>No more than 3 datums in any DRF (a 4th is always over-constrained).</li></ul>
+<h2 id="c-symbol-selection">C. Symbol selection <a class="anchor" href="#c-symbol-selection" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Form (flatness/straightness/circularity/cylindricity) — used only without datums.</li><li>Orientation (perp/parallel/angularity) — used with exactly one datum.</li><li>Location (position/profile) — used with full DRF.</li><li>Runout — used on rotating axes only, with axis datum.</li><li><strong>No Concentricity or Symmetry symbols</strong> (deprecated per Y14.5-2018; use Position or Profile).</li><li>Position on size features (holes/pins/slots); Profile on surfaces.</li><li>⌀ symbol in FCF for cylindrical tolerance zones (all hole positions).</li></ul>
+<h2 id="d-material-condition-modifiers">D. Material condition modifiers <a class="anchor" href="#d-material-condition-modifiers" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Ⓜ MMC used on clearance-fit features (bonus tolerance welcome).</li><li>RFS (no modifier) used on press fits, bearing seats, seals, alignment features.</li><li>Ⓛ LMC used only where minimum wall thickness or minimum engagement is at risk.</li><li>Modifiers on datums (e.g., B Ⓜ) are intentional and matched by the gauge/CMM strategy.</li></ul>
+<h2 id="e-tolerance-values">E. Tolerance values <a class="anchor" href="#e-tolerance-values" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Each FCF value traceable to the stack-up (ask: &quot;Why this value?&quot;).</li><li>No tolerance tighter than process capability (or process change documented).</li><li>No tolerance looser than function requires (no &quot;lazy&quot; tolerancing).</li><li>No conflict between ± tolerances and GD&amp;T on the same characteristic.</li><li>General tolerance block (e.g., ISO 2768-mK) covers all unspecified dimensions.</li><li>Refinements (a tighter form inside a profile) are smaller, never larger.</li></ul>
+<h2 id="f-drawing-presentation">F. Drawing presentation <a class="anchor" href="#f-drawing-presentation" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>General note cites the governing standard.</li><li>Basic dimensions (boxed) used for theoretical locations referenced by FCFs.</li><li>FCF cells in correct order: symbol | zone (⌀) | tol | modifier | A | B | C.</li><li>Composite FCFs (PLTZF / FRTZF) used correctly where pattern location vs feature-to-feature differs.</li><li>No &quot;implied&quot; 90° / parallel relationships — explicit FCF or note.</li><li>No &quot;TBD&quot;, &quot;approx&quot;, &quot;~&quot; anywhere near a GD&amp;T callout.</li></ul>
+<h2 id="g-inspectability">G. Inspectability <a class="anchor" href="#g-inspectability" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Quality / Mfg confirm each FCF is measurable with available metrology.</li><li>CMM datum alignment plan matches drawing datum order and modifiers.</li><li>For Ⓜ features, a functional gauge concept exists (or simulated soft gauge).</li><li>Datum features are reachable by the probe / gauge.</li></ul>
+<h2 id="h-manufacturability">H. Manufacturability <a class="anchor" href="#h-manufacturability" aria-label="Link to section">#</a></h2>
+<ul class="task-list"><li>Tolerances achievable on chosen process (see capability table).</li><li>Datum features are produced <strong>early</strong> in the process route (before features that reference them).</li><li>No FCFs that require a 5-axis grind on a milled part (unless justified).</li></ul>
+<h2 id="i-the-8-questions-answered-for-each-cat-a-fcf">I. The 8 questions — answered for each Cat-A FCF <a class="anchor" href="#i-the-8-questions-answered-for-each-cat-a-fcf" aria-label="Link to section">#</a></h2>
+<p>For every FCF that controls a Key Product Characteristic, the reviewer can answer:</p>
+<ol><li>Why this symbol?  ___________________________</li><li>Why these datums in this order?  ___________________________</li><li>Why this tolerance value?  ___________________________</li><li>Why this material modifier?  ___________________________</li><li>Is the zone shape correct?  ___________________________</li><li>Is it inspectable?  ___________________________</li><li>Is it manufacturable?  ___________________________</li><li>Failure mode if it drifts to limit?  ___________________________</li></ol>
+<hr>
+<p><strong>Comments logged in main Comment Log:</strong> A: ___  B: ___  C: ___</p>
+<p><strong>Recommendation:</strong> ☐ Accept · ☐ Accept w/ comments · ☐ Rework required (upstream stack-up / datum strategy)</p>
+<p><strong>Reviewer signature:</strong> _____________________  <strong>Date:</strong> _________</p>
+    </article>
+    <nav class="pagination">
+<a class="prev" href="../checklists/gate-asbuilt.html"><span class="pag-label">Previous</span><span class="pag-title">Gate · As-Built</span></a>
+<a class="next" href="../checklists/mbd-release.html"><span class="pag-label">Next</span><span class="pag-title">MBD Release Check</span></a>
+</nav>
+  </main>
+  <aside class="toc-rail">
+<div class="toc-label">On this page</div>
+<ul class="toc-list">
+<li class="toc-h2"><a href="#a-foundation-was-the-work-done-top-down">A. Foundation — was the work done top-down?</a></li>
+<li class="toc-h2"><a href="#b-datum-scheme">B. Datum scheme</a></li>
+<li class="toc-h2"><a href="#c-symbol-selection">C. Symbol selection</a></li>
+<li class="toc-h2"><a href="#d-material-condition-modifiers">D. Material condition modifiers</a></li>
+<li class="toc-h2"><a href="#e-tolerance-values">E. Tolerance values</a></li>
+<li class="toc-h2"><a href="#f-drawing-presentation">F. Drawing presentation</a></li>
+<li class="toc-h2"><a href="#g-inspectability">G. Inspectability</a></li>
+<li class="toc-h2"><a href="#h-manufacturability">H. Manufacturability</a></li>
+<li class="toc-h2"><a href="#i-the-8-questions-answered-for-each-cat-a-fcf">I. The 8 questions — answered for each Cat-A FCF</a></li>
+</ul></aside>
+</div>
+<footer class="site-footer">
+  <div>Design Review Kit · v1.0 · Built 2026-05-21</div>
+  <div><a href="../gaps/index.html">Gap analysis</a> · <a href="../index.html">Home</a></div>
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search">
+  <div class="search-panel">
+    <input class="search-input" type="search" placeholder="Search the kit…" autocomplete="off" spellcheck="false">
+    <div class="search-results"></div>
+    <div class="search-hint">
+      <span><span class="kbd">↑↓</span>navigate <span class="kbd">↵</span>open <span class="kbd">Esc</span>close</span>
+      <span><span class="kbd">Ctrl K</span>open anywhere</span>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/search.js" defer></script>
+</body>
+</html>

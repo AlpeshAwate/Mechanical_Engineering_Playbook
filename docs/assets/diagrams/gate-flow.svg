@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-label="Release gate flow IFR to As-Built">
+  <defs>
+    <marker id="ah-gate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/>
+    </marker>
+    <style>
+      .stage  { font: 600 14px 'IBM Plex Sans', system-ui, sans-serif; fill:#0a0a0a; }
+      .code   { font: 600 24px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.04em; fill:#0a0a0a; }
+      .body   { font: 400 11px 'IBM Plex Sans', system-ui, sans-serif; fill:#2a2a2a; }
+      .meta   { font: 400 10px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: 0.06em; fill:#6b6b6b; text-transform: uppercase; }
+      .box    { fill:#fff; stroke:#0a0a0a; stroke-width:1.5; }
+      .barBg  { fill:#fff; stroke:#0a0a0a; stroke-width:1; }
+      .barFg  { fill:#0a0a0a; }
+      .line   { stroke:#0a0a0a; stroke-width:1.5; fill:none; }
+    </style>
+  </defs>
+
+  <!-- Top label -->
+  <line class="line" x1="20" y1="22" x2="190" y2="22" stroke-width="1"/>
+  <text class="meta" x="20" y="16">RELEASE STAGES · MATURITY · GATE OWNER</text>
+
+  <!-- 4 stage boxes -->
+  <g transform="translate(20, 50)">
+    <rect class="box" width="180" height="220"/>
+    <text class="code" x="18" y="50">IFR</text>
+    <text class="stage" x="18" y="78">Issued for Review</text>
+    <text class="body" x="18" y="100">Internal multi-discipline</text>
+    <text class="body" x="18" y="116">review. Find issues early.</text>
+
+    <!-- maturity bar -->
+    <text class="meta" x="18" y="148">MATURITY ~60%</text>
+    <rect class="barBg" x="18" y="156" width="144" height="10"/>
+    <rect class="barFg" x="18" y="156" width="86"  height="10"/>
+
+    <text class="meta" x="18" y="194">GATE OWNER</text>
+    <text class="body" x="18" y="210">Design Lead</text>
+  </g>
+
+  <line class="line" x1="200" y1="160" x2="220" y2="160" marker-end="url(#ah-gate)"/>
+
+  <g transform="translate(220, 50)">
+    <rect class="box" width="180" height="220"/>
+    <text class="code" x="18" y="50">IFA</text>
+    <text class="stage" x="18" y="78">Issued for Approval</text>
+    <text class="body" x="18" y="100">Stakeholder / client</text>
+    <text class="body" x="18" y="116">approval; detail complete.</text>
+
+    <text class="meta" x="18" y="148">MATURITY ~90%</text>
+    <rect class="barBg" x="18" y="156" width="144" height="10"/>
+    <rect class="barFg" x="18" y="156" width="129" height="10"/>
+
+    <text class="meta" x="18" y="194">GATE OWNER</text>
+    <text class="body" x="18" y="210">Project Manager</text>
+  </g>
+
+  <line class="line" x1="400" y1="160" x2="420" y2="160" marker-end="url(#ah-gate)"/>
+
+  <g transform="translate(420, 50)">
+    <rect class="box" width="180" height="220" stroke-width="2"/>
+    <text class="code" x="18" y="50">IFC</text>
+    <text class="stage" x="18" y="78">Issued for Construction</text>
+    <text class="body" x="18" y="100">Frozen baseline. Released</text>
+    <text class="body" x="18" y="116">to shop / vendor / fab.</text>
+
+    <text class="meta" x="18" y="148">MATURITY 100%</text>
+    <rect class="barBg" x="18" y="156" width="144" height="10"/>
+    <rect class="barFg" x="18" y="156" width="144" height="10"/>
+
+    <text class="meta" x="18" y="194">GATE OWNER</text>
+    <text class="body" x="18" y="210">Engineering Manager</text>
+  </g>
+
+  <line class="line" x1="600" y1="160" x2="620" y2="160" marker-end="url(#ah-gate)"/>
+
+  <g transform="translate(620, 50)">
+    <rect class="box" width="180" height="220"/>
+    <text class="code" x="18" y="50">AB</text>
+    <text class="stage" x="18" y="78">As-Built</text>
+    <text class="body" x="18" y="100">Capture deviations between</text>
+    <text class="body" x="18" y="116">IFC and what was made.</text>
+
+    <text class="meta" x="18" y="148">FINAL RECORD</text>
+    <rect class="barBg" x="18" y="156" width="144" height="10"/>
+    <rect class="barFg" x="18" y="156" width="144" height="10"/>
+
+    <text class="meta" x="18" y="194">GATE OWNER</text>
+    <text class="body" x="18" y="210">Project Manager</text>
+  </g>
+
+  <!-- bottom note -->
+  <text class="meta" x="20" y="300">OPTIONAL: IFI · IFQ · IFT · IFP — INSERT BETWEEN STAGES WHERE NEEDED</text>
+</svg>
